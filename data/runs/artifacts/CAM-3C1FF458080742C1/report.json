@@ -1,0 +1,71 @@
+{
+  "source_archive": "ChemClaw_Harness_v0.4.1_Final_Tool_Gate.zip",
+  "source_entry": "ChemClaw_Harness_v0.4.1/evidence/task00/v04-acceptance-replayed.json",
+  "release": "0.4",
+  "accepted": true,
+  "campaign_group_id": "CAM-3C1FF458080742C1",
+  "status": "completed",
+  "event_count": 3022,
+  "member_evidence": [
+    {
+      "run_id": "ZIF8-B8952832A73E470E",
+      "status": "completed",
+      "event_count": 956,
+      "archived": 18,
+      "applied_paths": 298,
+      "verified_paths": 298,
+      "final_ledger_passed": true,
+      "passed": true
+    },
+    {
+      "run_id": "SIM-877B676CF4994814",
+      "status": "completed",
+      "event_count": 1696,
+      "archived": 18,
+      "applied_paths": 518,
+      "verified_paths": 518,
+      "final_ledger_passed": true,
+      "passed": true
+    },
+    {
+      "run_id": "ZIF8-E4F28F4B33104039",
+      "status": "completed",
+      "event_count": 370,
+      "archived": 4,
+      "applied_paths": 96,
+      "verified_paths": 96,
+      "final_ledger_passed": true,
+      "passed": true
+    }
+  ],
+  "handoffs": [
+    {
+      "campaign_time_s": 3631.8531921372187,
+      "inventory_and_resources_retained": true,
+      "preceding_run_id": "ZIF8-B8952832A73E470E",
+      "previous_sample_histories_retained": true,
+      "run_id": "SIM-877B676CF4994814",
+      "same_applied_pose": true,
+      "same_scene": true,
+      "world_revision": 317
+    },
+    {
+      "campaign_time_s": 11802.39489247746,
+      "inventory_and_resources_retained": true,
+      "preceding_run_id": "SIM-877B676CF4994814",
+      "previous_sample_histories_retained": true,
+      "run_id": "ZIF8-E4F28F4B33104039",
+      "same_applied_pose": true,
+      "same_scene": true,
+      "world_revision": 876
+    }
+  ],
+  "checks": {
+    "completed": true,
+    "distinct_member_ids": true,
+    "all_member_audits_and_ledgers": true,
+    "every_member_event_in_group": true,
+    "all_handoffs_with_state_readback": true,
+    "all_archives_preserved_at_end": true
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "milestones": [
+    {
+      "version": "v0.3",
+      "status": "completed",
+      "statusLabel": {
+        "en": "Simulation verified",
+        "zh": "仿真已核验"
+      },
+      "title": {
+        "en": "Autonomous ZIF-8 execution",
+        "zh": "ZIF-8 自主执行"
+      },
+      "summary": {
+        "en": "Full workflow runs across Grid, Services and Split layouts.",
+        "zh": "在 Grid、Services 和 Split 布局运行完整工作流。"
+      },
+      "deliverables": {
+        "en": [
+          "Six complete runs in the release report",
+          "Two indexed CLEAN views of the Grid anchor"
+        ],
+        "zh": [
+          "发行报告记录六次完整运行",
+          "Grid 锚点运行的两路索引录像"
+        ]
+      }
+    },
+    {
+      "version": "v0.4",
+      "status": "completed",
+      "statusLabel": {
+        "en": "Simulation verified",
+        "zh": "仿真已核验"
+      },
+      "title": {
+        "en": "Shared-workcell campaigns",
+        "zh": "共享工作台跨材料运行"
+      },
+      "summary": {
+        "en": "The historical cross-material run recorded 3,022 events and audited 912 applied paths.",
+        "zh": "历史跨材料运行记录 3,022 条事件，审计 912 条应用轨迹。"
+      },
+      "deliverables": {
+        "en": [
+          "40 archived samples and two verified handoffs"
+        ],
+        "zh": [
+          "40 支归档样品及两次已核验交接"
+        ]
+      }
+    },
+    {
+      "version": "v0.4.1",
+      "status": "completed",
+      "statusLabel": {
+        "en": "Simulation verified",
+        "zh": "仿真已核验"
+      },
+      "title": {
+        "en": "Unified scheduling and 68 mm tooling",
+        "zh": "统一调度与 68 mm 工具"
+      },
+      "summary": {
+        "en": "The final simulation gate passed all 27 checks.",
+        "zh": "最终仿真验收 27 项全部通过。"
+      },
+      "deliverables": {
+        "en": [
+          "Standard 50 mL glass vials and independent ethanol supply",
+          "Full Stöber and continuous cross-material synchronized recordings"
+        ],
+        "zh": [
+          "50 mL 标准玻璃瓶与独立乙醇供液",
+          "完整 Stöber 与跨材料连续运行同步录像"
+        ]
+      }
+    },
+    {
+      "version": "Ahead",
+      "status": "planned",
+      "statusLabel": {
+        "en": "Research direction",
+        "zh": "研究方向"
+      },
+      "title": {
+        "en": "Physical transfer and measurement",
+        "zh": "实机迁移与材料测量"
+      },
+      "summary": {
+        "en": "The next research direction is to pair perception-guided workcell registration with physical measurement.",
+        "zh": "下一研究方向是结合感知引导的工作台注册与实物测量。"
+      },
+      "deliverables": {
+        "en": [
+          "Overhead perception, calibration and bench validation"
+        ],
+        "zh": [
+          "顶部感知、标定与实机工作台验证"
+        ]
+      }
+    }
+  ]
+}

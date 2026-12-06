@@ -1,0 +1,81 @@
+{
+  "name": "ChemClaw",
+  "fullTitle": {
+    "en": "ChemClaw — A Reconfigurable Platform for Autonomous Wet-Lab Experimentation",
+    "zh": "ChemClaw — 面向自主湿实验的可重构机器人平台"
+  },
+  "tagline": {
+    "en": "A Reconfigurable Platform for Autonomous Wet-Lab Experimentation",
+    "zh": "面向自主湿实验的可重构机器人平台"
+  },
+  "motto": {
+    "en": "Built to make experimental workspaces as adaptable as the experiments they support.",
+    "zh": "让实验工作空间像它所支持的实验一样灵活可重构。"
+  },
+  "currentVersion": "v0.4.1",
+  "status": {
+    "en": "v0.4.1 simulation acceptance passed",
+    "zh": "v0.4.1 仿真验收通过"
+  },
+  "year": "2026",
+  "glossary": [
+    {
+      "en": "Workspace Reconstruction",
+      "zh": "工作空间自主重构",
+      "scope": "Spatial / Platform"
+    },
+    {
+      "en": "Protocol Compiler",
+      "zh": "实验协议编译器",
+      "scope": "Software / DAG"
+    },
+    {
+      "en": "Campaign Scheduler",
+      "zh": "实验任务调度器",
+      "scope": "Scheduling"
+    },
+    {
+      "en": "Spatial API",
+      "zh": "空间接口",
+      "scope": "Coordinate System"
+    },
+    {
+      "en": "Safe Transfer",
+      "zh": "安全连续转移",
+      "scope": "Motion Planning"
+    },
+    {
+      "en": "Experimental Traceability",
+      "zh": "实验过程可追溯性",
+      "scope": "Audit / Lineage"
+    },
+    {
+      "en": "Cross-Material Generalization",
+      "zh": "跨材料泛化",
+      "scope": "Campaign"
+    },
+    {
+      "en": "Modular Workcell",
+      "zh": "模块化工作台",
+      "scope": "Hardware / Docks"
+    },
+    {
+      "en": "Homologous Tip Reuse",
+      "zh": "同源枪头复用",
+      "scope": "Liquid Handling"
+    },
+    {
+      "en": "Run Manifest",
+      "zh": "运行证据清单",
+      "scope": "Evidence Archive"
+    }
+  ],
+  "links": {
+    "github": "https://github.com/youngcynicx/ChemClaw-Showcase",
+    "researcher": "https://youngcynicx.github.io/en/",
+    "demo": {
+      "en": "https://youngcynicx.github.io/en/#chemclaw-demo",
+      "zh": "https://youngcynicx.github.io/#chemclaw-demo"
+    }
+  }
+}

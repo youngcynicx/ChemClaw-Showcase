@@ -1,0 +1,74 @@
+{
+  "source_archive": "ChemClaw_Harness_v0.4.1_Final_Tool_Gate.zip",
+  "source_entry": "ChemClaw_Harness_v0.4.1/evidence/long-tip-final/cross-material/group-report.json",
+  "campaign_group_id": "CAM-AA4C4CCE39AC4AD3",
+  "status": "completed",
+  "layout_id": "shared_v041",
+  "executed_runs": 3,
+  "recorded_events": 3019,
+  "physical_handoffs_verified": 2,
+  "handoffs": [
+    {
+      "campaign_time_s": 3656.2414919693038,
+      "inventory_and_resources_retained": true,
+      "preceding_run_id": "ZIF8-41E9D10F43994798",
+      "previous_sample_histories_retained": true,
+      "run_id": "SIM-BC5B388CDE684EA9",
+      "same_applied_pose": true,
+      "same_scene": true,
+      "world_revision": 317
+    },
+    {
+      "campaign_time_s": 12375.927492733379,
+      "inventory_and_resources_retained": true,
+      "preceding_run_id": "SIM-BC5B388CDE684EA9",
+      "previous_sample_histories_retained": true,
+      "run_id": "ZIF8-11264C90DE7A46CD",
+      "same_applied_pose": true,
+      "same_scene": true,
+      "world_revision": 900
+    }
+  ],
+  "members": [
+    {
+      "run_id": "ZIF8-41E9D10F43994798",
+      "event_count": 956,
+      "archived": 18,
+      "applied_paths": 298,
+      "verified_paths": 298,
+      "final_ledger_passed": true,
+      "samples": "data/runs/artifacts/ZIF8-41E9D10F43994798/samples.csv",
+      "inventory": "data/runs/artifacts/ZIF8-41E9D10F43994798/inventory.csv"
+    },
+    {
+      "run_id": "SIM-BC5B388CDE684EA9",
+      "event_count": 1786,
+      "archived": 18,
+      "applied_paths": 545,
+      "verified_paths": 545,
+      "final_ledger_passed": true,
+      "samples": "data/runs/artifacts/SIM-BC5B388CDE684EA9/samples.csv",
+      "inventory": "data/runs/artifacts/SIM-BC5B388CDE684EA9/inventory.csv"
+    },
+    {
+      "run_id": "ZIF8-11264C90DE7A46CD",
+      "event_count": 277,
+      "archived": 4,
+      "applied_paths": 83,
+      "verified_paths": 83,
+      "final_ledger_passed": true,
+      "samples": "data/runs/artifacts/ZIF8-11264C90DE7A46CD/samples.csv",
+      "inventory": "data/runs/artifacts/ZIF8-11264C90DE7A46CD/inventory.csv"
+    }
+  ],
+  "archive_identities": {
+    "expected": 40,
+    "archived": 40,
+    "unique": {
+      "sample_id": 40,
+      "container_id": 40,
+      "cap_id": 40
+    },
+    "passed": true
+  }
+}

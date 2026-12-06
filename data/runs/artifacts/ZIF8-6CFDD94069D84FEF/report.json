@@ -1,0 +1,14 @@
+{
+  "scope": "Selected fields from the archived run report",
+  "source_archive": "ChemClaw_Harness_v0.3.zip",
+  "source_entry": "ChemClaw_Harness_v0.3/evidence/integration-full/runs/ZIF8-6CFDD94069D84FEF/report.json",
+  "run_id": "ZIF8-6CFDD94069D84FEF",
+  "layout_id": "grid",
+  "status": "completed",
+  "mode": "mujoco",
+  "profile": "full",
+  "measurement_status": "not_measured",
+  "sim_time_s": 4514.258885596214,
+  "last_event_seq": 1291,
+  "world_revision": 413
+}

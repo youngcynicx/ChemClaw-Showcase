@@ -1,0 +1,24 @@
+{
+  "run_id": "CAM-AA4C4CCE39AC4AD3",
+  "source": "data/runs/artifacts/v041-acceptance.json",
+  "members": [
+    {
+      "run_id": "ZIF8-41E9D10F43994798",
+      "applied_paths": 298,
+      "verified_paths": 298,
+      "final_ledger_passed": true
+    },
+    {
+      "run_id": "SIM-BC5B388CDE684EA9",
+      "applied_paths": 545,
+      "verified_paths": 545,
+      "final_ledger_passed": true
+    },
+    {
+      "run_id": "ZIF8-11264C90DE7A46CD",
+      "applied_paths": 83,
+      "verified_paths": 83,
+      "final_ledger_passed": true
+    }
+  ]
+}

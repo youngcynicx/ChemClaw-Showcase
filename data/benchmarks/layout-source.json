@@ -1,0 +1,55 @@
+{
+  "archive": "ChemClaw_Harness_v0.3.zip",
+  "entry": "ChemClaw_Harness_v0.3/DEVELOPMENT_REPORT.md",
+  "section": "跨初始布局完整仿真",
+  "rows": [
+    {
+      "layout": "Grid",
+      "run_id": "ZIF8-6CFDD94069D84FEF",
+      "moves": 5,
+      "applied": 386,
+      "rejections": 10,
+      "events": 1291
+    },
+    {
+      "layout": "Grid",
+      "run_id": "ZIF8-D6E4B515F1F44DC0",
+      "moves": 5,
+      "applied": 386,
+      "rejections": 10,
+      "events": 1291
+    },
+    {
+      "layout": "Grid",
+      "run_id": "ZIF8-9DF6CA9E081648B4",
+      "moves": 5,
+      "applied": 386,
+      "rejections": 10,
+      "events": 1291
+    },
+    {
+      "layout": "Grid",
+      "run_id": "ZIF8-A70FFD24922946E3",
+      "moves": 5,
+      "applied": 386,
+      "rejections": 10,
+      "events": 1291
+    },
+    {
+      "layout": "Services",
+      "run_id": "ZIF8-BE0E61A417424A1A",
+      "moves": 5,
+      "applied": 386,
+      "rejections": 10,
+      "events": 1288
+    },
+    {
+      "layout": "Split",
+      "run_id": "ZIF8-5DE7BC42F9BB4CD5",
+      "moves": 6,
+      "applied": 387,
+      "rejections": 14,
+      "events": 1322
+    }
+  ]
+}

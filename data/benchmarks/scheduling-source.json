@@ -1,0 +1,46 @@
+{
+  "archive": "ChemClaw_Harness_v0.4.1_Final_Tool_Gate.zip",
+  "entry": "ChemClaw_Harness_v0.4.1/reports/BENCHMARK.md",
+  "rows": [
+    {
+      "strategy": "Baseline",
+      "version": "v0.4",
+      "run_id": "SIM-37E427CF7CA94BF3",
+      "status": "completed",
+      "samples": 18,
+      "time_s": 8045.2,
+      "tips": 59,
+      "utilization": 67.1
+    },
+    {
+      "strategy": "B0",
+      "version": "v0.4.1",
+      "run_id": "SIM-056E98E4CC484776",
+      "status": "failed",
+      "samples": 12,
+      "time_s": 5827.2,
+      "tips": 47,
+      "utilization": 65.8
+    },
+    {
+      "strategy": "B1",
+      "version": "v0.4.1",
+      "run_id": "SIM-7AD7A9AAA0A94655",
+      "status": "completed",
+      "samples": 18,
+      "time_s": 10163.4,
+      "tips": 49,
+      "utilization": 53.1
+    },
+    {
+      "strategy": "B2",
+      "version": "v0.4.1",
+      "run_id": "SIM-E041BA640538421D",
+      "status": "completed",
+      "samples": 18,
+      "time_s": 8533.2,
+      "tips": 55,
+      "utilization": 63.3
+    }
+  ]
+}

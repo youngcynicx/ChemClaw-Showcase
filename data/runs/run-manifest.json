@@ -1,0 +1,242 @@
+{
+  "schema_version": 2,
+  "featured_run_id": "CAM-AA4C4CCE39AC4AD3",
+  "hero_asset_id": "hero-cross-material",
+  "runs": [
+    {
+      "run_id": "CAM-AA4C4CCE39AC4AD3",
+      "campaign_id": "CAM-AA4C4CCE39AC4AD3",
+      "version": "v0.4.1",
+      "experiment": "cross_material",
+      "title": {
+        "en": "Cross-material campaign · 68 mm tool",
+        "zh": "跨材料连续运行 · 68 mm 工具"
+      },
+      "notes": {
+        "en": "ZIF-8 → Stöber SiO₂ → ZIF-8 mini. Two state-readback handoffs share one simulated workcell and inventory.",
+        "zh": "ZIF-8 → Stöber SiO₂ → ZIF-8 缩小版。两次状态读回交接共用同一仿真工作台及库存。"
+      },
+      "layout": "shared_v041",
+      "layout_label": {
+        "en": "shared_v041",
+        "zh": "shared_v041"
+      },
+      "scheduling": "B2",
+      "strategy": "B2",
+      "execution_mode": "simulation",
+      "status": "completed",
+      "verification_status": "verified",
+      "samples_archived": 40,
+      "events_count": 3019,
+      "applied_trajectories": 926,
+      "audited_trajectories": 926,
+      "tips_used": 107,
+      "campaign_time_s": 14875.92,
+      "report": "data/runs/artifacts/CAM-AA4C4CCE39AC4AD3/report.json",
+      "audit": "data/runs/artifacts/CAM-AA4C4CCE39AC4AD3/audit-summary.json",
+      "samples": [
+        "data/runs/artifacts/ZIF8-41E9D10F43994798/samples.csv",
+        "data/runs/artifacts/SIM-BC5B388CDE684EA9/samples.csv",
+        "data/runs/artifacts/ZIF8-11264C90DE7A46CD/samples.csv"
+      ],
+      "inventory": [
+        "data/runs/artifacts/ZIF8-41E9D10F43994798/inventory.csv",
+        "data/runs/artifacts/SIM-BC5B388CDE684EA9/inventory.csv",
+        "data/runs/artifacts/ZIF8-11264C90DE7A46CD/inventory.csv"
+      ],
+      "media": {
+        "overview": "CAM-AA4C4CCE39AC4AD3-overview",
+        "overhead": "CAM-AA4C4CCE39AC4AD3-overhead",
+        "web": "CAM-AA4C4CCE39AC4AD3-web"
+      },
+      "events": "data/runs/artifacts/CAM-AA4C4CCE39AC4AD3/events.public.jsonl",
+      "timeline": "data/runs/artifacts/CAM-AA4C4CCE39AC4AD3/timeline.public.json",
+      "timeline_verified": true,
+      "video_index": "data/runs/artifacts/CAM-AA4C4CCE39AC4AD3/video_index.json",
+      "web_capture_index": "data/runs/artifacts/CAM-AA4C4CCE39AC4AD3/web_capture_index.json",
+      "timeline_csv": "data/runs/artifacts/CAM-AA4C4CCE39AC4AD3/timeline_sync.csv",
+      "timeline_original": "data/runs/artifacts/CAM-AA4C4CCE39AC4AD3/timeline_sync.json",
+      "acceptance": "data/runs/artifacts/v041-acceptance.json",
+      "source": {
+        "archive": "ChemClaw_Harness_v0.4.1_Final_Tool_Gate.zip",
+        "entry": "ChemClaw_Harness_v0.4.1/evidence/long-tip-final/cross-material/"
+      }
+    },
+    {
+      "run_id": "SIM-E6C6F0DA684F4BE4",
+      "campaign_id": null,
+      "version": "v0.4.1",
+      "experiment": "stober_silica",
+      "title": {
+        "en": "Stöber SiO₂ · full standalone campaign",
+        "zh": "Stöber SiO₂ · 完整独立运行"
+      },
+      "notes": {
+        "en": "Independent reaction clocks, three stirring slots and tracked ethanol vial inventory in MuJoCo.",
+        "zh": "在 MuJoCo 中验证独立反应时钟、三位搅拌站和乙醇瓶库存跟踪。"
+      },
+      "layout": "stober_v041",
+      "layout_label": {
+        "en": "stober_v041",
+        "zh": "stober_v041"
+      },
+      "scheduling": "B2",
+      "strategy": "B2",
+      "execution_mode": "simulation",
+      "status": "completed",
+      "verification_status": "verified",
+      "samples_archived": 18,
+      "events_count": 1742,
+      "applied_trajectories": 523,
+      "audited_trajectories": 523,
+      "tips_used": 51,
+      "campaign_time_s": 8360.58,
+      "report": "data/runs/artifacts/SIM-E6C6F0DA684F4BE4/report.json",
+      "audit": "data/runs/artifacts/SIM-E6C6F0DA684F4BE4/audit-summary.json",
+      "samples": "data/runs/artifacts/SIM-E6C6F0DA684F4BE4/samples.csv",
+      "inventory": "data/runs/artifacts/SIM-E6C6F0DA684F4BE4/inventory.csv",
+      "media": {
+        "overview": "SIM-E6C6F0DA684F4BE4-overview",
+        "overhead": "SIM-E6C6F0DA684F4BE4-overhead",
+        "web": "SIM-E6C6F0DA684F4BE4-web"
+      },
+      "events": "data/runs/artifacts/SIM-E6C6F0DA684F4BE4/events.public.jsonl",
+      "timeline": "data/runs/artifacts/SIM-E6C6F0DA684F4BE4/timeline.public.json",
+      "timeline_verified": true,
+      "video_index": "data/runs/artifacts/SIM-E6C6F0DA684F4BE4/video_index.json",
+      "web_capture_index": "data/runs/artifacts/SIM-E6C6F0DA684F4BE4/web_capture_index.json",
+      "timeline_csv": "data/runs/artifacts/SIM-E6C6F0DA684F4BE4/timeline_sync.csv",
+      "timeline_original": "data/runs/artifacts/SIM-E6C6F0DA684F4BE4/timeline_sync.json",
+      "acceptance": "data/runs/artifacts/v041-acceptance.json",
+      "source": {
+        "archive": "ChemClaw_Harness_v0.4.1_Final_Tool_Gate.zip",
+        "entry": "ChemClaw_Harness_v0.4.1/evidence/long-tip-final/full-stober/runs/SIM-E6C6F0DA684F4BE4/"
+      }
+    },
+    {
+      "run_id": "ZIF8-6CFDD94069D84FEF",
+      "campaign_id": null,
+      "version": "v0.3",
+      "experiment": "zif8_synthesis",
+      "title": {
+        "en": "ZIF-8 · full Grid campaign",
+        "zh": "ZIF-8 · Grid 布局完整运行"
+      },
+      "notes": {
+        "en": "Default-layout anchor of six verified runs across Grid, Services and Split. Webcam track unavailable; the viewer shows recorded events.",
+        "zh": "Grid、Services 和 Split 六次通过核验的运行中，默认布局的录像锚点。工作台录屏缺失，播放器展示真实事件。"
+      },
+      "layout": "grid",
+      "layout_label": {
+        "en": "grid",
+        "zh": "grid"
+      },
+      "scheduling": "B2",
+      "strategy": "B2",
+      "execution_mode": "simulation",
+      "status": "completed",
+      "verification_status": "verified",
+      "samples_archived": 18,
+      "events_count": 1291,
+      "applied_trajectories": 386,
+      "audited_trajectories": 386,
+      "tips_used": 55,
+      "campaign_time_s": 4514.26,
+      "report": "data/runs/artifacts/ZIF8-6CFDD94069D84FEF/report.json",
+      "events": "data/runs/artifacts/ZIF8-6CFDD94069D84FEF/events.public.jsonl",
+      "audit": "data/runs/artifacts/ZIF8-6CFDD94069D84FEF/audit-summary.json",
+      "media": {
+        "overview": "ZIF8-6CFDD94069D84FEF-overview",
+        "overhead": "ZIF8-6CFDD94069D84FEF-overhead"
+      },
+      "timeline": "data/runs/artifacts/ZIF8-6CFDD94069D84FEF/timeline.public.json",
+      "timeline_verified": true,
+      "video_index": "data/runs/artifacts/ZIF8-6CFDD94069D84FEF/video_index.json",
+      "web_capture_index": null,
+      "source": {
+        "archive": "ChemClaw_Harness_v0.3.zip",
+        "entry": "ChemClaw_Harness_v0.3/evidence/integration-full/runs/ZIF8-6CFDD94069D84FEF/"
+      },
+      "samples": "data/runs/artifacts/ZIF8-6CFDD94069D84FEF/samples.csv",
+      "inventory": "data/runs/artifacts/ZIF8-6CFDD94069D84FEF/inventory.csv"
+    },
+    {
+      "run_id": "ZIF8-A4FC2B49D6794B18",
+      "campaign_id": null,
+      "version": "v0.4.1",
+      "experiment": "zif8_synthesis",
+      "title": {
+        "en": "ZIF-8 · 68 mm tool regression",
+        "zh": "ZIF-8 · 68 mm 工具回归"
+      },
+      "notes": {
+        "en": "Standalone full simulation with the final tool. A matching video is unavailable.",
+        "zh": "使用最终工具的完整独立仿真。暂无同次运行录像。"
+      },
+      "layout": "grid",
+      "layout_label": {
+        "en": "grid",
+        "zh": "grid"
+      },
+      "scheduling": "B2",
+      "strategy": "B2",
+      "execution_mode": "simulation",
+      "status": "completed",
+      "verification_status": "verified",
+      "samples_archived": 18,
+      "events_count": 1042,
+      "applied_trajectories": 308,
+      "audited_trajectories": 308,
+      "tips_used": 46,
+      "campaign_time_s": 3812.65,
+      "report": "data/runs/artifacts/ZIF8-A4FC2B49D6794B18/report.json",
+      "events": "data/runs/artifacts/ZIF8-A4FC2B49D6794B18/events.public.jsonl",
+      "audit": "data/runs/artifacts/ZIF8-A4FC2B49D6794B18/audit-summary.json",
+      "media": {},
+      "timeline": null,
+      "timeline_verified": false,
+      "acceptance": "data/runs/artifacts/v041-acceptance.json",
+      "source": {
+        "archive": "ChemClaw_Harness_v0.4.1_Final_Tool_Gate.zip",
+        "entry": "ChemClaw_Harness_v0.4.1/evidence/long-tip-final/full-zif8/runs/ZIF8-A4FC2B49D6794B18/"
+      },
+      "samples": "data/runs/artifacts/ZIF8-A4FC2B49D6794B18/samples.csv",
+      "inventory": "data/runs/artifacts/ZIF8-A4FC2B49D6794B18/inventory.csv"
+    },
+    {
+      "run_id": "CAM-3C1FF458080742C1",
+      "campaign_id": "CAM-3C1FF458080742C1",
+      "version": "v0.4",
+      "experiment": "cross_material",
+      "title": {
+        "en": "Cross-material campaign · v0.4 baseline",
+        "zh": "跨材料连续运行 · v0.4 基线"
+      },
+      "notes": {
+        "en": "Historical baseline verified by the v0.4 acceptance replay. Public artifacts are limited to the report extract.",
+        "zh": "由 v0.4 验收复核确认的历史基线。公开证据为报告摘录。"
+      },
+      "layout": null,
+      "layout_label": {
+        "en": "Unspecified",
+        "zh": "未记录"
+      },
+      "scheduling": null,
+      "strategy": null,
+      "execution_mode": "simulation",
+      "status": "completed",
+      "verification_status": "verified",
+      "samples_archived": 40,
+      "events_count": 3022,
+      "applied_trajectories": 912,
+      "audited_trajectories": 912,
+      "tips_used": null,
+      "campaign_time_s": null,
+      "report": "data/runs/artifacts/CAM-3C1FF458080742C1/report.json",
+      "audit": "data/runs/artifacts/CAM-3C1FF458080742C1/report.json",
+      "media": {},
+      "timeline": null,
+      "timeline_verified": false
+    }
+  ]
+}

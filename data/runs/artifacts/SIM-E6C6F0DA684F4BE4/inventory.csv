@@ -1,0 +1,9 @@
+﻿account,volume_uL,amounts_nmol,source_uL
+AMMONIA,3200,{},"{""AMMONIA"":""3200""}"
+DI-STOCK,4000,{},"{""DI-STOCK"":""4000""}"
+ETOH-01,1548,{},"{""ETOH-01"":""1548""}"
+ETOH-02,1548,{},"{""ETOH-02"":""1548""}"
+ETOH-03,6904,{},"{""ETOH-03"":""6904""}"
+TEOS,3000,{},"{""TEOS"":""3000""}"
+tip_liquid,0,{},{}
+liquid_waste,0,{},{}

@@ -1,0 +1,12 @@
+﻿account,volume_uL,amounts_nmol,source_uL
+AMMONIA,3200,{},"{""AMMONIA"":""3200""}"
+DI-STOCK,4000,{},"{""DI-STOCK"":""4000""}"
+ETOH-01,1548,{},"{""ETOH-01"":""1548""}"
+ETOH-02,1548,{},"{""ETOH-02"":""1548""}"
+ETOH-03,6904,{},"{""ETOH-03"":""6904""}"
+L-STOCK,9075,"{""ligand"":""11616000""}","{""L-STOCK"":""9075""}"
+TEOS,3000,{},"{""TEOS"":""3000""}"
+WATER,1725,{},"{""WATER"":""1725""}"
+ZN-STOCK,8200,"{""zn"":""656000""}","{""ZN-STOCK"":""8200""}"
+tip_liquid,0,{},{}
+liquid_waste,0,{},{}

@@ -1,0 +1,7 @@
+{
+  "run_id": "ZIF8-A4FC2B49D6794B18",
+  "source": "data/runs/artifacts/v041-acceptance.json",
+  "applied_trajectories": 308,
+  "verified_trajectories": 308,
+  "passed": true
+}

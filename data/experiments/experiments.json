@@ -1,0 +1,393 @@
+{
+  "experiments": [
+    {
+      "id": "zif8",
+      "slug": "zif8",
+      "campaignTag": "v0.3 · MuJoCo",
+      "statusBadge": {
+        "en": "Simulation verified",
+        "zh": "仿真已核验"
+      },
+      "category": {
+        "en": "ZIF-8 Synthesis",
+        "zh": "ZIF-8 合成"
+      },
+      "title": {
+        "en": "Autonomous ZIF-8 Synthesis",
+        "zh": "自主 ZIF-8 金属有机框架合成"
+      },
+      "summary": {
+        "en": "A full metal–organic framework workflow covering reagent preparation, timed aging, sampling and sample lineage across workcell layouts.",
+        "zh": "涵盖试剂配制、定时老化、取样和样品谱系的完整金属有机框架流程，已在多种工作台布局下验证。"
+      },
+      "primaryRunId": "ZIF8-6CFDD94069D84FEF",
+      "metrics": [
+        {
+          "value": 18,
+          "label": {
+            "en": "Archived samples",
+            "zh": "归档样品"
+          }
+        },
+        {
+          "value": "386/386",
+          "label": {
+            "en": "Applied paths audited",
+            "zh": "已审计应用轨迹"
+          }
+        },
+        {
+          "value": "1,291",
+          "label": {
+            "en": "Recorded events",
+            "zh": "记录事件"
+          }
+        }
+      ],
+      "chapters": {
+        "context": {
+          "en": "The v0.3 ZIF-8 campaign tests whether the same workflow can run on Grid, Services and Split workcells.",
+          "zh": "v0.3 的 ZIF-8 运行用于检验同一工作流在 Grid、Services 和 Split 三种布局中的执行能力。"
+        },
+        "protocol": {
+          "en": "The full protocol includes three working-stock preparations, nine reactions and nine characterization preparations. The scheduler tracks aging constraints for individual samples.",
+          "zh": "完整协议包含三组工作液、九组反应及九组表征制备。调度器跟踪各样品的老化约束。"
+        },
+        "reconstruction": {
+          "en": "The Grid anchor committed five layout changes. The Split layout required six after a blocked dock forced an alternate sequence.",
+          "zh": "Grid 锚点运行完成五次布局重构。Split 布局因一个 Dock 被占用而采用替代顺序，总计完成六次重构。"
+        },
+        "execution": {
+          "en": "The Grid run committed 399 protocol nodes. The v0.4.1 68 mm regression is a separate full run.",
+          "zh": "Grid 运行提交了 399 个协议节点。v0.4.1 的 68 mm 工具回归是一轮独立的完整运行。"
+        },
+        "motion": {
+          "en": "The Grid anchor applied 386 trajectories. All passed the archived application and independent audit checks.",
+          "zh": "Grid 锚点运行应用 386 条轨迹，均通过归档记录中的应用证据核对与独立审计。"
+        },
+        "workbench": {
+          "en": "The archive includes the sample and inventory tables and the recorded event stream. Select Web Feedback to inspect the structured events.",
+          "zh": "档案提供样品清单、库存账目和记录事件流。选择工作台反馈可查看结构化事件。"
+        },
+        "results": {
+          "en": "The anchor ended at event 1,291 with 18 samples archived and a reconciled liquid ledger.",
+          "zh": "锚点运行结束于第 1,291 条事件，归档 18 支样品，液体账目通过复核。"
+        },
+        "limitations": {
+          "en": "The archive validates simulated protocol state, sample accounting and motion. Physical yields, composition, particle size and unattended hardware execution remain unmeasured in this archive.",
+          "zh": "档案验证的是仿真协议状态、样品账目和运动。此档案未测量实物产率、组成、粒径或无人值守实机执行。"
+        }
+      },
+      "techSpecs": [
+        {
+          "k": {
+            "en": "Layout ID",
+            "zh": "布局标识"
+          },
+          "v": "grid"
+        },
+        {
+          "k": {
+            "en": "Scheduling",
+            "zh": "调度策略"
+          },
+          "v": "B2"
+        },
+        {
+          "k": {
+            "en": "Evidence",
+            "zh": "证据来源"
+          },
+          "v": "Run Manifest"
+        }
+      ],
+      "related": [
+        {
+          "label": {
+            "en": "Final-tool ZIF-8 regression",
+            "zh": "最终工具 ZIF-8 回归"
+          },
+          "href": "/evidence/ZIF8-A4FC2B49D6794B18"
+        },
+        {
+          "label": {
+            "en": "Evidence & benchmarks",
+            "zh": "运行证据与基准"
+          },
+          "href": "/evidence#benchmarks"
+        },
+        {
+          "label": {
+            "en": "Platform architecture",
+            "zh": "平台架构"
+          },
+          "href": "/platform#architecture"
+        },
+        {
+          "label": {
+            "en": "Version history",
+            "zh": "版本演进"
+          },
+          "href": "/development"
+        }
+      ]
+    },
+    {
+      "id": "stober",
+      "slug": "stober",
+      "campaignTag": "v0.4.1 · MuJoCo",
+      "statusBadge": {
+        "en": "Simulation verified",
+        "zh": "仿真已核验"
+      },
+      "category": {
+        "en": "Stöber SiO₂ Synthesis",
+        "zh": "Stöber SiO₂ 合成"
+      },
+      "title": {
+        "en": "Stöber Silica Synthesis",
+        "zh": "Stöber 二氧化硅纳米球自主合成"
+      },
+      "summary": {
+        "en": "A standalone silica campaign that coordinates independently timed reactions, shared stirring devices and tracked ethanol supply.",
+        "zh": "独立运行的二氧化硅仿真实验，协调独立反应时钟、共享搅拌设备和可追踪乙醇供液。"
+      },
+      "primaryRunId": "SIM-E6C6F0DA684F4BE4",
+      "metrics": [
+        {
+          "value": 18,
+          "label": {
+            "en": "Archived samples",
+            "zh": "归档样品"
+          }
+        },
+        {
+          "value": "523/523",
+          "label": {
+            "en": "Applied paths audited",
+            "zh": "已审计应用轨迹"
+          }
+        },
+        {
+          "value": "1,742",
+          "label": {
+            "en": "Recorded events",
+            "zh": "记录事件"
+          }
+        }
+      ],
+      "chapters": {
+        "context": {
+          "en": "The full v0.4.1 B2 Stöber campaign exercises device occupancy, reagent accounting and the final 68 mm tool.",
+          "zh": "v0.4.1 完整 Stöber B2 运行验证设备占用、试剂账目及最终 68 mm 工具。"
+        },
+        "protocol": {
+          "en": "Nine independent reaction clocks coordinate with a three-position stirrer. The workcell uses separate 50 mL ethanol containers.",
+          "zh": "九个独立反应时钟与三位搅拌站协同。工作台使用独立的 50 mL 乙醇瓶。"
+        },
+        "reconstruction": {
+          "en": "In the stober_v041 layout the planner places the reaction, reagent and tool modules around shared process hardware.",
+          "zh": "在 stober_v041 布局中，规划器围绕共享工艺设备布置反应、试剂与工具模块。"
+        },
+        "execution": {
+          "en": "Unified B2 scheduling interleaves preparation and stirring while observing device availability and tracking resources.",
+          "zh": "统一 B2 调度在遵守设备可用性与物料约束的前提下，在搅拌期间安排准备操作。"
+        },
+        "motion": {
+          "en": "All 523 applied paths passed independent audit. Tool clearance was evaluated within the simulated workspace envelope.",
+          "zh": "523 条应用轨迹全部通过独立审计。工具净空在仿真工作空间包络内核验。"
+        },
+        "workbench": {
+          "en": "The captured workbench includes inventory and device feedback. Each of its 1,742 event markers links to the corresponding MuJoCo replay frames.",
+          "zh": "实际工作台录屏包含库存和设备反馈，1,742 个事件标记分别对应 MuJoCo 回放帧。"
+        },
+        "results": {
+          "en": "The final-tool standalone run archived 18 samples, recorded 1,742 events and passed the final ledger checks.",
+          "zh": "最终工具的独立运行归档 18 支样品，记录 1,742 条事件，终态账目通过核验。"
+        },
+        "limitations": {
+          "en": "The archive validates simulated protocol state, sample accounting and motion. Physical yields, composition, particle size and unattended hardware execution remain unmeasured in this archive.",
+          "zh": "档案验证的是仿真协议状态、样品账目和运动。此档案未测量实物产率、组成、粒径或无人值守实机执行。"
+        }
+      },
+      "techSpecs": [
+        {
+          "k": {
+            "en": "Layout ID",
+            "zh": "布局标识"
+          },
+          "v": "stober_v041"
+        },
+        {
+          "k": {
+            "en": "Scheduling",
+            "zh": "调度策略"
+          },
+          "v": "B2"
+        },
+        {
+          "k": {
+            "en": "Evidence",
+            "zh": "证据来源"
+          },
+          "v": "Run Manifest"
+        }
+      ],
+      "related": [
+        {
+          "label": {
+            "en": "Evidence & benchmarks",
+            "zh": "运行证据与基准"
+          },
+          "href": "/evidence#benchmarks"
+        },
+        {
+          "label": {
+            "en": "Platform architecture",
+            "zh": "平台架构"
+          },
+          "href": "/platform#architecture"
+        },
+        {
+          "label": {
+            "en": "Version history",
+            "zh": "版本演进"
+          },
+          "href": "/development"
+        }
+      ]
+    },
+    {
+      "id": "cross-material",
+      "slug": "cross-material",
+      "campaignTag": "v0.4.1 · MuJoCo",
+      "statusBadge": {
+        "en": "Simulation verified",
+        "zh": "仿真已核验"
+      },
+      "category": {
+        "en": "Cross-Material Campaign",
+        "zh": "跨材料连续实验"
+      },
+      "title": {
+        "en": "Cross-Material Execution",
+        "zh": "跨材料连续执行与自主切换"
+      },
+      "summary": {
+        "en": "A continuous ZIF-8 → Stöber SiO₂ → ZIF-8 mini sequence on one simulated workcell with shared resources and two verified handoffs.",
+        "zh": "在同一仿真工作台上连续执行 ZIF-8 → Stöber SiO₂ → ZIF-8 缩小版，共享物料并核验两次交接。"
+      },
+      "primaryRunId": "CAM-AA4C4CCE39AC4AD3",
+      "metrics": [
+        {
+          "value": 40,
+          "label": {
+            "en": "Archived samples",
+            "zh": "归档样品"
+          }
+        },
+        {
+          "value": "926/926",
+          "label": {
+            "en": "Applied paths audited",
+            "zh": "已审计应用轨迹"
+          }
+        },
+        {
+          "value": "3,019",
+          "label": {
+            "en": "Recorded events",
+            "zh": "记录事件"
+          }
+        }
+      ],
+      "chapters": {
+        "context": {
+          "en": "The campaign tests whether one layout and one execution environment can carry different material workflows through successive handoffs.",
+          "zh": "该连续运行检验同一布局与执行环境能否通过逐次交接承载不同材料流程。"
+        },
+        "protocol": {
+          "en": "The sequence starts with full ZIF-8, continues through full Stöber SiO₂ and returns to a mini ZIF-8 program.",
+          "zh": "序列从完整 ZIF-8 开始，执行完整 Stöber SiO₂ 后回切到 ZIF-8 缩小版。"
+        },
+        "reconstruction": {
+          "en": "The shared_v041 layout allows rack relocation and reuse of process devices. Each handoff checks scene, applied pose, inventory and prior sample histories.",
+          "zh": "shared_v041 布局支持试剂架重定位及工艺设备复用。每次交接复核场景、应用位姿、库存和既有样品历史。"
+        },
+        "execution": {
+          "en": "The three members share the simulation clock and workcell. Together they archive 18, 18 and 4 samples.",
+          "zh": "三个成员流程共享仿真时钟与工作台，分别归档 18、18 和 4 支样品。"
+        },
+        "motion": {
+          "en": "The final-tool run audited all 926 applied paths across the three members.",
+          "zh": "最终工具版本在三个成员流程中应用 926 条轨迹，全部通过独立审计。"
+        },
+        "workbench": {
+          "en": "Both CLEAN viewpoints and the captured workbench track reference the same 3,019 events. The Workbench recording includes a 24-frame lead-in.",
+          "zh": "两路 CLEAN 视角和工作台录屏对应同一批 3,019 条事件。工作台录像保留 24 帧前导。"
+        },
+        "results": {
+          "en": "CAM-AA4C4CCE39AC4AD3 completed with 40 distinct archived samples and two verified handoffs.",
+          "zh": "CAM-AA4C4CCE39AC4AD3 完成，归档 40 支不同样品，两次交接均已核验。"
+        },
+        "limitations": {
+          "en": "The archive validates simulated protocol state, sample accounting and motion. Physical yields, composition, particle size and unattended hardware execution remain unmeasured in this archive.",
+          "zh": "档案验证的是仿真协议状态、样品账目和运动。此档案未测量实物产率、组成、粒径或无人值守实机执行。"
+        }
+      },
+      "techSpecs": [
+        {
+          "k": {
+            "en": "Layout ID",
+            "zh": "布局标识"
+          },
+          "v": "shared_v041"
+        },
+        {
+          "k": {
+            "en": "Scheduling",
+            "zh": "调度策略"
+          },
+          "v": "B2"
+        },
+        {
+          "k": {
+            "en": "Evidence",
+            "zh": "证据来源"
+          },
+          "v": "Run Manifest"
+        }
+      ],
+      "related": [
+        {
+          "label": {
+            "en": "v0.4 baseline run",
+            "zh": "v0.4 基线运行"
+          },
+          "href": "/evidence/CAM-3C1FF458080742C1"
+        },
+        {
+          "label": {
+            "en": "Evidence & benchmarks",
+            "zh": "运行证据与基准"
+          },
+          "href": "/evidence#benchmarks"
+        },
+        {
+          "label": {
+            "en": "Platform architecture",
+            "zh": "平台架构"
+          },
+          "href": "/platform#architecture"
+        },
+        {
+          "label": {
+            "en": "Version history",
+            "zh": "版本演进"
+          },
+          "href": "/development"
+        }
+      ]
+    }
+  ]
+}

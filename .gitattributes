@@ -1,0 +1,7 @@
+* text=auto eol=lf
+*.mp4 binary
+*.webp binary
+data/runs/artifacts/**/*.csv -text -diff
+data/runs/artifacts/**/timeline_sync.json -text -diff
+data/runs/artifacts/**/video_index.json -text -diff
+data/runs/artifacts/**/web_capture_index.json -text -diff

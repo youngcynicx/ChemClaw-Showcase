@@ -1,0 +1,17 @@
+{
+  "scope": "Selected fields from the archived run report",
+  "source_archive": "ChemClaw_Harness_v0.4.1_Final_Tool_Gate.zip",
+  "source_entry": "ChemClaw_Harness_v0.4.1/evidence/long-tip-final/full-stober/runs/SIM-E6C6F0DA684F4BE4/report.json",
+  "run_id": "SIM-E6C6F0DA684F4BE4",
+  "layout_id": "stober_v041",
+  "status": "completed",
+  "mode": "mujoco",
+  "motion_policy": "continuous",
+  "profile": "full",
+  "material": "Stöber SiO₂",
+  "measurement_status": "not_measured",
+  "campaign_time_s": 8360.579993449057,
+  "sim_time_s": 8360.579993449057,
+  "last_event_seq": 1742,
+  "world_revision": 562
+}

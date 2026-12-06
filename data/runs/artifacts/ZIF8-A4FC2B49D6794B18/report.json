@@ -1,0 +1,17 @@
+{
+  "scope": "Selected fields from the archived run report",
+  "source_archive": "ChemClaw_Harness_v0.4.1_Final_Tool_Gate.zip",
+  "source_entry": "ChemClaw_Harness_v0.4.1/evidence/long-tip-final/full-zif8/runs/ZIF8-A4FC2B49D6794B18/report.json",
+  "run_id": "ZIF8-A4FC2B49D6794B18",
+  "layout_id": "grid",
+  "status": "completed",
+  "mode": "mujoco",
+  "motion_policy": "continuous",
+  "profile": "full",
+  "material": "ZIF-8",
+  "measurement_status": "not_measured",
+  "campaign_time_s": 3812.651588754252,
+  "sim_time_s": 3812.651588754252,
+  "last_event_seq": 1042,
+  "world_revision": 329
+}

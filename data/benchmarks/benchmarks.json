@@ -1,0 +1,108 @@
+{
+  "layouts": {
+    "rows": [
+      {
+        "layout": "Grid",
+        "run_id": "ZIF8-6CFDD94069D84FEF",
+        "moves": 5,
+        "applied": 386,
+        "rejections": 10,
+        "events": 1291
+      },
+      {
+        "layout": "Grid",
+        "run_id": "ZIF8-D6E4B515F1F44DC0",
+        "moves": 5,
+        "applied": 386,
+        "rejections": 10,
+        "events": 1291
+      },
+      {
+        "layout": "Grid",
+        "run_id": "ZIF8-9DF6CA9E081648B4",
+        "moves": 5,
+        "applied": 386,
+        "rejections": 10,
+        "events": 1291
+      },
+      {
+        "layout": "Grid",
+        "run_id": "ZIF8-A70FFD24922946E3",
+        "moves": 5,
+        "applied": 386,
+        "rejections": 10,
+        "events": 1291
+      },
+      {
+        "layout": "Services",
+        "run_id": "ZIF8-BE0E61A417424A1A",
+        "moves": 5,
+        "applied": 386,
+        "rejections": 10,
+        "events": 1288
+      },
+      {
+        "layout": "Split",
+        "run_id": "ZIF8-5DE7BC42F9BB4CD5",
+        "moves": 6,
+        "applied": 387,
+        "rejections": 14,
+        "events": 1322
+      }
+    ],
+    "source": "data/benchmarks/layout-source.json",
+    "scope": {
+      "en": "Six full ZIF-8 runs using the same protocol and execution rules.",
+      "zh": "采用同一协议和执行规则的六次完整 ZIF-8 运行。"
+    }
+  },
+  "scheduling": {
+    "rows": [
+      {
+        "strategy": "Baseline",
+        "version": "v0.4",
+        "run_id": "SIM-37E427CF7CA94BF3",
+        "status": "completed",
+        "samples": 18,
+        "time_s": 8045.2,
+        "tips": 59,
+        "utilization": 67.1
+      },
+      {
+        "strategy": "B0",
+        "version": "v0.4.1",
+        "run_id": "SIM-056E98E4CC484776",
+        "status": "failed",
+        "samples": 12,
+        "time_s": 5827.2,
+        "tips": 47,
+        "utilization": 65.8
+      },
+      {
+        "strategy": "B1",
+        "version": "v0.4.1",
+        "run_id": "SIM-7AD7A9AAA0A94655",
+        "status": "completed",
+        "samples": 18,
+        "time_s": 10163.4,
+        "tips": 49,
+        "utilization": 53.1
+      },
+      {
+        "strategy": "B2",
+        "version": "v0.4.1",
+        "run_id": "SIM-E041BA640538421D",
+        "status": "completed",
+        "samples": 18,
+        "time_s": 8533.2,
+        "tips": 55,
+        "utilization": 63.3
+      }
+    ],
+    "source": "data/benchmarks/scheduling-source.json",
+    "scope": {
+      "en": "Historical applied-motion benchmark. The v0.4 baseline started with 120 mL ethanol; the other runs started with 100 mL. B0 stopped early. Duration follows the simulation clock.",
+      "zh": "历史应用轨迹基准。v0.4 基线的起始乙醇量为 120 mL，其余为 100 mL。B0 提前停止。时长按仿真时钟统计。"
+    }
+  }
+}

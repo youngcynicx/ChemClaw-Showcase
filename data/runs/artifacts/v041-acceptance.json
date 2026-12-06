@@ -1,0 +1,105 @@
+{
+  "source": "ChemClaw_v041_Final_Acceptance_Documents.zip / acceptance.json",
+  "release": "0.4.1",
+  "accepted": true,
+  "checks": {
+    "baseline_preserved": true,
+    "zif8_full_regression": true,
+    "50ml_vial_geometry": true,
+    "standard_three_slot_rack": true,
+    "independent_ethanol_vials": true,
+    "default_reservoir_retired": true,
+    "ethanol_100mL_to_10mL": true,
+    "b2_integrated_schedule_applied": true,
+    "multi_receiver_draw_committed": true,
+    "same_vial_repeat_aspiration": true,
+    "nine_independent_clocks": true,
+    "three_released_device_slots": true,
+    "preparation_while_stirring": true,
+    "all_characterizations_archived": true,
+    "vial_and_cap_locations_verified": true,
+    "conservation": true,
+    "all_applied_trajectories_audited": true,
+    "continuous_cross_material": true,
+    "web_pool_and_device_feedback": true,
+    "synchronized_three_track_recording": true,
+    "formal_tip_specs_long_only": true,
+    "zero_short_tip_attachment_events": true,
+    "all_current_racks_fit_68mm": true,
+    "all_registered_containers_tool_fit": true,
+    "workspace_envelope_verified_in_execution": true,
+    "full_cross_material_with_new_tool": true,
+    "new_tool_clean_and_web_timeline_match": true
+  },
+  "historical_release": {
+    "passed": true,
+    "checks": 20,
+    "archive": "ChemClaw_Harness_v0.4.1_Original_20_Gate_Evidence.zip",
+    "archive_sha256": "15b5c61c13bd3ecd266c374a3ac6e0e3ae559419315104bb505b1190430c49db",
+    "review_sha256": "2576ca48386d088006a3ce44a4d8d18300db316663aebbfee1c6fb4289d8f63c",
+    "attachment_counts_by_run": {
+      "ZIF8-2B5A5D053E41447B": {
+        "standard": 44
+      },
+      "SIM-4408F0FB51AF4B1D": {
+        "standard": 35,
+        "long": 16
+      },
+      "ZIF8-17D56B6B6F5944BA": {
+        "standard": 12
+      }
+    }
+  },
+  "recordings": {
+    "cross_material": {
+      "status": "verified",
+      "run_id": "CAM-AA4C4CCE39AC4AD3",
+      "mujo_frames": 11735,
+      "web_frames": 11759,
+      "web_offset_s": 1.0,
+      "passed": true,
+      "tracks": {
+        "overhead": {
+          "file": "overhead_clean.mp4",
+          "sha256": "c14dcad918f25d6eec4a43c8fe38043f73ff176997905fb0e08eaa3784938a90"
+        },
+        "overview": {
+          "file": "overview_clean.mp4",
+          "sha256": "b2c154833a871acc990e2da30b1cf009cd9de161bccb82d10cc9d1684805ff08"
+        },
+        "web": {
+          "file": "web_feedback.mp4",
+          "sha256": "9a8a7050222142d25811be93cfed56203a5ae1c5530d1e6d88eab51a64ac597d"
+        }
+      },
+      "events_matched": 3019,
+      "fps": 24,
+      "offset_frames": 24
+    },
+    "stober": {
+      "status": "verified",
+      "run_id": "SIM-E6C6F0DA684F4BE4",
+      "mujo_frames": 6637,
+      "web_frames": 6661,
+      "web_offset_s": 1.0,
+      "passed": true,
+      "tracks": {
+        "overhead": {
+          "file": "overhead_clean.mp4",
+          "sha256": "4bec2433c1c7d7a5131a741168a55d031f5bb50d1971ed40ea6a5a1b640e4cc5"
+        },
+        "overview": {
+          "file": "overview_clean.mp4",
+          "sha256": "a2a4c280f689735f4371f49caab49b6bc11c31f96b8f934996528a1aeb3cd6ec"
+        },
+        "web": {
+          "file": "web_feedback.mp4",
+          "sha256": "ae35cb28ae6b6f326fc19bbc56b752779d649a5897d65e68a08b37841156cb76"
+        }
+      },
+      "events_matched": 1742,
+      "fps": 24,
+      "offset_frames": 24
+    }
+  }
+}

@@ -1,0 +1,6 @@
+﻿account,volume_uL,amounts_nmol,source_uL
+L-STOCK,9525,"{""ligand"":""12192000""}","{""L-STOCK"":""9525""}"
+WATER,5475,{},"{""WATER"":""5475""}"
+ZN-STOCK,9400,"{""zn"":""752000""}","{""ZN-STOCK"":""9400""}"
+tip_liquid,0,{},{}
+liquid_waste,0,{},{}

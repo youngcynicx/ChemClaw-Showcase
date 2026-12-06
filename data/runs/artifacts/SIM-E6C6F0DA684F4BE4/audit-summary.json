@@ -1,0 +1,7 @@
+{
+  "run_id": "SIM-E6C6F0DA684F4BE4",
+  "source": "data/runs/artifacts/v041-acceptance.json",
+  "applied_trajectories": 523,
+  "verified_trajectories": 523,
+  "passed": true
+}

@@ -1,0 +1,292 @@
+{
+  "schema_version": 1,
+  "assets": [
+    {
+      "asset_id": "CAM-AA4C4CCE39AC4AD3-overview",
+      "run_id": "CAM-AA4C4CCE39AC4AD3",
+      "version": "v0.4.1",
+      "render_id": null,
+      "media_type": "video/mp4",
+      "camera": "overview",
+      "src": "public/media/CAM-AA4C4CCE39AC4AD3/overview_clean.mp4",
+      "poster": "public/posters/CAM-AA4C4CCE39AC4AD3/overview.webp",
+      "sha256": "b2c154833a871acc990e2da30b1cf009cd9de161bccb82d10cc9d1684805ff08",
+      "source_sha256": "b2c154833a871acc990e2da30b1cf009cd9de161bccb82d10cc9d1684805ff08",
+      "source": {
+        "archive": "ChemClaw_Harness_v0.4.1_Final_Tool_Gate.zip",
+        "entry": "ChemClaw_Harness_v0.4.1/recordings/long-tip-final-cross/overview_clean.mp4"
+      },
+      "timeline_ref": "data/runs/artifacts/CAM-AA4C4CCE39AC4AD3/timeline.public.json",
+      "asset_status": "published",
+      "replaces_asset_id": null,
+      "full_decode": true,
+      "duration": 488.958333,
+      "file_size": 18175804,
+      "fps": 24.0,
+      "resolution": [
+        960,
+        600
+      ],
+      "frames": 11735,
+      "codec": "h264",
+      "pixel_format": "yuv420p",
+      "pts_start_s": 0.0,
+      "audio": false
+    },
+    {
+      "asset_id": "CAM-AA4C4CCE39AC4AD3-overhead",
+      "run_id": "CAM-AA4C4CCE39AC4AD3",
+      "version": "v0.4.1",
+      "render_id": null,
+      "media_type": "video/mp4",
+      "camera": "overhead",
+      "src": "public/media/CAM-AA4C4CCE39AC4AD3/overhead_clean.mp4",
+      "poster": "public/posters/CAM-AA4C4CCE39AC4AD3/overhead.webp",
+      "sha256": "c14dcad918f25d6eec4a43c8fe38043f73ff176997905fb0e08eaa3784938a90",
+      "source_sha256": "c14dcad918f25d6eec4a43c8fe38043f73ff176997905fb0e08eaa3784938a90",
+      "source": {
+        "archive": "ChemClaw_Harness_v0.4.1_Final_Tool_Gate.zip",
+        "entry": "ChemClaw_Harness_v0.4.1/recordings/long-tip-final-cross/overhead_clean.mp4"
+      },
+      "timeline_ref": "data/runs/artifacts/CAM-AA4C4CCE39AC4AD3/timeline.public.json",
+      "asset_status": "published",
+      "replaces_asset_id": null,
+      "full_decode": true,
+      "duration": 488.958333,
+      "file_size": 19103066,
+      "fps": 24.0,
+      "resolution": [
+        960,
+        600
+      ],
+      "frames": 11735,
+      "codec": "h264",
+      "pixel_format": "yuv420p",
+      "pts_start_s": 0.0,
+      "audio": false
+    },
+    {
+      "asset_id": "CAM-AA4C4CCE39AC4AD3-web",
+      "run_id": "CAM-AA4C4CCE39AC4AD3",
+      "version": "v0.4.1",
+      "render_id": null,
+      "media_type": "video/mp4",
+      "camera": "web",
+      "src": "public/media/CAM-AA4C4CCE39AC4AD3/web_feedback.mp4",
+      "poster": "public/posters/CAM-AA4C4CCE39AC4AD3/web.webp",
+      "sha256": "9a8a7050222142d25811be93cfed56203a5ae1c5530d1e6d88eab51a64ac597d",
+      "source_sha256": "9a8a7050222142d25811be93cfed56203a5ae1c5530d1e6d88eab51a64ac597d",
+      "source": {
+        "archive": "ChemClaw_Harness_v0.4.1_Final_Tool_Gate.zip",
+        "entry": "ChemClaw_Harness_v0.4.1/recordings/long-tip-final-cross/web_feedback.mp4"
+      },
+      "timeline_ref": "data/runs/artifacts/CAM-AA4C4CCE39AC4AD3/timeline.public.json",
+      "asset_status": "published",
+      "replaces_asset_id": null,
+      "full_decode": true,
+      "duration": 489.958333,
+      "file_size": 11351881,
+      "fps": 24.0,
+      "resolution": [
+        960,
+        600
+      ],
+      "frames": 11759,
+      "codec": "h264",
+      "pixel_format": "yuv420p",
+      "pts_start_s": 0.0,
+      "audio": false
+    },
+    {
+      "asset_id": "SIM-E6C6F0DA684F4BE4-overview",
+      "run_id": "SIM-E6C6F0DA684F4BE4",
+      "version": "v0.4.1",
+      "render_id": null,
+      "media_type": "video/mp4",
+      "camera": "overview",
+      "src": "public/media/SIM-E6C6F0DA684F4BE4/overview_clean.mp4",
+      "poster": "public/posters/SIM-E6C6F0DA684F4BE4/overview.webp",
+      "sha256": "a2a4c280f689735f4371f49caab49b6bc11c31f96b8f934996528a1aeb3cd6ec",
+      "source_sha256": "a2a4c280f689735f4371f49caab49b6bc11c31f96b8f934996528a1aeb3cd6ec",
+      "source": {
+        "archive": "ChemClaw_Harness_v0.4.1_Final_Tool_Gate.zip",
+        "entry": "ChemClaw_Harness_v0.4.1/recordings/long-tip-final-stober/overview_clean.mp4"
+      },
+      "timeline_ref": "data/runs/artifacts/SIM-E6C6F0DA684F4BE4/timeline.public.json",
+      "asset_status": "published",
+      "replaces_asset_id": null,
+      "full_decode": true,
+      "duration": 276.541667,
+      "file_size": 9705751,
+      "fps": 24.0,
+      "resolution": [
+        960,
+        600
+      ],
+      "frames": 6637,
+      "codec": "h264",
+      "pixel_format": "yuv420p",
+      "pts_start_s": 0.0,
+      "audio": false
+    },
+    {
+      "asset_id": "SIM-E6C6F0DA684F4BE4-overhead",
+      "run_id": "SIM-E6C6F0DA684F4BE4",
+      "version": "v0.4.1",
+      "render_id": null,
+      "media_type": "video/mp4",
+      "camera": "overhead",
+      "src": "public/media/SIM-E6C6F0DA684F4BE4/overhead_clean.mp4",
+      "poster": "public/posters/SIM-E6C6F0DA684F4BE4/overhead.webp",
+      "sha256": "4bec2433c1c7d7a5131a741168a55d031f5bb50d1971ed40ea6a5a1b640e4cc5",
+      "source_sha256": "4bec2433c1c7d7a5131a741168a55d031f5bb50d1971ed40ea6a5a1b640e4cc5",
+      "source": {
+        "archive": "ChemClaw_Harness_v0.4.1_Final_Tool_Gate.zip",
+        "entry": "ChemClaw_Harness_v0.4.1/recordings/long-tip-final-stober/overhead_clean.mp4"
+      },
+      "timeline_ref": "data/runs/artifacts/SIM-E6C6F0DA684F4BE4/timeline.public.json",
+      "asset_status": "published",
+      "replaces_asset_id": null,
+      "full_decode": true,
+      "duration": 276.541667,
+      "file_size": 10060805,
+      "fps": 24.0,
+      "resolution": [
+        960,
+        600
+      ],
+      "frames": 6637,
+      "codec": "h264",
+      "pixel_format": "yuv420p",
+      "pts_start_s": 0.0,
+      "audio": false
+    },
+    {
+      "asset_id": "SIM-E6C6F0DA684F4BE4-web",
+      "run_id": "SIM-E6C6F0DA684F4BE4",
+      "version": "v0.4.1",
+      "render_id": null,
+      "media_type": "video/mp4",
+      "camera": "web",
+      "src": "public/media/SIM-E6C6F0DA684F4BE4/web_feedback.mp4",
+      "poster": "public/posters/SIM-E6C6F0DA684F4BE4/web.webp",
+      "sha256": "ae35cb28ae6b6f326fc19bbc56b752779d649a5897d65e68a08b37841156cb76",
+      "source_sha256": "ae35cb28ae6b6f326fc19bbc56b752779d649a5897d65e68a08b37841156cb76",
+      "source": {
+        "archive": "ChemClaw_Harness_v0.4.1_Final_Tool_Gate.zip",
+        "entry": "ChemClaw_Harness_v0.4.1/recordings/long-tip-final-stober/web_feedback.mp4"
+      },
+      "timeline_ref": "data/runs/artifacts/SIM-E6C6F0DA684F4BE4/timeline.public.json",
+      "asset_status": "published",
+      "replaces_asset_id": null,
+      "full_decode": true,
+      "duration": 277.541667,
+      "file_size": 7163217,
+      "fps": 24.0,
+      "resolution": [
+        960,
+        600
+      ],
+      "frames": 6661,
+      "codec": "h264",
+      "pixel_format": "yuv420p",
+      "pts_start_s": 0.0,
+      "audio": false
+    },
+    {
+      "asset_id": "ZIF8-6CFDD94069D84FEF-overview",
+      "run_id": "ZIF8-6CFDD94069D84FEF",
+      "version": "v0.3",
+      "render_id": null,
+      "media_type": "video/mp4",
+      "camera": "overview",
+      "src": "public/media/ZIF8-6CFDD94069D84FEF/overview.mp4",
+      "poster": "public/posters/ZIF8-6CFDD94069D84FEF/overview.webp",
+      "sha256": "1b6c27589c7745bc058e0d2d14487ee992e339d3bed5e526e53360ea9daa3744",
+      "source_sha256": "1b6c27589c7745bc058e0d2d14487ee992e339d3bed5e526e53360ea9daa3744",
+      "source": {
+        "archive": "ChemClaw_Harness_v0.3.zip",
+        "entry": "ChemClaw_Harness_v0.3/evidence/integration-full/runs/ZIF8-6CFDD94069D84FEF/video/overview.mp4"
+      },
+      "timeline_ref": "data/runs/artifacts/ZIF8-6CFDD94069D84FEF/timeline.public.json",
+      "asset_status": "published",
+      "replaces_asset_id": null,
+      "full_decode": true,
+      "duration": 481.35,
+      "file_size": 21953372,
+      "fps": 20.0,
+      "resolution": [
+        1152,
+        720
+      ],
+      "frames": 9627,
+      "codec": "h264",
+      "pixel_format": "yuv420p",
+      "pts_start_s": 0.0,
+      "audio": false
+    },
+    {
+      "asset_id": "ZIF8-6CFDD94069D84FEF-overhead",
+      "run_id": "ZIF8-6CFDD94069D84FEF",
+      "version": "v0.3",
+      "render_id": null,
+      "media_type": "video/mp4",
+      "camera": "overhead",
+      "src": "public/media/ZIF8-6CFDD94069D84FEF/overhead.mp4",
+      "poster": "public/posters/ZIF8-6CFDD94069D84FEF/overhead.webp",
+      "sha256": "5269a6769a98a3d661abc2acda90f635374c63603ce4647d3a78e7a0f13d96ae",
+      "source_sha256": "5269a6769a98a3d661abc2acda90f635374c63603ce4647d3a78e7a0f13d96ae",
+      "source": {
+        "archive": "ChemClaw_Harness_v0.3.zip",
+        "entry": "ChemClaw_Harness_v0.3/evidence/integration-full/runs/ZIF8-6CFDD94069D84FEF/video/overhead.mp4"
+      },
+      "timeline_ref": "data/runs/artifacts/ZIF8-6CFDD94069D84FEF/timeline.public.json",
+      "asset_status": "published",
+      "replaces_asset_id": null,
+      "full_decode": true,
+      "duration": 481.35,
+      "file_size": 22980322,
+      "fps": 20.0,
+      "resolution": [
+        1152,
+        720
+      ],
+      "frames": 9627,
+      "codec": "h264",
+      "pixel_format": "yuv420p",
+      "pts_start_s": 0.0,
+      "audio": false
+    },
+    {
+      "asset_id": "hero-cross-material",
+      "run_id": "CAM-AA4C4CCE39AC4AD3",
+      "version": "v0.4.1",
+      "render_id": "hero-excerpt-fe9747b3329c",
+      "media_type": "video/mp4",
+      "camera": "overview",
+      "src": "public/media/hero-cross-material.mp4",
+      "poster": "public/posters/hero-cross-material.webp",
+      "sha256": "fe9747b3329c747014e37dcb004631e54da8e9b6cfbcbe87521db8db7d75fbb0",
+      "source_asset_id": "CAM-AA4C4CCE39AC4AD3-overview",
+      "source_interval_s": [
+        24,
+        44
+      ],
+      "timeline_ref": null,
+      "asset_status": "published",
+      "replaces_asset_id": null,
+      "duration": 20.0,
+      "file_size": 570173,
+      "fps": 24.0,
+      "resolution": [
+        960,
+        600
+      ],
+      "frames": 480,
+      "codec": "h264",
+      "pixel_format": "yuv420p",
+      "pts_start_s": 0.0,
+      "audio": false
+    }
+  ]
+}

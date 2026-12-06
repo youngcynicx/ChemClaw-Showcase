@@ -1,0 +1,76 @@
+import assert from 'node:assert/strict';
+import { createHash } from 'node:crypto';
+import { readFile, readdir, stat } from 'node:fs/promises';
+import { join } from 'node:path';
+import { fileURLToPath } from 'node:url';
+
+const root = fileURLToPath(new URL('../_site/', import.meta.url));
+const read = path => readFile(join(root,path));
+const json = async path => JSON.parse(await read(path));
+const [routes, manifests, media, experiments] = await Promise.all([
+  json('data/routes.json'), json('data/runs/run-manifest.json'), json('data/media/media-manifest.json'),
+  json('data/experiments/experiments.json')
+]);
+const runs = new Map(manifests.runs.map(run => [run.run_id,run]));
+const assets = new Map(media.assets.map(asset => [asset.asset_id,asset]));
+assert.equal(runs.size,manifests.runs.length);
+assert.equal(assets.size,media.assets.length);
+assert(runs.has(manifests.featured_run_id));
+assert.equal(assets.get(manifests.hero_asset_id).run_id,manifests.featured_run_id);
+assert(Object.keys(routes).length >= 30);
+for (const [path, meta] of Object.entries(routes)) {
+  const page = (await read(path+'index.html')).toString();
+  assert(page.includes('<link rel="canonical" href="'+meta[path.split('/')[0]]+'"'));
+  assert(page.includes('hreflang="zh-Hans"'));
+  assert(page.includes('og:image'));
+}
+for (const exp of experiments.experiments) assert(runs.has(exp.primaryRunId));
+
+for (const asset of assets.values()) {
+  const video = await read(asset.src);
+  assert(runs.has(asset.run_id));
+  assert.equal(video.length,asset.file_size);
+  assert.equal(createHash('sha256').update(video).digest('hex'),asset.sha256);
+  assert(video.subarray(0,128).includes('moov'));
+  assert(video.length < 50_000_000);
+  assert((await stat(join(root, asset.poster))).size > 0);
+  if (asset.timeline_ref) assert.equal((await json(asset.timeline_ref)).run_id,asset.run_id);
+}
+const artifactFields = ['report','events','samples','inventory','audit','video_index','web_capture_index','timeline','timeline_csv','timeline_original','acceptance'];
+const cameras = { overview:'overview_frame_index', overhead:'overhead_frame_index', web:'web_frame_index' };
+for (const run of runs.values()) {
+  assert(!run.timeline_verified || run.timeline);
+  for (const field of artifactFields) {
+    for (const file of [].concat(run[field] || [])) assert((await stat(join(root,file))).isFile());
+  }
+  for (const id of Object.values(run.media)) assert.equal(assets.get(id).run_id,run.run_id);
+  if (!run.timeline) continue;
+  const timeline = await json(run.timeline);
+  assert.equal(timeline.run_id, run.run_id);
+  assert.equal(timeline.events.length,run.events_count);
+  const raw = (await read(run.events)).toString().trim().split('\n').map(line => JSON.parse(line));
+  assert.equal(raw.length,timeline.events.length);
+  for (const [i, row] of timeline.events.entries()) {
+    assert.equal(row.event_seq,raw[i].event_seq);
+    assert(row.presentation_time_s >= 0);
+    if (i) assert(row.presentation_time_s >= timeline.events[i-1].presentation_time_s);
+    if (run.media.web) assert.equal(row.web_frame_index-row.overview_frame_index,24);
+    for (const [track, key] of Object.entries(cameras)) {
+      const asset = assets.get(run.media[track]);
+      if (asset) assert(Number.isInteger(row[key]) && row[key] >= 0 && row[key] < asset.frames);
+    }
+  }
+}
+
+async function total(path) {
+  let bytes = 0;
+  for (const entry of await readdir(path,{withFileTypes:true})) {
+    assert(!/\.(zip|sqlite3|pem|key|log|xlsx)$/i.test(entry.name),entry.name);
+    const file = join(path,entry.name);
+    bytes += entry.isDirectory() ? await total(file) : (await stat(file)).size;
+  }
+  return bytes;
+}
+const bytes = await total(root);
+assert(bytes < 250_000_000);
+console.log(`Verified ${Object.keys(routes).length} routes, ${runs.size} runs, ${assets.size} videos and ${(bytes/1e6).toFixed(2)} MB of publishable assets.`);

@@ -1,0 +1,82 @@
+/* ==========================================================================
+   ChemClaw Research Portal — Mecha-Inspired Swiss Robotics Editorial Tokens
+   White #FFFFFF · Ink #202629 · Steel Mist #E9EDEF / #D3DBDE · Sand #E9E7DB
+   Maroon #3155B8 · Sky Cyan #C5F0F7 · Steel Gray #687980
+   ========================================================================== */
+
+:root {
+  /* Core Surfaces (Mecha Palette) */
+  --white: #FFFFFF;
+  --paper: #F6F7F4;
+  --paper-elevated: #FFFFFF;
+  --steel-100: #E9EDEF;
+  --steel-200: #D3DBDE;
+  --steel-gray: #687980;
+  --sand: #E9E7DB;
+  --gray-100: #EBEBEB;
+
+  /* Ink Hierarchy */
+  --ink: #202629;
+  --ink-pure: #000000;
+  --ink-60: rgba(32, 38, 41, 0.62);
+  --ink-45: rgba(32, 38, 41, 0.45);
+  --ink-muted: #687980;
+  --ink-secondary: rgba(32, 38, 41, 0.72);
+
+  /* High-Impact Accents (Restrained Focal Usage) */
+  --maroon: #3155B8;
+  --maroon-dark: #233E8A;
+  --maroon-soft: rgba(49, 85, 184, 0.09);
+  --sky: #C5F0F7;
+  --sky-deep: #1E6D7D;
+  --sky-soft: rgba(197, 240, 247, 0.35);
+
+  /* Semantic aliases for compatibility */
+  --blue: var(--maroon);
+  --blue-hover: var(--ink-pure);
+  --blue-soft: var(--maroon-soft);
+  --sage: #91A9A2;
+  --sage-deep: #3D5259;
+  --sage-soft: rgba(104, 121, 128, 0.14);
+  --amber-muted: #8C5519;
+  --amber-soft: rgba(140, 85, 25, 0.12);
+
+  /* Dark Cinema Stage for MuJoCo & Run Viewer */
+  --stage: #12151B;
+  --stage-elevated: #191D26;
+  --stage-border: rgba(255, 255, 255, 0.16);
+  --stage-ink: #F5F7F8;
+  --stage-muted: #9BA5B0;
+
+  /* Architectural 1px Hairlines */
+  --rule: rgba(32, 38, 41, 0.15);
+  --rule-strong: #202629;
+  --rule-subtle: rgba(32, 38, 41, 0.09);
+
+  /* Typography — High-Contrast Editorial Serif + Grotesque Sans */
+  --font-serif: 'Space Grotesk', 'Noto Sans SC', sans-serif;
+  --font-display: 'Space Grotesk', 'Noto Sans SC', sans-serif;
+  --font-sans: 'Inter', 'Space Grotesk', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-grotesk: 'Space Grotesk', 'Inter', 'Noto Sans SC', sans-serif;
+  --font-mono: 'IBM Plex Mono', 'JetBrains Mono', ui-monospace, monospace;
+  --font-code: 'IBM Plex Mono', ui-monospace, monospace;
+
+  /* Asymmetric Two-Column Split Metrics */
+  --sidebar-width: clamp(230px, 18vw, 292px);
+  --pad-x: clamp(20px, 3vw, 40px);
+  --grid-gap: 24px;
+  --nav-height: 68px;
+  --radius: 0px;
+
+  /* Mecha Signature Easing */
+  --ease-mecha: cubic-bezier(0.86, 0, 0.27, 0.98);
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --dur-fast: 220ms;
+  --dur-wipe: 520ms;
+}
+
+html[lang="zh"] {
+  --font-serif: 'Noto Sans SC', 'Inter', sans-serif;
+  --font-display: 'Noto Sans SC', 'Inter', sans-serif;
+  --font-sans: 'Noto Sans SC', 'Inter', sans-serif;
+}
