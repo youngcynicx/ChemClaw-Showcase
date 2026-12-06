@@ -17,3 +17,12 @@ All full tracks decoded end-to-end and were checked for per-frame presentation t
 The full tracks use H.264/yuv420p with faststart. The eight full tracks are untouched exports where faststart is already present. A null render ID preserves historical exports whose source uses no standalone render identifier. The derived hero export has its own ID and source time interval.
 
 Selected media total 121.06 MB. The staged site is approximately 135 MB. Video loads on demand and the initial hero displays its WebP poster. One complete set of cross-material tracks is about 49 MB, or roughly 2,000 fully streamed sets at 100 GB of transfer. [GitHub Pages limits](https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits).
+
+## Showcase v1.1 presentation assets
+
+| UI asset | Provenance | Scope |
+| --- | --- | --- |
+| `public/posters/showcase-v1.1/zif8-clean.webp` | CLEAN Overview of `CAM-AA4C4CCE39AC4AD3`, at 32.0 s, first member `ZIF8-41E9D10F43994798` | The figure names the CLEAN source. The layout-generalization replay continues to link to the historical Grid run, whose original video includes its HUD. |
+| `public/posters/showcase-v1.1/physical-prototype.webp` | Robot camera panel of `ChemClaw_Demo_v7_2x.mp4` at 5.5 s, cropped to remove the surrounding presentation frame | v0.1 physical prototype. [Public demonstration](https://youngcynicx.github.io/en/#chemclaw-demo). |
+
+The two v0.4.1 Web indexes bind the recorded Chinese presentation to the archived execution and corresponding camera frames. The source bundle contains no alternative same-run English capture. Its workbench presentation uses hard-coded Chinese interface labels and a capture command without a locale argument. The Showcase preserves the original videos and exposes an English field guide alongside those tracks.

@@ -1,7 +1,7 @@
 /* ==========================================================================
    ChemClaw Research Portal — Mecha-Inspired Swiss Robotics Editorial Tokens
    White #FFFFFF · Ink #202629 · Steel Mist #E9EDEF / #D3DBDE · Sand #E9E7DB
-   Maroon #3155B8 · Sky Cyan #C5F0F7 · Steel Gray #687980
+   Brand blue #3155B8 · Sky Cyan #C5F0F7 · Steel Gray #687980
    ========================================================================== */
 
 :root {
@@ -18,23 +18,23 @@
   /* Ink Hierarchy */
   --ink: #202629;
   --ink-pure: #000000;
-  --ink-60: rgba(32, 38, 41, 0.62);
-  --ink-45: rgba(32, 38, 41, 0.45);
-  --ink-muted: #687980;
+  --ink-60: rgba(32, 38, 41, 0.75);
+  --ink-45: rgba(32, 38, 41, 0.68);
+  --ink-muted: #52646a;
   --ink-secondary: rgba(32, 38, 41, 0.72);
 
   /* High-Impact Accents (Restrained Focal Usage) */
-  --maroon: #3155B8;
-  --maroon-dark: #233E8A;
-  --maroon-soft: rgba(49, 85, 184, 0.09);
+  --brand-blue: #3155B8;
+  --brand-blue-dark: #233E8A;
+  --brand-blue-soft: rgba(49, 85, 184, 0.09);
   --sky: #C5F0F7;
   --sky-deep: #1E6D7D;
   --sky-soft: rgba(197, 240, 247, 0.35);
 
   /* Semantic aliases for compatibility */
-  --blue: var(--maroon);
+  --blue: var(--brand-blue);
   --blue-hover: var(--ink-pure);
-  --blue-soft: var(--maroon-soft);
+  --blue-soft: var(--brand-blue-soft);
   --sage: #91A9A2;
   --sage-deep: #3D5259;
   --sage-soft: rgba(104, 121, 128, 0.14);

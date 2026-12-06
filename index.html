@@ -1,63 +1,29 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>ChemClaw — A Reconfigurable Platform for Autonomous Wet-Lab Experimentation</title>
-  <meta name="description" content="ChemClaw Research Portal: A Reconfigurable Platform for Autonomous Wet-Lab Robotics. Editorial robotics research showcase and experimental run archive." />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600&family=Noto+Sans+SC:wght@400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="./website/styles/tokens.css" />
-  <link rel="stylesheet" href="./website/styles/main.css" />
-  <link rel="icon" href="./public/assets/favicon.svg" type="image/svg+xml" />
+  <meta name="description" content="A bilingual experimental robotics showcase and evidence archive.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600&family=Noto+Sans+SC:wght@400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./website/styles/tokens.css">
+  <link rel="stylesheet" href="./website/styles/main.css">
+  <link rel="stylesheet" href="./website/styles/showcase.css">
+  <link rel="icon" href="./public/assets/favicon.svg" type="image/svg+xml">
 </head>
 <body>
+  <!--SKIP-->
   <div class="portal-shell" id="portal-shell">
-    <!-- Left Sticky Architectural Sidebar (Desktop) -->
-    <aside class="portal-sidebar" id="portal-sidebar" aria-label="ChemClaw Index Sidebar"></aside>
-
-    <!-- Right Scrolling Content Column -->
+    <!--SIDEBAR-->
     <div class="portal-content-col">
-      <header class="site-header" id="site-header"></header>
-      <div class="mobile-drawer" id="mobile-drawer"></div>
-
-      <main id="app-main"></main>
-
-      <footer class="site-footer" id="site-footer"></footer>
+      <header class="site-header" id="site-header"><!--HEADER--></header>
+      <main id="app-main" tabindex="-1"><!--CONTENT--></main>
+      <footer class="site-footer" id="site-footer"><!--FOOTER--></footer>
     </div>
   </div>
-
-  <!-- Fixed Bottom-Right Maroon Floating Action Card (Mecha Signature) -->
-  <button class="floating-cta" id="floating-run-cta" type="button" aria-label="Launch ChemClaw Run Viewer">
-    <span class="floating-cta-top">
-      <span class="floating-cta-kicker mono" id="floating-cta-kicker">v0.4.1 · RUN ARCHIVE</span>
-      <svg class="t-marker" width="14" height="15" viewBox="0 0 14 15" fill="none" aria-hidden="true">
-        <path d="M0 7.5H13M13 0.5V14.5" stroke="currentColor" stroke-width="1.2"/>
-      </svg>
-    </span>
-    <span class="floating-cta-label" id="floating-cta-label">Watch Run Viewer</span>
-  </button>
-
-  <!-- Full-Screen ChemClaw Run Viewer Modal (Maroon + Sky Cyan Accent Frame) -->
-  <div class="modal-backdrop" id="run-modal" role="dialog" aria-modal="true" aria-labelledby="run-modal-title">
-    <div class="modal-shell">
-      <div class="modal-header">
-        <div class="modal-header-left">
-          <span class="modal-badge">SIMULATION ARCHIVE</span>
-          <span id="run-modal-title">CHEMCLAW RUN VIEWER</span>
-        </div>
-        <button class="modal-close-btn" type="button" id="run-modal-close">
-          <span>CLOSE</span>
-          <svg width="13" height="14" viewBox="0 0 13 14" fill="none" aria-hidden="true">
-            <path d="M0 7H12M12 0.5V13.5" stroke="currentColor" stroke-width="1.2"/>
-          </svg>
-        </button>
-      </div>
-      <div id="run-modal-body"></div>
-    </div>
-  </div>
-
+  <!--MODAL-->
   <script type="module" src="./website/js/app.js"></script>
 </body>
 </html>

@@ -1,6 +1,14 @@
 import { cp, mkdir, readFile, rm, writeFile } from 'node:fs/promises';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { renderShell } from '../website/js/shell.js';
+import { renderHomePage } from '../website/pages/home.js';
+import { renderPlatformPage } from '../website/pages/platform.js';
+import { renderExperimentsOverview, renderExperimentDetail } from '../website/pages/experiments.js';
+import { renderCapabilitiesPage } from '../website/pages/capabilities.js';
+import { renderEvidencePortal, renderRunDetailPage } from '../website/pages/evidence.js';
+import { renderDevelopmentPage } from '../website/pages/development.js';
+import { renderResourcesPage } from '../website/pages/resources.js';
 
 const root = fileURLToPath(new URL('../', import.meta.url));
 const out = join(root, '_site');
@@ -8,10 +16,24 @@ const deployRoot = new URL(process.env.SITE_URL || 'https://youngcynicx.github.i
 deployRoot.pathname = deployRoot.pathname.replace(/\/+$/, '') + '/';
 const read = name => readFile(join(root, name), 'utf8');
 const json = async name => JSON.parse(await read(name));
-const [shell, project, experimentData, runData] = await Promise.all([
+const [shell, project, experimentData, runData, media, research, benchmarks, versions] = await Promise.all([
   read('index.html'), json('data/project.json'), json('data/experiments/experiments.json'),
-  json('data/runs/run-manifest.json')
+  json('data/runs/run-manifest.json'), json('data/media/media-manifest.json'), json('data/showcase/research.json'),
+  json('data/benchmarks/benchmarks.json'), json('data/versions/versions.json')
 ]);
+const featured = runData.runs.find(run => run.run_id === runData.featured_run_id);
+const [campaignReport, acceptance] = await Promise.all([json(featured.report), json(featured.acceptance)]);
+const data = { project, experiments:experimentData, runs:runData, research, benchmarks, versions, campaignReport, acceptance,
+  assets:new Map(media.assets.map(asset => [asset.asset_id,asset])) };
+const renderPages = {
+  '': renderHomePage,
+  platform: renderPlatformPage,
+  experiments: (context, sub) => sub ? renderExperimentDetail(context, sub) : renderExperimentsOverview(context),
+  capabilities: renderCapabilitiesPage,
+  evidence: (context, sub) => sub ? renderRunDetailPage(context, sub) : renderEvidencePortal(context),
+  development: renderDevelopmentPage,
+  resources: renderResourcesPage
+};
 const text = (en, zh) => ({ en, zh });
 const sections = [
   { slug: '', title: project.fullTitle, desc: text(
@@ -64,12 +86,27 @@ function render(lang, entry, depth, useDeployBase = false) {
     `<meta name="twitter:description" content="${escape(description)}">`,
     `<meta name="twitter:image" content="${escape(image)}">`
   ].join('\n  ');
+  const [section, sub] = slug.split('/');
+  const layout = renderShell(lang, slug, data);
+  const content = slug === '404'
+    ? `<section class="container section"><h1 class="h-section">${escape(title[lang])}</h1><p>${escape(description)}</p><a href="/en/">ChemClaw</a></section>`
+    : renderPages[section]({lang,data},sub).html;
   return shell.replace('<html lang="en">', `<html lang="${lang}">`)
     .replace(/<title>.*?<\/title>/, `<title>${escape(pageTitle)}</title>`)
     .replace(/<meta name="description"[^>]*>/, `<meta name="description" content="${escape(description)}">\n  ${metadata}`)
-    .replaceAll('="./website/', `="${prefix}website/`)
-    .replaceAll('="./public/', `="${prefix}public/`)
-    .replace('<main id="app-main"></main>', `<main id="app-main"><div class="container section"><h1 class="h-section">${escape(title[lang])}</h1><p>${escape(description)}</p><noscript><a href="${prefix}en/">English</a> · <a href="${prefix}zh/">中文</a></noscript></div></main>`);
+    .replace('<body>', `<body data-section="${section || 'home'}" class="${layout.sidebar ? 'has-sidebar' : 'no-sidebar'}">`)
+    .replace('<!--SKIP-->', `<a class="skip-link" href="#app-main">${lang === 'zh' ? '跳到正文' : 'Skip to content'}</a>`)
+    .replace('<!--SIDEBAR-->', () => layout.sidebar ? `<aside class="portal-sidebar" id="portal-sidebar">${layout.sidebar}</aside>` : '')
+    .replace('<!--HEADER-->', () => layout.header)
+    .replace('<!--CONTENT-->', () => content)
+    .replace('<!--FOOTER-->', () => layout.footer)
+    .replace('<!--MODAL-->', () => layout.modal)
+    .replace(/(href|src|poster)="(?:\.\/|\/)(?!\/)([^"]+)"/g, (_, attribute, path) => {
+      const [pathname, hash] = path.split('#', 2);
+      const normalized = /^(en|zh)(\/|$)/.test(path) && !pathname.endsWith('/')
+        ? `${pathname}/${hash ? '#' + hash : ''}` : path;
+      return `${attribute}="${prefix}${normalized}"`;
+    });
 }
 
 await rm(out, { recursive: true, force: true });

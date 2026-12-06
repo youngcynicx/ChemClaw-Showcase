@@ -20,3 +20,12 @@
 - Confirm the `main` workflow deploys via GitHub Actions.
 - Confirm anonymous Pages root, localized routes, JSON and MP4 HTTP responses and the error page.
 - Record deployment and current outstanding evidence in the release summary.
+
+## Showcase v1.1 regression
+
+- Inspect each built route with JavaScript disabled and verify that the substantive article, metadata, evidence links, and locale links remain present.
+- Check Chrome and Edge at 1440×900, 1280×800, 768×1024, 390×844, and 360 px width. Exercise drawer keyboard close, chapter highlighting, modal focus return, and copy feedback.
+- Confirm the home page and unopened inline replay make no MP4, full run manifest, raw event, or timeline requests. Open replay, delay media metadata, choose a recorded chapter, and verify that all tracks land on the recorded anchors.
+- Exercise default, pressed, hovered, and focused playback buttons. Check event search, category and sample filters, pagination, previous/next, state links, and the Chinese recording field guide.
+- Check the B1 and B2 trade-off and benchmark conditions against the original table. Confirm that all four home figures link to their own evidence scope.
+- Confirm that the diff leaves original run evidence, reports, history, video bytes, and deployed Pages configuration intact.

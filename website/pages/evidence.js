@@ -1,6 +1,6 @@
 import { pick } from '../js/i18n.js';
 import { assetUrl, routeUrl } from '../js/paths.js';
-import { mountRunViewer } from '../components/runViewer.js';
+import { runSlot, scheduleComparison } from '../components/research.js';
 
 const runHref = (lang, id) => routeUrl(`/${lang}/evidence/${id}`);
 
@@ -19,6 +19,22 @@ export function renderEvidencePortal({ lang, data }) {
     zif8_synthesis: 'ZIF-8', verified: t('Verified', '已核验')
   })[value] || value;
 
+  const cards = runs.map(run => `
+        <article class="col-6 run-archive-card" data-archive-run ${fields.map(([key]) => `data-${key}="${run[key] ?? ''}"`).join(' ')}>
+          <div class="archive-controls"><span class="tag tag-blue">${run.version}</span>
+            <span class="tag tag-sage">${t('Simulation verified','仿真已核验')}</span>
+            ${run.timeline_verified ? `<span class="tag">${t('Frame mapping verified','帧映射已核验')}</span>` : ''}
+          </div>
+          <h3 class="h-sub">${pick(run.title, lang)}</h3><span class="mono archive-run-id">${run.run_id}</span>
+          <p>${pick(run.notes, lang).replace('ZIF-8 mini', 'short ZIF-8 follow-up').replace('ZIF-8 缩小版', 'ZIF-8 后续小批次')}</p>
+          <div class="run-stats-row">
+            <div class="run-stat"><span>${t('Samples','样品')}</span><strong>${run.samples_archived}</strong></div>
+            <div class="run-stat"><span>${t('Recorded events','事件')}</span><strong>${run.events_count.toLocaleString()}</strong></div>
+            <div class="run-stat"><span>${t('Trajectories audited','轨迹已审计')}</span><strong>${run.audited_trajectories}/${run.applied_trajectories}</strong></div>
+          </div>
+          <a class="link-editorial" href="${runHref(lang, run.run_id)}" data-link>${t('Open run archive','打开运行档案')} →</a>
+        </article>`).join('');
+
   const html = `
     <section class="page-hero"><div class="container">
       <span class="eyebrow eyebrow-blue">${t('SIMULATION ARCHIVE','仿真档案')}</span>
@@ -26,7 +42,7 @@ export function renderEvidencePortal({ lang, data }) {
       <p class="lead">${t('Explore run records, video frame mappings and versioned comparisons from the MuJoCo archive.',
       '查看 MuJoCo 档案中的运行记录、录像帧映射与分版本对照。')}</p>
     </div></section>
-    <div class="container section">
+    <div class="container section" id="run-archives">
       <h2 class="h-sub">${t('Run archive','运行档案')}</h2>
       <div class="filter-bar">${fields.map(([key, en, cn]) => `
         <label class="filter-field">${t(en, cn)}
@@ -35,8 +51,8 @@ export function renderEvidencePortal({ lang, data }) {
               `<option value="${value}">${fieldLabel(key,value)}</option>`).join('')}
           </select>
         </label>`).join('')}</div>
-      <p id="run-count-label" class="mono" aria-live="polite"></p>
-      <div class="grid-12" id="run-archive-grid"></div>
+      <p id="run-count-label" class="mono" aria-live="polite">${t(`${runs.length} runs`, `${runs.length} 条运行`)}</p>
+      <div class="grid-12" id="run-archive-grid">${cards}</div>
     </div>
     <section class="section" id="benchmarks"><div class="container">
       <h2 class="h-sub">${t('ZIF-8 layout comparison','ZIF-8 布局对照')} · v0.3</h2>
@@ -48,6 +64,7 @@ export function renderEvidencePortal({ lang, data }) {
           <td>${row.moves}</td><td>${row.applied}</td><td>${row.rejections}</td><td>${row.events}</td></tr>`).join('')}</tbody>
       </table></div>
       <h2 class="h-sub benchmark-heading">${t('Stöber scheduling benchmark','Stöber 调度基准')} · v0.4–v0.4.1</h2>
+      ${scheduleComparison(scheduling,lang)}
       <p>${pick(scheduling.scope, lang)} <a class="link-editorial" href="${assetUrl(scheduling.source)}">${t('Source extract','来源摘录')} ↗</a></p>
       <div class="table-wrap"><table class="data-table">
         <thead><tr><th>${t('Strategy','策略')}</th><th>Run ID</th><th>${t('Status','状态')}</th><th>${t('Samples','样品')}</th>
@@ -58,33 +75,7 @@ export function renderEvidencePortal({ lang, data }) {
       </table></div>
     </div></section>`;
 
-  function mount(root) {
-    const grid = root.querySelector('#run-archive-grid');
-    const count = root.querySelector('#run-count-label');
-    const filters = [...root.querySelectorAll('[data-filter]')];
-    function renderList() {
-      const result = runs.filter(run => filters.every(sel => !sel.value || run[sel.dataset.filter] === sel.value));
-      count.textContent = t(`${result.length} of ${runs.length} runs`, `${runs.length} 条中匹配 ${result.length} 条`);
-      grid.innerHTML = result.map(run => `
-        <article class="col-6 run-archive-card">
-          <div class="archive-controls"><span class="tag tag-blue">${run.version}</span>
-            <span class="tag tag-sage">${t('Simulation verified','仿真已核验')}</span>
-            ${run.timeline_verified ? `<span class="tag">${t('Frame mapping verified','帧映射已核验')}</span>` : ''}
-          </div>
-          <h3 class="h-sub">${pick(run.title, lang)}</h3><span class="mono archive-run-id">${run.run_id}</span>
-          <p>${pick(run.notes, lang)}</p>
-          <div class="run-stats-row">
-            <div class="run-stat"><span>${t('Samples','样品')}</span><strong>${run.samples_archived}</strong></div>
-            <div class="run-stat"><span>${t('Recorded events','事件')}</span><strong>${run.events_count.toLocaleString()}</strong></div>
-            <div class="run-stat"><span>${t('Trajectories audited','轨迹已审计')}</span><strong>${run.audited_trajectories}/${run.applied_trajectories}</strong></div>
-          </div>
-          <a class="link-editorial" href="${runHref(lang, run.run_id)}" data-link>${t('Open run archive','打开运行档案')} →</a>
-        </article>`).join('') || `<p class="col-12">${t('No matching runs.','无匹配运行。')}</p>`;
-    }
-    filters.forEach(sel => sel.addEventListener('change', renderList));
-    renderList();
-  }
-  return { html, mount };
+  return { html };
 }
 
 export function renderRunDetailPage({ lang, data }, runId) {
@@ -109,16 +100,16 @@ export function renderRunDetailPage({ lang, data }, runId) {
       <div class="breadcrumb"><a href="/${lang}/evidence" data-link>${t('Evidence','运行证据')}</a> / <span>${run.run_id}</span></div>
       <span class="eyebrow eyebrow-blue">${run.version} · ${t('MUJOCO SIMULATION','MUJOCO 仿真')}</span>
       <h1 class="h-section">${pick(run.title, lang)}</h1>
-      <p class="lead">${pick(run.notes, lang)}</p>
+      <p class="lead">${pick(run.notes, lang).replace('ZIF-8 mini', 'short ZIF-8 follow-up').replace('ZIF-8 缩小版', 'ZIF-8 后续小批次')}</p>
       <div class="metrics-strip">
         ${[[run.samples_archived,'Samples archived','归档样品'],[run.events_count.toLocaleString(),'Recorded events','记录事件'],
-          [`${run.audited_trajectories}/${run.applied_trajectories}`,'Applied paths audited','已审计的应用轨迹'],
+          [`${run.audited_trajectories}/${run.applied_trajectories}`,'Applied trajectories audited','已审计的应用轨迹'],
           [run.strategy || '—','Scheduling','调度策略']].map(([value,en,cn]) =>
             `<div class="metric-block"><span class="metric-figure">${value}</span><span class="metric-label">${t(en,cn)}</span></div>`).join('')}
       </div>
     </div></section>
     <div class="container section">
-      <div id="run-detail-viewer"></div>
+      ${runSlot(run,data,lang,'run-detail-viewer')}
       <h2 class="h-sub benchmark-heading">${t('Evidence files','证据文件')}</h2>
       <div class="table-wrap"><table class="data-table"><thead><tr><th>${t('Artifact','证据项')}</th><th>${t('Access','公开状态')}</th></tr></thead>
         <tbody>${rows.map(([en,cn,value]) => `<tr><th>${t(en,cn)}</th><td>${[].concat(value || []).filter(Boolean).map((path,i) =>
@@ -126,5 +117,5 @@ export function renderRunDetailPage({ lang, data }, runId) {
           `<span class="tag">${t('Unavailable','暂无公开文件')}</span>`}</td></tr>`).join('')}</tbody>
       </table></div>
     </div>`;
-  return { html, mount: root => mountRunViewer(root.querySelector('#run-detail-viewer'), run, lang, data.assets) };
+  return { html };
 }

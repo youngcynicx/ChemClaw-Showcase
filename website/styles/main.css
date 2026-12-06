@@ -127,7 +127,7 @@ img, svg, canvas, video {
   content: '';
   width: 8px;
   height: 8px;
-  background: var(--maroon);
+  background: var(--brand-blue);
 }
 
 .sidebar-sub {
@@ -197,7 +197,7 @@ img, svg, canvas, video {
 }
 
 .sidebar-toc-item.active .toc-num {
-  color: var(--maroon);
+  color: var(--brand-blue);
   font-weight: 600;
 }
 
@@ -208,7 +208,7 @@ img, svg, canvas, video {
   bottom: -1px;
   height: 1.5px;
   width: 0%;
-  background: var(--maroon);
+  background: var(--brand-blue);
   transition: width 420ms var(--ease-mecha);
 }
 
@@ -273,7 +273,7 @@ img, svg, canvas, video {
 .status-dot {
   width: 6px;
   height: 6px;
-  background: var(--maroon);
+  background: var(--brand-blue);
   display: inline-block;
   flex-shrink: 0;
 }
@@ -436,8 +436,8 @@ img, svg, canvas, video {
 }
 
 .eyebrow-blue,
-.eyebrow-maroon {
-  color: var(--maroon);
+.eyebrow-accent {
+  color: var(--brand-blue);
 }
 
 /* Connected Rectangular + Pill Micro-Badge Motif */
@@ -482,9 +482,9 @@ img, svg, canvas, video {
   line-height: 1.25;
 }
 
-.badge-pill.is-maroon {
-  border-color: var(--maroon);
-  color: var(--maroon);
+.badge-pill.is-brand-blue {
+  border-color: var(--brand-blue);
+  color: var(--brand-blue);
 }
 
 .h-hero {
@@ -628,9 +628,9 @@ html[lang="zh"] .h-section {
 }
 
 .btn-primary {
-  background: var(--maroon);
+  background: var(--brand-blue);
   color: var(--white);
-  border-color: var(--maroon);
+  border-color: var(--brand-blue);
 }
 
 .btn-outline {
@@ -673,11 +673,11 @@ html[lang="zh"] .h-section {
 }
 
 .link-editorial:hover {
-  color: var(--maroon);
+  color: var(--brand-blue);
 }
 
 .link-editorial:hover::after {
-  background: var(--maroon);
+  background: var(--brand-blue);
   transform: scaleX(0.35);
 }
 
@@ -699,9 +699,9 @@ html[lang="zh"] .h-section {
 }
 
 .tag-blue {
-  color: var(--maroon);
+  color: var(--brand-blue);
   border-color: rgba(49, 85, 184, 0.35);
-  background: var(--maroon-soft);
+  background: var(--brand-blue-soft);
 }
 
 .tag-sage {
@@ -913,7 +913,7 @@ html[lang="zh"] .h-section {
 .vision-callout {
   margin-top: 24px;
   padding: 20px 22px;
-  border-left: 2px solid var(--maroon);
+  border-left: 2px solid var(--brand-blue);
   background: var(--sand);
 }
 
@@ -922,7 +922,7 @@ html[lang="zh"] .h-section {
   font-size: 10px;
   text-transform: uppercase;
   letter-spacing: 0.09em;
-  color: var(--maroon);
+  color: var(--brand-blue);
   margin-bottom: 8px;
 }
 
@@ -952,7 +952,7 @@ html[lang="zh"] .h-section {
 .pipeline-num {
   font-family: var(--font-mono);
   font-size: 11px;
-  color: var(--maroon);
+  color: var(--brand-blue);
   font-weight: 600;
 }
 
@@ -990,7 +990,7 @@ html[lang="zh"] .h-section {
 }
 
 .pipeline-step:hover .pipeline-arrow {
-  color: var(--maroon);
+  color: var(--brand-blue);
 }
 
 .pipeline-footnote {
@@ -1086,7 +1086,7 @@ html[lang="zh"] .h-section {
   font-size: 11px;
   color: var(--ink-60);
   background: var(--sand);
-  border-left: 2px solid var(--maroon);
+  border-left: 2px solid var(--brand-blue);
   padding: 9px 12px;
 }
 
@@ -1116,7 +1116,7 @@ html[lang="zh"] .h-section {
   font-size: 11px;
   font-weight: 600;
   letter-spacing: 0.08em;
-  color: var(--maroon);
+  color: var(--brand-blue);
 }
 
 .cap-title {
@@ -1304,7 +1304,7 @@ html[lang="zh"] .h-section {
 
 .footer-links a:hover {
   opacity: 1 !important;
-  color: var(--maroon);
+  color: var(--brand-blue);
 }
 
 .footer-bottom {
@@ -1338,7 +1338,7 @@ html[lang="zh"] .h-section {
 }
 
 /* ==========================================================================
-   7. FIXED BOTTOM-RIGHT MAROON FLOATING ACTION CARD (MECHA SIGNATURE)
+   7. FIXED BOTTOM-RIGHT BRAND BLUE FLOATING ACTION CARD (MECHA SIGNATURE)
    ========================================================================== */
 .floating-cta {
   position: fixed;
@@ -1346,7 +1346,7 @@ html[lang="zh"] .h-section {
   bottom: 24px;
   z-index: 88;
   min-width: 248px;
-  background: var(--maroon);
+  background: var(--brand-blue);
   color: var(--white);
   border: 0;
   padding: 13px 14px 16px 18px;
@@ -1425,7 +1425,7 @@ html[lang="zh"] .h-section {
   flex-wrap: wrap;
 }
 
-.breadcrumb a:hover { color: var(--maroon); }
+.breadcrumb a:hover { color: var(--brand-blue); }
 
 .depth-toggle {
   display: inline-flex;
@@ -1486,8 +1486,8 @@ html[lang="zh"] .h-section {
 
 .subnav-pill:hover,
 .subnav-pill.active {
-  color: var(--maroon);
-  border-bottom-color: var(--maroon);
+  color: var(--brand-blue);
+  border-bottom-color: var(--brand-blue);
 }
 
 /* Borderless Mecha Data Tables */
@@ -1543,7 +1543,7 @@ html[lang="zh"] .h-section {
 
 .sched-bar-fill {
   height: 100%;
-  background: var(--maroon);
+  background: var(--brand-blue);
   transition: width 300ms var(--ease);
 }
 
@@ -1570,7 +1570,7 @@ html[lang="zh"] .h-section {
 .cm-node-code {
   font-family: var(--font-mono);
   font-size: 10.5px;
-  color: var(--maroon);
+  color: var(--brand-blue);
   font-weight: 600;
   letter-spacing: 0.08em;
 }
@@ -1645,7 +1645,7 @@ html[lang="zh"] .h-section {
 }
 
 .run-archive-card:hover {
-  border-color: var(--maroon);
+  border-color: var(--brand-blue);
 }
 
 .run-stats-row {
@@ -1672,7 +1672,7 @@ html[lang="zh"] .h-section {
 }
 
 /* ==========================================================================
-   9. CHEMCLAW RUN VIEWER (DARK STAGE + SKY CYAN & MAROON ACCENTS)
+   9. CHEMCLAW RUN VIEWER (DARK STAGE + SKY CYAN & BRAND BLUE ACCENTS)
    ========================================================================== */
 .run-viewer {
   background: var(--stage);
@@ -1876,7 +1876,7 @@ html[lang="zh"] .h-section {
 }
 
 /* ==========================================================================
-   10. MAROON FRAMED MODAL (MECHA CONTACT MODAL SPIRIT)
+   10. BRAND BLUE FRAMED MODAL (MECHA CONTACT MODAL SPIRIT)
    ========================================================================== */
 .modal-backdrop {
   position: fixed;
@@ -1898,7 +1898,7 @@ html[lang="zh"] .h-section {
   max-height: 92vh;
   overflow-y: auto;
   background: var(--stage);
-  border: 1px solid var(--maroon);
+  border: 1px solid var(--brand-blue);
 }
 
 .modal-header {
@@ -1906,7 +1906,7 @@ html[lang="zh"] .h-section {
   justify-content: space-between;
   align-items: center;
   padding: 14px 20px;
-  background: var(--maroon);
+  background: var(--brand-blue);
   color: var(--white);
   font-family: var(--font-mono);
   font-size: 11px;
@@ -1974,8 +1974,8 @@ html[lang="zh"] .h-section {
 }
 
 .related-card:hover {
-  border-color: var(--maroon);
-  color: var(--maroon);
+  border-color: var(--brand-blue);
+  color: var(--brand-blue);
   background: var(--steel-100);
 }
 

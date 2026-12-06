@@ -1,24 +1,30 @@
-# ChemClaw Showcase
+# ChemClaw Showcase v1.1
 
-ChemClaw is a reconfigurable platform for autonomous wet-lab experimentation. The showcase presents versioned MuJoCo campaigns, their recordings and corresponding execution evidence in English and Simplified Chinese.
+ChemClaw is a reconfigurable robotic infrastructure research project for autonomous laboratory experimentation. ChemClaw Harness is the execution system documented in the Showcase. The simulation evidence on this site includes the Harness v0.4.1 final acceptance archive.
 
-- [Research site](https://youngcynicx.github.io/ChemClaw-Showcase/)
-- [Run manifest](data/runs/run-manifest.json)
-- [Media manifest](data/media/media-manifest.json)
-- [Release checklist](docs/WEBSITE_RELEASE_CHECKLIST.md)
+- [English site](https://youngcynicx.github.io/ChemClaw-Showcase/en/)
+- [中文网站](https://youngcynicx.github.io/ChemClaw-Showcase/zh/)
+- [Run manifest](data/runs/run-manifest.json) and [media manifest](data/media/media-manifest.json)
+- [v1.1 scope](docs/SHOWCASE_V1_1.md) and [release checklist](docs/WEBSITE_RELEASE_CHECKLIST.md)
 
 ## Preview and verify
 
-Use Node.js 22 or newer. There are no package dependencies.
+Use Node.js 22 or newer. The production build has no package dependencies.
 
 ```powershell
 node scripts/preview.mjs 4173 /ChemClaw-Showcase/
+node scripts/build.mjs
+node scripts/verify.mjs
 ```
 
-Open http://127.0.0.1:4173/ChemClaw-Showcase/. The preview server supports MP4 byte ranges and the same project subpath as GitHub Pages. Run `node scripts/build.mjs` and then `node scripts/verify.mjs` for the static release checks.
+Open http://127.0.0.1:4173/ChemClaw-Showcase/. The preview server serves MP4 byte ranges. The build writes bilingual content, routes, and metadata to `_site/`. ES modules progressively enable the Run Viewer, mobile navigation enhancements, Spatial API demo, and evidence filters.
+
+## Use the Run Viewer
+
+**Presentation** shows a single recording, verified run totals, and chapter jumps. **Research** adds camera selection, synchronized playback, search, event categories, sample filters, and per-run evidence links. Chapter buttons resolve to recorded event indices. English Web Feedback includes a field guide for the archived Chinese recording.
 
 ## Update the archive
 
-Add a run only after checking its source report, run ID and verification status. Record public evidence paths and missing artifacts in the run manifest. Add or update the media entries with the verified source checksum, PTS, frame count, frame rate, poster and timeline. Update the experiment, benchmark and version copy in both languages. Match timeline event IDs and all camera frames to the corresponding source indices. Run the local build and viewport/playback checks before pushing to `main`. GitHub Actions builds localized HTML, checks the payload and publishes the static output.
+Match every new run to its source report, ID, and verification status. Add the public artifact paths in the run manifest and register every media asset with its checksum, PTS, resolution, frame rate, poster, and timeline. Use a new render ID for a new export of the same execution and a new run ID for a new execution. Match event IDs and track frames against all source indices. Update the bilingual case study, benchmarks, and version notes as applicable. Verify the build and interaction checks before pushing to `main`, which triggers the existing GitHub Pages workflow.
 
-A new recording export for the same execution gets its own render ID and source link. A new execution gets its own run ID and independent evidence. Historical exports with no source render ID retain a null value. See the [media register](docs/MEDIA_ASSET_REGISTER.md), [render queue](docs/VIDEO_RENDER_QUEUE.md) and [run evidence map](docs/RUN_EVIDENCE_MAP.md).
+Read the [media register](docs/MEDIA_ASSET_REGISTER.md), [render queue](docs/VIDEO_RENDER_QUEUE.md), and [run evidence map](docs/RUN_EVIDENCE_MAP.md) for provenance and release boundaries.

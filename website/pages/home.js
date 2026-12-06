@@ -1,322 +1,116 @@
-import { UI, pick } from '../js/i18n.js';
-import {
-  renderVisionFixedSVG,
-  renderVisionReconfigSVG
-} from '../components/diagrams.js';
+import { pick } from '../js/i18n.js';
 import { assetUrl } from '../js/paths.js';
+import { architecture, homeSections, localized, stories } from '../components/research.js';
+import { renderVisionFixedSVG, renderVisionReconfigSVG } from '../components/diagrams.js';
 import { renderExperimentPoster } from './experiments.js';
 
-export function renderHomePage(ctx) {
-  const { lang, data, openRunModal } = ctx;
+export function renderHomePage({ lang, data }) {
   const zh = lang === 'zh';
-  const t = UI[lang];
-  const hero = t.hero;
-  const vis = t.vision;
-  const pipe = t.pipeline;
-  const expSec = t.experimentsSec;
-  const capSec = t.capabilitiesSec;
-  const evSec = t.evidenceSec;
-  const roadSec = t.roadmapSec;
+  const t = (en, cn) => zh ? cn : en;
   const featured = data.runs.runs.find(run => run.run_id === data.runs.featured_run_id);
-  const clip = data.assets.get(data.runs.hero_asset_id);
-  const heroMetrics = [
-    [featured.samples_archived, 'Samples archived', '归档样品'],
-    [featured.events_count.toLocaleString(), 'Recorded events', '记录事件'],
-    [`${featured.audited_trajectories}/${featured.applied_trajectories}`, 'Applied trajectories audited', '已审计的应用轨迹'],
-    [featured.handoffs_verified, 'Verified handoffs', '已核验的交接']
+  const hero = data.assets.get(data.runs.hero_asset_id);
+  const evidence = `/${lang}/evidence/${featured.run_id}`;
+  const readouts = [
+    [new Set(data.benchmarks.layouts.rows.map(item => item.layout)).size, t('Workcell layouts','工作台布局'), t('ZIF-8 layout study','ZIF-8 布局验证'), `/${lang}/evidence#benchmarks`],
+    [data.research.cross_material_systems.length, t('Material systems','材料体系'), t('Cross-material campaign','跨材料运行'), evidence],
+    [`${featured.audited_trajectories}/${featured.applied_trajectories}`, t('Applied trajectories audited','已审计的应用轨迹'), featured.run_id, evidence],
+    [`${Object.values(data.acceptance.checks).filter(Boolean).length}/${Object.keys(data.acceptance.checks).length}`, t('Final simulation checks','最终仿真验收项'), `Harness v${data.acceptance.release}`, assetUrl(featured.acceptance)]
   ];
 
-  const html = `
-    <!-- 01 — HERO (WHITE EDITORIAL CANVAS + OCTAGONAL SKY-CYAN VIDEO PLAY) -->
-    <section class="hero-section band-white">
-      <div class="container">
-        <div class="hero-top-row">
-          <span class="eyebrow eyebrow-blue">${zh ? '化学机器人研究平台' : 'ROBOTICS RESEARCH PLATFORM'}</span>
-        </div>
-
-        <div class="grid-12" style="align-items:stretch;">
-          <div class="col-6" style="display:flex;flex-direction:column;justify-content:center;">
-            <h1 class="h-hero">${hero.title}</h1>
-            <p class="hero-desc">${hero.desc}</p>
-            <div class="hero-cta-row">
-              <a class="btn btn-primary" href="/${lang}/platform" data-link>${hero.ctaPrimary}</a>
-              <button class="btn btn-outline" type="button" data-action="open-hero-demo">${hero.ctaSecondary}</button>
-            </div>
-          </div>
-
-          <div class="col-6">
-            <figure class="hero-media-frame">
-              <video class="hero-video" src="${assetUrl(clip.src)}" poster="${assetUrl(clip.poster)}"
-                     controls muted playsinline preload="none" width="960" height="600" aria-label="${zh ? '跨材料仿真片段' : 'Cross-material simulation excerpt'}"></video>
-              <figcaption class="hero-media-caption">
-                <div>
-                  <div class="hero-media-title">${zh ? '跨材料连续运行' : 'Cross-material campaign'}</div>
-                  <div class="hero-media-sub">${featured.run_id} · ${featured.version}</div>
-                </div>
-                <span class="tag tag-dark">MuJoCo CLEAN · 20 s</span>
-              </figcaption>
-            </figure>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- 02 — RESEARCH VISION (WHITE CANVAS + SAND CALLOUT) -->
-    <section class="section band-white" id="sec-vision" style="scroll-margin-top:72px;">
-      <div class="container">
-        <div class="section-header">
-          <div class="section-header-main">
-            <span class="section-index">
-              <svg width="10" height="10" viewBox="0 0 10 10" fill="none"><path d="M1 0V10M1 5H10" stroke="currentColor" stroke-width="1.2"/></svg>
-              ${vis.eyebrow}
-            </span>
-            <h2 class="h-section">${vis.title}</h2>
-          </div>
-          <div class="section-header-meta">
-            <div class="badge-chain">
-              <span class="badge-rect">${zh ? '固定工位' : 'FIXED'}</span>
-              <span class="badge-stem"></span>
-              <span class="badge-pill is-maroon">${zh ? '自主重构' : 'RECONFIGURABLE'}</span>
-            </div>
-          </div>
-        </div>
-
-        <div class="grid-12">
-          <div class="col-4">
-            <p class="lead">${vis.lead}</p>
-            <div class="vision-callout">
-              <div class="vision-callout-label">${vis.ourVisionLabel}</div>
-              <p style="margin:0;font-size:13.5px;color:var(--ink);line-height:1.62;">${vis.ourVisionText}</p>
-            </div>
-          </div>
-
-          <div class="col-8">
-            <div class="vision-diagram">
-              <div class="vision-col">
-                <h3 class="vision-col-title">
-                  <span>${vis.fixedTitle}</span>
-                  <span class="mono" style="font-size:10px;color:var(--ink-45);">CONVENTIONAL</span>
-                </h3>
-                <p class="vision-col-meta">${vis.fixedMeta}</p>
-                ${renderVisionFixedSVG(lang)}
-              </div>
-              <div class="vision-col">
-                <h3 class="vision-col-title">
-                  <span>${vis.reconfigTitle}</span>
-                  <span class="mono" style="font-size:10px;color:var(--maroon);">CHEMCLAW</span>
-                </h3>
-                <p class="vision-col-meta">${vis.reconfigMeta}</p>
-                ${renderVisionReconfigSVG(lang)}
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- 03 — HOW IT WORKS (STEEL MIST 100 BAND) -->
-    <section class="section band-steel-100" id="sec-pipeline" style="scroll-margin-top:72px;">
-      <div class="container">
-        <div class="section-header">
-          <div class="section-header-main">
-            <span class="section-index">
-              <svg width="10" height="10" viewBox="0 0 10 10" fill="none"><path d="M1 0V10M1 5H10" stroke="currentColor" stroke-width="1.2"/></svg>
-              ${pipe.eyebrow}
-            </span>
-            <h2 class="h-section">${pipe.title}</h2>
-          </div>
-          <div class="section-header-meta">
-            <a class="link-editorial" href="/${lang}/platform" data-link>${pipe.fullArchLink}</a>
-          </div>
-        </div>
-
-        <div class="pipeline-grid">
-          ${pipe.stages.map(s => `
-            <a class="pipeline-step" href="/${lang}${s.href}" data-link>
-              <span class="pipeline-num">${s.num}</span>
-              <span class="pipeline-verb">${s.verb}</span>
-              <h3 class="pipeline-title">${s.title}</h3>
-              <p class="pipeline-desc">${s.desc}</p>
-              <span class="pipeline-arrow">Platform →</span>
-            </a>
-          `).join('')}
-        </div>
-
-        <div class="pipeline-footnote">
-          <span>${pipe.footnote}</span>
-          <a class="link-editorial" href="/${lang}/platform#architecture" data-link>${pipe.fullArchLink}</a>
-        </div>
-      </div>
-    </section>
-
-    <!-- 04 — FEATURED EXPERIMENTS (WHITE CANVAS · MECHA INVESTMENT CASE-STUDY HAIRLINE ROWS) -->
-    <section class="section band-white" id="sec-experiments" style="scroll-margin-top:72px;">
-      <div class="container">
-        <div class="section-header">
-          <div class="section-header-main">
-            <span class="section-index">
-              <svg width="10" height="10" viewBox="0 0 10 10" fill="none"><path d="M1 0V10M1 5H10" stroke="currentColor" stroke-width="1.2"/></svg>
-              ${expSec.eyebrow}
-            </span>
-            <h2 class="h-section">${expSec.title}</h2>
-          </div>
-          <div class="section-header-meta">
-            <a class="link-editorial" href="/${lang}/experiments" data-link>${expSec.viewAll}</a>
-          </div>
-        </div>
-
-        <div class="exp-card-list">
-          ${data.experiments.experiments.map((exp, idx) => `
-            <article class="exp-card">
-              <div class="exp-card-body">
-                <div class="exp-card-meta">
-                  <span class="mono" style="font-size:11px;color:var(--maroon);font-weight:600;">0${idx + 1}</span>
-                  <span class="eyebrow">${exp.campaignTag}</span>
-                  <span class="tag tag-sage">${pick(exp.statusBadge, lang)}</span>
-                </div>
-                <h3 class="exp-card-title">${pick(exp.title, lang)}</h3>
-                <p style="margin:0;color:var(--ink-60);max-width:56ch;">${pick(exp.summary, lang)}</p>
-                ${exp.sequenceNote ? `<div class="exp-scope-note">${pick(exp.sequenceNote, lang)}</div>` : ''}
-                <!-- Mecha Borderless Tabular Metric Rows -->
-                <div class="mecha-stat-rows">
-                  ${exp.metrics.map(m => `
-                    <div class="mecha-stat-row">
-                      <span>${pick(m.label, lang)}</span>
-                      <strong>${m.value}</strong>
-                    </div>
-                  `).join('')}
-                  <div class="mecha-stat-row">
-                    <span>${zh ? '关联运行档案' : 'LINKED RUN ID'}</span>
-                    <strong>${exp.primaryRunId}</strong>
-                  </div>
-                </div>
-                <div style="margin-top:8px;display:flex;align-items:center;gap:18px;flex-wrap:wrap;">
-                  <a class="link-editorial" href="/${lang}/experiments/${exp.slug}" data-link>${expSec.exploreCta}</a>
-                  <button class="btn btn-ghost" type="button" data-open-run="${exp.primaryRunId}">${zh ? '播放录像' : 'Play Run'}</button>
-                </div>
-              </div>
-              ${renderExperimentPoster(data, exp, lang)}
-            </article>
-          `).join('')}
-        </div>
-      </div>
-    </section>
-
-    <!-- 05 — CORE CAPABILITIES (STEEL MIST 100 BAND) -->
-    <section class="section band-steel-100" id="sec-capabilities" style="scroll-margin-top:72px;">
-      <div class="container">
-        <div class="section-header">
-          <div class="section-header-main">
-            <span class="section-index">
-              <svg width="10" height="10" viewBox="0 0 10 10" fill="none"><path d="M1 0V10M1 5H10" stroke="currentColor" stroke-width="1.2"/></svg>
-              ${capSec.eyebrow}
-            </span>
-            <h2 class="h-section">${capSec.title}</h2>
-          </div>
-          <div class="section-header-meta">
-            <a class="link-editorial" href="/${lang}/capabilities" data-link>${zh ? '全部四大能力专题 →' : 'All 4 Technical Pillars →'}</a>
-          </div>
-        </div>
-
-        <div class="cap-grid">
-          ${capSec.items.map(c => `
-            <div class="cap-cell">
-              <span class="cap-big-num">${c.num}</span>
-              <h3 class="cap-title">${c.title}</h3>
-              <p class="cap-desc">${c.desc}</p>
-              <div style="margin-top:8px;">
-                <a class="link-editorial" href="/${lang}/capabilities#${c.id}" data-link>${capSec.explore}</a>
-              </div>
-            </div>
-          `).join('')}
-        </div>
-      </div>
-    </section>
-
-    <!-- 06 — SELECTED EVIDENCE (STEEL MIST 200 BAND — MECHA TEAM/STATS TONE) -->
-    <section class="section band-steel-200" id="sec-evidence" style="scroll-margin-top:72px;">
-      <div class="container">
-        <div class="section-header">
-          <div class="section-header-main">
-            <span class="section-index">
-              <svg width="10" height="10" viewBox="0 0 10 10" fill="none"><path d="M1 0V10M1 5H10" stroke="currentColor" stroke-width="1.2"/></svg>
-              ${evSec.eyebrow}
-            </span>
-            <h2 class="h-section">${evSec.title}</h2>
-          </div>
-          <div class="section-header-meta">
-            <div class="badge-chain">
-              <span class="badge-rect">RUN</span>
-              <span class="badge-stem"></span>
-              <a class="badge-pill" href="/${lang}/evidence/${featured.run_id}" data-link>${featured.run_id}</a>
-            </div>
-          </div>
-        </div>
-
-        <div class="metrics-strip">
-          ${heroMetrics.filter(([value]) => value != null).map(([value, en, cn]) => `
-            <div class="metric-block">
-              <span class="metric-figure">${value}</span>
-              <span class="metric-label">${zh ? cn : en}</span>
-            </div>
-          `).join('')}
-        </div>
-
-        <div class="evidence-disclaimer">
-          <span>${evSec.disclaimer}</span>
-          <a class="link-editorial" href="/${lang}/evidence" data-link>${evSec.cta}</a>
-        </div>
-      </div>
-    </section>
-
-    <!-- 07 — DEVELOPMENT ROADMAP (WARM SAND BAND — MECHA ESSAY SURFACE) -->
-    <section class="section band-sand" id="sec-roadmap" style="scroll-margin-top:72px;">
-      <div class="container">
-        <div class="section-header">
-          <div class="section-header-main">
-            <span class="section-index">
-              <svg width="10" height="10" viewBox="0 0 10 10" fill="none"><path d="M1 0V10M1 5H10" stroke="currentColor" stroke-width="1.2"/></svg>
-              ${roadSec.eyebrow}
-            </span>
-            <h2 class="h-section">${roadSec.title}</h2>
-          </div>
-          <div class="section-header-meta">
-            <a class="link-editorial" href="/${lang}/development" data-link>${roadSec.fullLink}</a>
-          </div>
-        </div>
-
-        <div class="roadmap-grid">
-          ${data.versions.milestones.map(ms => {
-            const tagCls = ms.status === 'completed' ? 'tag-sage' : (ms.status === 'planned' ? 'tag-blue' : '');
-            return `
-              <div class="roadmap-item">
-                <div class="roadmap-top">
-                  <span class="roadmap-ver">${ms.version}</span>
-                  <span class="tag ${tagCls}">${pick(ms.statusLabel, lang)}</span>
-                </div>
-                <h3 class="roadmap-title">${pick(ms.title, lang)}</h3>
-                <p class="roadmap-desc">${pick(ms.summary, lang)}</p>
-              </div>
-            `;
-          }).join('')}
-        </div>
-      </div>
-    </section>
-  `;
-
-  function mount(root) {
-    const video = root.querySelector('.hero-video');
-    root.querySelector('[data-action="open-hero-demo"]').addEventListener('click', () => {
-      video.pause();
-      openRunModal(featured.run_id);
-    });
-
-    root.querySelectorAll('[data-open-run]').forEach(btn => {
-      btn.addEventListener('click', () => openRunModal(btn.dataset.openRun));
-    });
-
-    return () => video.pause();
+  function section(index, title, content, className = '') {
+    const [id,en,cn] = homeSections[index];
+    return `<section class="research-section ${className}" id="${id}"><div class="container">
+      <header class="research-section-head"><p class="eyebrow eyebrow-blue">0${index+1} / ${t(en,cn)}</p><h2 class="h-section">${title}</h2></header>
+      ${content}</div></section>`;
   }
 
-  return { html, mount };
+  const capabilities = [
+    ['Workspace reconstruction','工作空间重构','Compile the bench layout from the resources and operations a protocol requires.','根据协议所需的物料与操作编译台面布局。','reconstruction'],
+    ['Reaction-aware scheduling','反应感知调度','Coordinate independent reaction clocks, devices, and shared inventories.','协调独立反应时钟、工艺设备与共享库存。','scheduling'],
+    ['Motion planning','运动规划','Resolve semantic targets and preflight dual-arm trajectories before application.','解算语义目标，并在应用双臂轨迹前完成预检。','kinematics'],
+    ['Execution traceability','执行追溯','Connect run reports, sample lineage, and recorded state to audited motion.','把运行报告、样品谱系与记录状态关联到已审计运动。','traceability']
+  ];
+
+  return { html: `
+    <section class="research-hero">
+      <div class="container research-hero-grid">
+        <div class="research-hero-copy">
+          <p class="eyebrow eyebrow-blue">${t('ChemClaw / Experimental robotics','ChemClaw / 实验机器人研究')}</p>
+          <h1>${t('The laboratory itself becomes programmable','让实验室本身成为可编程系统')}</h1>
+          <p class="research-definition">${pick(data.project.tagline, lang)}</p>
+          <p class="research-lead">${t('ChemClaw Harness turns experimental protocols into spatial plans, coordinated robotic actions, and traceable execution records.',
+            'ChemClaw Harness 将实验协议转化为空间规划、协调的机器人动作和可追溯的执行记录。')}</p>
+          <div class="research-actions">
+            <a class="btn btn-primary" href="/${lang}/platform" data-link>${t('Explore the platform','探索平台架构')} <span aria-hidden="true">→</span></a>
+            <a class="btn btn-outline" href="${evidence}" data-link data-open-run="${featured.run_id}"><span aria-hidden="true">▶</span> ${t('Explore run replay','查看运行回放')}</a>
+          </div>
+        </div>
+        <figure class="research-film">
+          <video class="hero-video" src="${assetUrl(hero.src)}" poster="${assetUrl(hero.poster)}" controls muted playsinline preload="none"
+            width="960" height="600" aria-label="${t('MuJoCo cross-material run excerpt','MuJoCo 跨材料运行片段')}" aria-describedby="hero-video-description"></video>
+          <figcaption id="hero-video-description"><div><strong>${t('Two arms. One reconfigurable workcell.','双臂协同，共用可重构工作台')}</strong>
+            <span>${t('Both arms reposition above racks and work zones during the first ZIF-8 stage.','ZIF-8 首阶段中，两台机械臂在模块架与操作区上方重新定位。')}</span></div>
+            <span class="mono film-tag">MuJoCo / 20 s</span></figcaption>
+        </figure>
+      </div>
+      <div class="container outcome-strip">
+        <p class="eyebrow">${t('Verified simulation evidence','已核验的仿真证据')}</p>
+        <div class="outcome-grid">${readouts.map(([value,label,source,href]) => `
+          <a href="${href}" ${href.startsWith('/') ? 'data-link' : ''}><strong>${value}</strong><span>${label}</span><small>${source}</small></a>`).join('')}</div>
+      </div>
+    </section>
+    <nav class="home-index" aria-label="${t('Home sections','首页章节')}">
+      <div class="container home-index-links">${homeSections.map(([id,en,cn],i) =>
+        `<a href="#${id}" data-toc-target="${id}"><span>0${i+1}</span>${t(en,cn)}</a>`).join('')}</div>
+      <details class="home-index-mobile"><summary>${t('On this page','本页目录')}</summary><div>
+        ${homeSections.map(([id,en,cn],i) => `<a href="#${id}" data-toc-target="${id}"><span>0${i+1}</span>${t(en,cn)}</a>`).join('')}
+      </div></details>
+    </nav>
+    ${section(0,t('The bottleneck is the workspace','瓶颈在工作空间'),`
+      <p class="research-lead section-lead">${t('Fixed stations encode assumptions about racks, tools, and access. A protocol change can become a hardware setup change. ChemClaw studies whether a modular workcell can reconstruct that setup from the experiment’s requirements.',
+        '固定工位预设了模块架、工具与可达空间。协议一旦变化，硬件可能需要重新布置。ChemClaw 研究模块化工作台能否根据实验需求自主重建这套布置。')}</p>
+      <div class="vision-pair">
+        <figure><figcaption><h3>${t('Fixed workcell','固定工作台')}</h3><ul><li>${t('Predefined layout','预设布局')}</li><li>${t('Task-specific fixtures','专用工装')}</li><li>${t('Manual setup','手动布置')}</li></ul></figcaption>${renderVisionFixedSVG(lang)}</figure>
+        <figure><figcaption><h3>${t('Reconfigurable workcell','可重构工作台')}</h3><ul><li>${t('Modular interfaces','模块化接口')}</li><li>${t('Dynamic planning','动态规划')}</li><li>${t('Protocol-driven execution','协议驱动执行')}</li></ul></figcaption>${renderVisionReconfigSVG(lang)}</figure>
+      </div>`)}
+    ${section(1,t('From experimental intent to audited execution','从实验意图到可审计的执行'),`
+      ${architecture(lang, true)}
+      <a class="link-editorial" href="/${lang}/platform#architecture" data-link>${t('Read the full system architecture','查看完整系统架构')} →</a>`,'band-steel-100')}
+    ${section(2,t('Three experiments, three research questions','三项实验，三个系统研究问题'),`
+      <div class="research-cases">${data.experiments.experiments.map(exp => {
+        const story = stories[exp.slug];
+        return `<article class="research-case">
+          ${renderExperimentPoster(data, exp, lang)}
+          <div class="research-case-copy"><p class="eyebrow eyebrow-blue">${localized(story.name,lang)}</p><h3>${pick(exp.category,lang)}</h3>
+            <p>${localized(story.question,lang)}</p>
+            <div class="research-actions">
+              <a class="link-editorial" href="/${lang}/experiments/${exp.slug}" data-link>${t('Read case study','阅读研究案例')} →</a>
+              <a class="btn btn-outline run-play" href="/${lang}/evidence/${exp.primaryRunId}" data-link data-open-run="${exp.primaryRunId}"><span aria-hidden="true">▶</span> ${t('Play run','播放运行')}</a>
+            </div>
+          </div>
+        </article>`;
+      }).join('')}</div>`)}
+    ${section(3,t('Where the system adapts','系统如何实现适应性'),`
+      <div class="research-capabilities">${capabilities.map(([en,cn,body,bodyZh,id]) => `
+        <article><h3>${t(en,cn)}</h3><p>${t(body,bodyZh)}</p><a class="link-editorial" href="/${lang}/capabilities#${id}" data-link>${t('Explore capability','查看能力')} →</a></article>`).join('')}</div>`,'band-steel-100')}
+    ${section(4,t('A shared workcell across material systems','同一工作台连续执行跨材料任务'),`
+      <div class="evidence-feature"><div>
+        <p>${t('ZIF-8 → Stöber SiO₂ → short ZIF-8 follow-up. Two verified handoffs carried the simulated workcell, inventory, and sample state across all three stages.',
+          '运行从 ZIF-8 切换到 Stöber SiO₂，再执行 ZIF-8 后续小批次。两次交接均通过核验，工作台、库存与样品状态贯穿三个阶段。')}</p>
+        <a class="link-editorial" href="${evidence}" data-link>${t('Inspect the run evidence','查阅本次运行证据')} →</a></div>
+        <dl><div><dt>${t('Archived samples','归档样品')}</dt><dd>${featured.samples_archived}</dd></div>
+        <div><dt>${t('Recorded events','记录事件')}</dt><dd>${featured.events_count.toLocaleString('en-US')}</dd></div>
+        <div><dt>${t('Verified handoffs','已核验交接')}</dt><dd>${featured.handoffs_verified}</dd></div></dl></div>`,'band-steel-200')}
+    ${section(5,t('Toward a perceptually grounded workcell','迈向结合感知的实机工作台'),`
+      <div class="roadmap-grid research-roadmap">${data.versions.milestones.map(ms => `
+        <article class="roadmap-item"><p class="eyebrow">${ms.status === 'planned' ? t('Planned','研究方向') : `Harness ${ms.version}`}</p>
+          <h3 class="roadmap-title">${pick(ms.title,lang)}</h3><p>${pick(ms.summary,lang)}</p></article>`).join('')}</div>
+      <a class="link-editorial" href="/${lang}/development" data-link>${t('Read the development record','查看版本演进记录')} →</a>`,'band-sand')}
+    <section class="research-section research-resources"><div class="container">
+      <h2 class="h-section">${t('Resources and related research','资源与相关研究')}</h2>
+      <div class="research-actions"><a class="link-editorial" href="/${lang}/resources" data-link>${t('Project resources','项目资源')} →</a>
+        <a class="link-editorial" href="/${lang}/platform#physical-foundations" data-link>${t('Physical prototype and digital twin','实机原型与数字孪生')} →</a>
+        <a class="link-editorial" href="${data.project.links.github}">GitHub ↗</a></div>
+    </div></section>
+  ` };
 }

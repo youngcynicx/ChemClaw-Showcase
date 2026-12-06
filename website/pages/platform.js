@@ -1,8 +1,9 @@
 import { UI, pick } from '../js/i18n.js';
-import { renderClosedLoopArchitectureSVG } from '../components/diagrams.js';
+import { architecture } from '../components/research.js';
+import { physicalFoundations, spatialDemo } from '../components/spatialDemo.js';
 
 export function renderPlatformPage(ctx) {
-  const { lang } = ctx;
+  const { lang, data } = ctx;
   const zh = lang === 'zh';
 
   let depth = 'overview'; // 'overview' | 'technical'
@@ -55,7 +56,7 @@ export function renderPlatformPage(ctx) {
     <div class="container" style="padding-block:48px 80px;">
       <!-- 01 System Overview -->
       <section id="overview" style="scroll-margin-top:130px;padding-bottom:48px;border-bottom:1px solid var(--rule);">
-        <span class="section-index">01 — SYSTEM OVERVIEW</span>
+        <span class="section-index">${zh ? '01 / 系统概览' : '01 / SYSTEM OVERVIEW'}</span>
         <h2 class="h-sub" style="margin-bottom:16px;">${zh ? '双 Franka Research 3、标准工作台与分层控制系统' : 'Dual Franka Research 3, Standardized Bench & Control Stack'}</h2>
         <div class="grid-12">
           <div class="col-7">
@@ -90,19 +91,19 @@ export function renderPlatformPage(ctx) {
 
       <!-- 02 Closed-Loop Architecture -->
       <section id="architecture" style="scroll-margin-top:130px;padding-block:48px;border-bottom:1px solid var(--rule);">
-        <span class="section-index">02 — CLOSED-LOOP SYSTEM ARCHITECTURE</span>
+        <span class="section-index">${zh ? '02 / 闭环系统架构' : '02 / CLOSED-LOOP SYSTEM ARCHITECTURE'}</span>
         <h2 class="h-sub" style="margin-bottom:12px;">${zh ? '具备状态反馈、重规划与异常恢复的闭环执行架构' : 'Closed-Loop Execution with State Feedback, Replanning & Recovery'}</h2>
         <p style="color:var(--ink-secondary);max-width:74ch;margin:0 0 22px;">
           ${zh
             ? '实验协议、空间编译、任务调度与运动规划之间并非单向开环。碰撞检测拒绝不可行路径时会触发局部重规划；运行期事件与库存状态持续回流至调度器，保障中断恢复与跨材料交接的状态一致性。'
             : 'Protocol compilation, workspace planning, scheduling, and motion generation are coupled through active feedback channels. Infeasible paths trigger pre-execution rejection and waypoint fallback, while continuous state telemetry maintains recovery consistency across campaign transitions.'}
         </p>
-        ${renderClosedLoopArchitectureSVG(lang)}
+        ${architecture(lang)}
       </section>
 
       <!-- 03 Modular Workcell -->
       <section id="workcell" style="scroll-margin-top:130px;padding-block:48px;border-bottom:1px solid var(--rule);">
-        <span class="section-index">03 — MODULAR WORKCELL</span>
+        <span class="section-index">${zh ? '03 / 模块化工作台' : '03 / MODULAR WORKCELL'}</span>
         <h2 class="h-sub" style="margin-bottom:16px;">${zh ? '标准 Dock、可换装模块与工艺设备对照' : 'Standardized Docks, Swappable Modules & Process Hardware'}</h2>
         <div class="grid-12">
           <div class="col-4 panel-card">
@@ -131,31 +132,14 @@ export function renderPlatformPage(ctx) {
 
       <!-- 04 Spatial API -->
       <section id="spatial-api" style="scroll-margin-top:130px;padding-block:48px;border-bottom:1px solid var(--rule);">
-        <span class="section-index">04 — SPATIAL API</span>
+        <span class="section-index">${zh ? '04 / Spatial API' : '04 / SPATIAL API'}</span>
         <h2 class="h-sub" style="margin-bottom:14px;">${zh ? '动态坐标变换树与语义操作目标解算' : 'Dynamic SE(3) Transform Tree & Semantic Target Resolution'}</h2>
-        <div class="grid-12">
-          <div class="col-6">
-            <p style="margin-top:0;color:var(--ink-secondary);">
-              ${zh
-                ? '实验协议只引用语义标识（例如 reagent_rack:zn_stock_2 或 stirrer:slot_s1），从不硬编码全局 XYZ 坐标。每当工作空间重构移动模块至新 Dock，Spatial API 自动合成全局变换矩阵并重新生成运动规划目标与碰撞包围盒。'
-                : 'Protocols reference semantic targets (e.g., reagent_rack:zn_stock_2 or stirrer:slot_s1) rather than hard-coded world coordinates. Whenever workspace reconstruction docks a module to a new slot, Spatial API recomputes global SE(3) frames and collision volumes automatically.'}
-            </p>
-          </div>
-          <div class="col-6">
-            <div style="background:var(--stage);color:var(--stage-ink);padding:18px 20px;font-family:var(--font-code);font-size:12px;line-height:1.7;border:1px solid var(--ink);">
-              <div style="color:#91A9A2;">// Spatial API Dynamic Target Resolution</div>
-              <div>T_world_vial = T_world_dock("D06")</div>
-              <div>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;* T_dock_module("vial_rack_9x")</div>
-              <div>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;* T_module_slot("F04_cap_approach")</div>
-              <div style="color:#7FA1F5;margin-top:8px;">→ IK_solve(FR3_R, T_world_vial)</div>
-            </div>
-          </div>
-        </div>
+        ${spatialDemo(data.research.spatial,lang)}
       </section>
 
       <!-- 05 Protocol-to-Execution -->
       <section id="compiler" style="scroll-margin-top:130px;padding-block:48px;border-bottom:1px solid var(--rule);">
-        <span class="section-index">05 — PROTOCOL COMPILER & DAG</span>
+        <span class="section-index">${zh ? '05 / 协议编译和任务图' : '05 / PROTOCOL COMPILER & DAG'}</span>
         <h2 class="h-sub" style="margin-bottom:14px;">${zh ? '将材料配方与工艺约束编译为可执行任务图' : 'Compiling Material Formulations & Process Constraints into Execution DAGs'}</h2>
         <p style="color:var(--ink-secondary);max-width:74ch;">
           ${zh
@@ -166,7 +150,7 @@ export function renderPlatformPage(ctx) {
 
       <!-- 06 Execution Infrastructure -->
       <section id="execution" style="scroll-margin-top:130px;padding-block:48px;border-bottom:1px solid var(--rule);">
-        <span class="section-index">06 — EXECUTION INFRASTRUCTURE</span>
+        <span class="section-index">${zh ? '06 / 执行基础设施' : '06 / EXECUTION INFRASTRUCTURE'}</span>
         <h2 class="h-sub" style="margin-bottom:14px;">${zh ? 'Scheduler、Runtime 与 Web 程序反馈工作台' : 'Scheduler, Runtime Engine & Web Workbench'}</h2>
         <div class="table-wrap">
           <table class="data-table">
@@ -182,13 +166,15 @@ export function renderPlatformPage(ctx) {
         </div>
       </section>
 
+      ${physicalFoundations(data,lang)}
+
       <!-- 07 Real-to-Sim-to-Real Architecture -->
       <section id="real-sim-real" style="scroll-margin-top:130px;padding-top:48px;">
-        <span class="section-index">07 — REAL-TO-SIM-TO-REAL ARCHITECTURE</span>
+        <span class="section-index">${zh ? '07 / 实机集成研究方向' : '07 / REAL-TO-SIM-TO-REAL ARCHITECTURE'}</span>
         <h2 class="h-sub" style="margin-bottom:14px;">${zh ? '从仿真验证走向顶部视觉闭环的清晰边界' : 'Explicit Boundary Between Simulation-Validated Core and Physical Vision Closed-Loop'}</h2>
         <div class="grid-12">
           <div class="col-6 panel-card" style="border-top:2.5px solid var(--sage-deep);">
-            <span class="tag tag-sage">${zh ? '当前已完成 · v0.4.1 仿真验证' : 'CURRENTLY VALIDATED · v0.4.1 SIMULATION'}</span>
+            <span class="tag tag-sage">${zh ? '当前已完成 · v0.4.1 仿真验证' : 'Harness v0.4.1 · verified simulation'}</span>
             <h3 style="margin:12px 0 8px;font-size:18px;">${zh ? '全栈空间重构、调度与轨迹审计' : 'Full-Stack Spatial Reconstruction, Scheduling & Motion Audit'}</h3>
             <ul style="margin:0;padding-left:18px;color:var(--ink-secondary);line-height:1.7;">
               <li>${zh ? '标准物理 Dock 与 Spatial API 坐标变换体系' : 'Standardized Dock interfaces and dynamic Spatial API transform tree'}</li>
@@ -197,7 +183,7 @@ export function renderPlatformPage(ctx) {
             </ul>
           </div>
           <div class="col-6 panel-card" style="border-top:2.5px solid var(--blue);">
-            <span class="tag tag-blue">${zh ? '后续演进 · v0.5 REAL–SIM–REAL' : 'PLANNED ROADMAP · v0.5 REAL–SIM–REAL'}</span>
+            <span class="tag tag-blue">${zh ? '计划中的实机集成' : 'Planned physical integration'}</span>
             <h3 style="margin:12px 0 8px;font-size:18px;">${zh ? '顶部视觉定位与实机零人工示教迁移' : 'Overhead Vision Perception & Physical Bench Reconstruction'}</h3>
             <ul style="margin:0;padding-left:18px;color:var(--ink-secondary);line-height:1.7;">
               <li>${zh ? '顶部 RGB-D 视觉识别实体模块位姿并实时同步至数字孪生' : 'Overhead RGB-D module pose estimation synced into the simulation twin'}</li>
@@ -229,28 +215,5 @@ export function renderPlatformPage(ctx) {
     </div>
   `;
 
-  function mount(root) {
-    const depthBtns = root.querySelectorAll('.depth-btn');
-    const techBlocks = root.querySelectorAll('.tech-only');
-    depthBtns.forEach(btn => {
-      btn.addEventListener('click', () => {
-        depth = btn.dataset.depth;
-        depthBtns.forEach(b => b.classList.toggle('active', b.dataset.depth === depth));
-        techBlocks.forEach(el => {
-          el.style.display = depth === 'technical' ? 'block' : 'none';
-        });
-      });
-    });
-
-    const subPills = root.querySelectorAll('.subnav-pill');
-    subPills.forEach(pill => {
-      pill.addEventListener('click', () => {
-        subPills.forEach(p => p.classList.remove('active'));
-        pill.classList.add('active');
-      });
-    });
-    return () => {};
-  }
-
-  return { html, mount };
+  return { html };
 }

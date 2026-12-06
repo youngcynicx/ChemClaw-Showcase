@@ -1,9 +1,9 @@
 // Mecha-Inspired Swiss Robotics Editorial Technical Diagrams (SVG)
-// Palette: Ink #202629 · Maroon #3155B8 · Sky #C5F0F7 · Steel #687980 / #E9EDEF
+// Palette: Ink #202629 · Brand blue #3155B8 · Sky #C5F0F7 · Steel #687980 / #E9EDEF
 
-export function renderSidebarCADSVG() {
+export function renderSidebarCADSVG(lang) {
   return `
-    <svg viewBox="0 0 280 156" width="100%" aria-label="Isometric Dual-FR3 Modular Workcell Wireframe">
+    <svg viewBox="0 0 280 156" width="100%" role="img" aria-label="${lang === 'zh' ? '双 FR3 模块化工作台轴测示意图' : 'Isometric dual-FR3 modular workcell schematic'}">
       <g fill="none" stroke="#202629" stroke-width="0.9" stroke-opacity="0.45">
         <!-- Isometric Bench Base -->
         <polygon points="140,20 264,74 140,128 16,74" fill="#FFFFFF" fill-opacity="0.55"/>
@@ -44,8 +44,8 @@ export function renderSidebarCADSVG() {
       </g>
       <!-- Spatial Transform Callout -->
       <path d="M 126 56 Q 155 28 184 74" fill="none" stroke="#3155B8" stroke-width="1" stroke-dasharray="3 2"/>
-      <text x="12" y="16" font-family="IBM Plex Mono" font-size="8.5" fill="#687980">DUAL FR3 · WORKCELL SCHEMATIC</text>
-      <text x="12" y="150" font-family="IBM Plex Mono" font-size="8" fill="#687980">SE(3) SPATIAL API</text>
+      <text x="12" y="16" font-family="IBM Plex Mono" font-size="12" fill="#41535a">DUAL FR3</text>
+      <text x="12" y="150" font-family="IBM Plex Mono" font-size="11" fill="#41535a">SE(3) SPATIAL API</text>
     </svg>
   `;
 }
@@ -54,7 +54,7 @@ export function renderVisionFixedSVG(lang) {
   const lblFixed = lang === 'zh' ? '固定螺栓工位' : 'BOLTED STATION';
   const lblManual = lang === 'zh' ? '人工示教坐标' : 'MANUAL TEACH';
   return `
-    <svg viewBox="0 0 380 140" width="100%" aria-label="Fixed Workcell Diagram">
+    <svg viewBox="0 0 380 140" width="100%" role="img" aria-label="${lang === 'zh' ? '固定工作台示意图' : 'Fixed workcell diagram'}">
       <rect x="6" y="10" width="368" height="120" fill="#FFFFFF" stroke="#202629" stroke-opacity="0.22"/>
       <g stroke="#202629" stroke-opacity="0.1" stroke-dasharray="3 3">
         <line x1="6" y1="70" x2="374" y2="70"/>
@@ -82,7 +82,7 @@ export function renderVisionFixedSVG(lang) {
 export function renderVisionReconfigSVG(lang) {
   const lblApi = lang === 'zh' ? 'Spatial API 动态解算' : 'SPATIAL API SOLVED';
   return `
-    <svg viewBox="0 0 380 140" width="100%" aria-label="Reconfigurable Workcell Diagram">
+    <svg viewBox="0 0 380 140" width="100%" role="img" aria-label="${lang === 'zh' ? '可重构工作台示意图' : 'Reconfigurable workcell diagram'}">
       <rect x="6" y="10" width="368" height="120" fill="#FFFFFF" stroke="#202629"/>
       ${[0,1,2,3].map(i => `
         <rect x="${22 + i*86}" y="24" width="74" height="42" fill="none" stroke="#687980" stroke-dasharray="3 2"/>
@@ -102,72 +102,6 @@ export function renderVisionReconfigSVG(lang) {
 
       <rect x="22" y="82" width="336" height="34" fill="#202629"/>
       <text x="190" y="103" text-anchor="middle" font-family="IBM Plex Mono" font-size="9" fill="#C5F0F7">T_world = T_dock(D_k) · T_mod · p_local  |  ${lblApi}</text>
-    </svg>
-  `;
-}
-
-export function renderClosedLoopArchitectureSVG(lang) {
-  const t = lang === 'zh'
-    ? {
-        proto: '实验协议 DAG',
-        spatial: '空间编译与 Dock',
-        sched: '自适应调度 B0–B2',
-        motion: '双臂 IK / 安全转移',
-        exec: '双 FR3 + 模块工作台',
-        trace: '事件日志 / 样品谱系',
-        fb1: '状态反馈与异常恢复闭环',
-        fb2: '不可行轨迹拒绝与重规划'
-      }
-    : {
-        proto: 'Protocol Compiler',
-        spatial: 'Workspace & Docks',
-        sched: 'Scheduler (B0–B2)',
-        motion: 'IK · Safe Transfer',
-        exec: 'Dual-FR3 Workcell',
-        trace: 'Lineage & Audit',
-        fb1: 'Continuous State Feedback & Exception Recovery Loop',
-        fb2: 'Infeasible Path Rejection & Dynamic Replanning'
-      };
-  return `
-    <svg viewBox="0 0 920 264" width="100%" aria-label="Closed-Loop System Architecture">
-      <rect x="1" y="1" width="918" height="262" fill="#FFFFFF" stroke="#202629" stroke-opacity="0.2"/>
-      <g font-family="IBM Plex Mono">
-        <rect x="24" y="42" width="132" height="68" fill="#E9EDEF" stroke="#202629"/>
-        <text x="34" y="60" font-size="9" fill="#3155B8">01 DEFINE</text>
-        <text x="34" y="82" font-size="10.5" fill="#202629">${t.proto}</text>
-
-        <rect x="176" y="42" width="136" height="68" fill="#E9EDEF" stroke="#202629"/>
-        <text x="186" y="60" font-size="9" fill="#3155B8">02 COMPILE</text>
-        <text x="186" y="82" font-size="10.5" fill="#202629">${t.spatial}</text>
-
-        <rect x="332" y="42" width="136" height="68" fill="#E9EDEF" stroke="#202629"/>
-        <text x="342" y="60" font-size="9" fill="#3155B8">03 SCHEDULE</text>
-        <text x="342" y="82" font-size="10.5" fill="#202629">${t.sched}</text>
-
-        <rect x="488" y="42" width="144" height="68" fill="#C5F0F7" stroke="#202629"/>
-        <text x="498" y="60" font-size="9" fill="#3155B8">04 PLAN</text>
-        <text x="498" y="82" font-size="10.5" fill="#202629">${t.motion}</text>
-
-        <rect x="652" y="42" width="118" height="68" fill="#202629" stroke="#202629"/>
-        <text x="662" y="60" font-size="9" fill="#C5F0F7">05 EXECUTE</text>
-        <text x="662" y="82" font-size="10" fill="#FFFFFF">${t.exec}</text>
-
-        <rect x="786" y="42" width="112" height="68" fill="#E9E7DB" stroke="#202629"/>
-        <text x="796" y="60" font-size="9" fill="#3155B8">06 VERIFY</text>
-        <text x="796" y="82" font-size="10" fill="#202629">${t.trace}</text>
-      </g>
-      <g stroke="#202629" stroke-width="1.4" fill="none">
-        <path d="M 156 76 L 176 76 M 312 76 L 332 76 M 468 76 L 488 76 M 632 76 L 652 76 M 770 76 L 786 76"/>
-      </g>
-      <path d="M 560 110 L 560 156 L 244 156 L 244 110" fill="none" stroke="#3155B8" stroke-width="1.5" stroke-dasharray="5 3"/>
-      <polygon points="244,110 239,119 249,119" fill="#3155B8"/>
-      <rect x="304" y="144" width="210" height="22" fill="#FFFFFF"/>
-      <text x="409" y="159" text-anchor="middle" font-family="IBM Plex Mono" font-size="10" fill="#3155B8">${t.fb2}</text>
-
-      <path d="M 842 110 L 842 216 L 90 216 L 90 110" fill="none" stroke="#202629" stroke-width="1.4"/>
-      <polygon points="90,110 85,119 95,119" fill="#202629"/>
-      <rect x="286" y="204" width="348" height="22" fill="#FFFFFF"/>
-      <text x="460" y="219" text-anchor="middle" font-family="IBM Plex Mono" font-size="10" fill="#202629">${t.fb1}</text>
     </svg>
   `;
 }

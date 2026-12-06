@@ -32,7 +32,7 @@
         {
           "value": "386/386",
           "label": {
-            "en": "Applied paths audited",
+            "en": "Applied trajectories audited",
             "zh": "已审计应用轨迹"
           }
         },
@@ -164,7 +164,7 @@
         {
           "value": "523/523",
           "label": {
-            "en": "Applied paths audited",
+            "en": "Applied trajectories audited",
             "zh": "已审计应用轨迹"
           }
         },
@@ -274,8 +274,8 @@
         "zh": "跨材料连续执行与自主切换"
       },
       "summary": {
-        "en": "A continuous ZIF-8 → Stöber SiO₂ → ZIF-8 mini sequence on one simulated workcell with shared resources and two verified handoffs.",
-        "zh": "在同一仿真工作台上连续执行 ZIF-8 → Stöber SiO₂ → ZIF-8 缩小版，共享物料并核验两次交接。"
+        "en": "A continuous ZIF-8 → Stöber SiO₂ → short ZIF-8 follow-up sequence on one simulated workcell with shared resources and two verified handoffs.",
+        "zh": "在同一仿真工作台上连续执行 ZIF-8 → Stöber SiO₂ → ZIF-8 后续小批次，共享物料并核验两次交接。"
       },
       "primaryRunId": "CAM-AA4C4CCE39AC4AD3",
       "metrics": [
@@ -289,7 +289,7 @@
         {
           "value": "926/926",
           "label": {
-            "en": "Applied paths audited",
+            "en": "Applied trajectories audited",
             "zh": "已审计应用轨迹"
           }
         },
@@ -307,8 +307,8 @@
           "zh": "该连续运行检验同一布局与执行环境能否通过逐次交接承载不同材料流程。"
         },
         "protocol": {
-          "en": "The sequence starts with full ZIF-8, continues through full Stöber SiO₂ and returns to a mini ZIF-8 program.",
-          "zh": "序列从完整 ZIF-8 开始，执行完整 Stöber SiO₂ 后回切到 ZIF-8 缩小版。"
+          "en": "The sequence starts with full ZIF-8, continues through full Stöber SiO₂ and returns to a short ZIF-8 follow-up.",
+          "zh": "序列从完整 ZIF-8 开始，执行完整 Stöber SiO₂ 后回切到 ZIF-8 后续小批次。"
         },
         "reconstruction": {
           "en": "The shared_v041 layout allows rack relocation and reuse of process devices. Each handoff checks scene, applied pose, inventory and prior sample histories.",

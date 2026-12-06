@@ -1,4 +1,20 @@
 import { assetUrl, readJson } from '../js/paths.js';
+import { archiveNavigatorMarkup, mountEventNavigator } from './eventNavigator.js';
+
+function feedbackGuide() {
+  return `<details class="feedback-guide" data-feedback-guide hidden>
+    <summary>Web Feedback field guide <span>Chinese-language original</span></summary>
+    <p>The recording shows the original Chinese workbench for this run. The presentation clock and event markers are synchronized with the recorded MuJoCo views.</p>
+    <dl>
+      <div><dt lang="zh">运行状态</dt><dd>Run state. <span lang="zh">执行中</span> indicates active execution, and <span lang="zh">已完成</span> indicates completion.</dd></div>
+      <div><dt lang="zh">阶段 / 批次</dt><dd>Current stage or batch identifier.</dd></div>
+      <div><dt lang="zh">已提交步骤</dt><dd>Committed protocol operations.</dd></div>
+      <div><dt lang="zh">样品归档</dt><dd>Archived samples for the campaign member shown.</dd></div>
+      <div><dt lang="zh">试剂池 / 余量</dt><dd>Reagent pools and recorded remaining volume.</dd></div>
+      <div><dt lang="zh">独立反应计时</dt><dd>Reaction clocks, device occupancy, and remaining time by sample.</dd></div>
+    </dl>
+  </details>`;
+}
 
 const tracks = ['overview', 'overhead', 'web'];
 const frameKeys = {
@@ -48,24 +64,35 @@ export function mountRunViewer(root, run, lang, assets) {
   root.innerHTML = `
     <section class="run-viewer archive-viewer" aria-label="${tr('Run viewer', '运行播放器')}">
       <div class="archive-toolbar">
-        <div><strong>${tr('Run viewer', '运行播放器')}</strong><span class="archive-run-id">${run.run_id} · ${run.version}</span></div>
-        ${available.length > 1 ? `<div class="archive-controls" role="group" aria-label="${tr('Playback mode','播放模式')}">
-          <button class="btn btn-outline active" type="button" data-mode="single" aria-pressed="true">${tr('Single view','单视角')}</button>
+        <div class="archive-id-line">
+          <button class="btn archive-copy" type="button" data-copy-run title="${tr('Copy run ID','复制运行编号')} · ${run.run_id}"
+             aria-label="${tr('Copy run ID','复制运行编号')} ${run.run_id}"><span>${run.run_id}</span><span aria-hidden="true">⧉</span></button>
+          <span class="mono">${run.version}</span><span data-copy-status role="status"></span>
+        </div>
+        <div class="archive-controls" role="group" aria-label="${tr('Viewer mode','回放模式')}">
+          <button class="btn" type="button" data-experience="presentation" aria-pressed="true">${tr('Presentation','演示模式')}</button>
+          <button class="btn" type="button" data-experience="research" aria-pressed="false">${tr('Research','研究模式')}</button>
+        </div>
+      </div>
+      <div class="archive-view-settings" data-view-settings hidden>
+        ${available.length > 1 ? `<div class="archive-controls" role="group" aria-label="${tr('Playback layout','播放布局')}">
+          <button class="btn btn-outline" type="button" data-mode="single" aria-pressed="true">${tr('Single view','单视角')}</button>
           <button class="btn btn-outline" type="button" data-mode="multi" aria-pressed="false">${tr('Multi-view','多视角')}</button>
         </div>` : ''}
-      </div>
-      <div class="archive-controls archive-tabs" role="group" aria-label="${tr('Camera or feedback','相机或反馈')}">
-        ${tracks.map(track => `<button class="btn btn-outline" type="button" data-track="${track}" aria-pressed="false">${label[track]}</button>`).join('')}
+        <div class="archive-controls archive-tabs" role="group" aria-label="${tr('Camera or feedback','相机或反馈')}">
+          ${tracks.map(track => `<button class="btn btn-outline" type="button" data-track="${track}" aria-pressed="false">${label[track]}</button>`).join('')}
+        </div>
       </div>
       <div class="archive-grid">
         ${tracks.map(track => `<figure class="archive-track" data-pane="${track}" hidden>
           <figcaption>${label[track]}</figcaption>
-          ${media[track] ? `<video muted playsinline preload="none" poster="${assetUrl(media[track].poster)}" aria-label="${label[track]}"></video>`
+          ${media[track] ? `<video muted playsinline preload="none" data-poster="${assetUrl(media[track].poster)}" aria-label="${label[track]}"></video>`
             : `<div class="archive-empty">${track === 'web' && run.events
                 ? tr('Recording unavailable. The event panel below uses the archived event stream.', '暂无录屏。下方事件面板来自归档事件流。')
                 : tr('Recording unavailable for this run.', '当前运行暂无对应录像。')}</div>`}
         </figure>`).join('')}
       </div>
+      ${!zh && media.web ? feedbackGuide() : ''}
       <div class="archive-timeline">
         ${available.length ? `<div class="archive-scrubber">
           <span>${tr('Presentation time', '录像时钟')}</span>
@@ -73,20 +100,19 @@ export function mountRunViewer(root, run, lang, assets) {
           <output data-time class="mono">0:00.00</output>
         </div>` : ''}
         <p data-status class="archive-status" role="status">${tr('Loading event archive…', '正在读取事件档案…')}</p>
-        <div class="archive-event-controls" hidden>
-          <label>${tr('Jump to recorded event','跳转至记录事件')}<select data-events></select></label>
-          <button class="btn btn-outline" type="button" data-prev aria-label="${tr('Previous event','上一事件')}">←</button>
-          <button class="btn btn-outline" type="button" data-next aria-label="${tr('Next event','下一事件')}">→</button>
-        </div>
-        <dl class="archive-event" data-event hidden></dl>
+        ${archiveNavigatorMarkup(lang,run)}
+        <dl class="replay-metrics">
+          <div><dt>${tr('Archived samples','归档样品')}</dt><dd>${run.samples_archived}</dd></div>
+          <div><dt>${tr('Applied trajectories audited','已审计的应用轨迹')}</dt><dd>${run.audited_trajectories}/${run.applied_trajectories}</dd></div>
+        </dl>
       </div>
     </section>`;
 
   const find = selector => root.querySelector(selector);
   const listen = (element, event, handler) => element?.addEventListener(event, handler, { signal });
   const video = Object.fromEntries(available.map(track => [track, find(`[data-pane="${track}"] video`)]));
+  const initialized = new Set();
   const scrub = find('[data-scrub]');
-  const select = find('[data-events]');
   const status = find('[data-status]');
   const eventPanel = find('[data-event]');
   let active = available[0] || (run.events ? 'web' : 'overview');
@@ -102,6 +128,7 @@ export function mountRunViewer(root, run, lang, assets) {
   let correctingLeader = false;
   let playbackReady = false;
   const duration = media.overview?.duration ?? media[leader]?.duration ?? 0;
+  const navigator = mountEventNavigator(root,run,lang,signal,jump,formatTime);
 
   function connectedTracks() {
     return mode === 'multi' && !Object.keys(anchors).length
@@ -125,7 +152,7 @@ export function mountRunViewer(root, run, lang, assets) {
     selectedIndex = index;
     const row = rows[index];
     const raw = records[index];
-    select.value = String(index);
+    navigator.setSelected(index);
     const details = [
       ['Event', '事件', row.event_id || row.source_event_id || `#${row.event_seq}`],
       ['Kind', '类型', row.kind],
@@ -138,6 +165,9 @@ export function mountRunViewer(root, run, lang, assets) {
     ];
     if (row.source_run_id) details.push(['Source run','来源运行',row.source_run_id]);
     if (raw?.world_revision != null) details.push(['World revision','世界状态版本',raw.world_revision]);
+    if (raw?.subject_id) details.push(['Subject','对象',raw.subject_id]);
+    if (raw?.step_id) details.push(['Step','步骤',raw.step_id]);
+    if (raw?.status) details.push(['Recorded status','记录状态',raw.status]);
     eventPanel.replaceChildren(...details.map(([en, cn, value]) => {
       const item = document.createElement('div');
       const term = document.createElement('dt');
@@ -175,6 +205,7 @@ export function mountRunViewer(root, run, lang, assets) {
 
   function ensureSource(track) {
     if (!video[track] || video[track].getAttribute('src')) return;
+    video[track].poster = video[track].dataset.poster;
     video[track].src = assetUrl(media[track].src);
     video[track].preload = 'metadata';
   }
@@ -189,6 +220,8 @@ export function mountRunViewer(root, run, lang, assets) {
       if (!shown.includes(track)) video[track]?.pause();
     }
     find('.archive-grid').classList.toggle('is-multi', mode === 'multi');
+    const guide = find('[data-feedback-guide]');
+    if (guide) guide.hidden = !shown.includes('web');
     root.querySelectorAll('[data-mode]').forEach(button => {
       button.setAttribute('aria-pressed', String(button.dataset.mode === mode));
     });
@@ -206,7 +239,7 @@ export function mountRunViewer(root, run, lang, assets) {
 
   function tick() {
     const current = video[leader];
-    if (current?.readyState >= HTMLMediaElement.HAVE_METADATA && !current.seeking && !correctingLeader) {
+    if (initialized.has(leader) && !current.seeking && !correctingLeader) {
       updateClock(toClock(leader, current.currentTime), !current.paused);
       if (mode === 'multi' && playbackReady) connectedTracks().filter(track => track !== leader)
         .forEach(track => {
@@ -220,6 +253,7 @@ export function mountRunViewer(root, run, lang, assets) {
     const element = video[track];
     listen(element, 'loadedmetadata', () => {
       align(track, presentation, 0.001);
+      initialized.add(track);
       if (track === leader && resume) {
         resume = false;
         element.play().catch(() => {});
@@ -288,9 +322,26 @@ export function mountRunViewer(root, run, lang, assets) {
     if (row.presentation_time_s != null) seek(row.presentation_time_s, false);
   }
 
-  listen(select, 'change', () => jump(Number(select.value)));
-  listen(find('[data-prev]'), 'click', () => jump(selectedIndex - 1));
-  listen(find('[data-next]'), 'click', () => jump(selectedIndex + 1));
+  root.querySelectorAll('[data-experience]').forEach(button => listen(button, 'click', () => {
+    const research = button.dataset.experience === 'research';
+    root.querySelectorAll('[data-experience]').forEach(control => control.setAttribute('aria-pressed', String(control === button)));
+    find('[data-view-settings]').hidden = !research;
+    navigator.setResearch(research);
+    if (!research) changeView('single', available[0] || active);
+  }));
+  listen(find('[data-copy-run]'), 'click', async () => {
+    try {
+      await window.navigator.clipboard.writeText(run.run_id);
+      find('[data-copy-status]').textContent = tr('Copied','已复制');
+    } catch {
+      const selection = window.getSelection();
+      const range = document.createRange();
+      range.selectNodeContents(find('[data-copy-run] span'));
+      selection.removeAllRanges();
+      selection.addRange(range);
+      find('[data-copy-status]').textContent = tr('ID selected. Press Ctrl+C to copy.','已选中编号。按 Ctrl+C 复制。');
+    }
+  });
   setLayout();
   raf = requestAnimationFrame(tick);
 
@@ -323,10 +374,7 @@ export function mountRunViewer(root, run, lang, assets) {
              `${rows.length.toLocaleString()} 条记录事件 · 暂无帧映射`))
       : tr('Event archive unavailable for this run.', '当前运行暂无公开事件档案。');
     if (rows.length) {
-      select.replaceChildren(...rows.map((row, i) => new Option(
-        `#${row.event_seq} · ${row.kind}${row.presentation_time_s != null ? ` · ${formatTime(row.presentation_time_s)}` : ''}`, i)));
-      find('.archive-event-controls').hidden = false;
-      eventPanel.hidden = false;
+      navigator.use(rows,records);
       displayEvent(0);
     }
     setLayout();

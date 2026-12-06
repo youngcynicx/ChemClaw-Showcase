@@ -23,7 +23,16 @@ for (const [path, meta] of Object.entries(routes)) {
   assert(page.includes('<link rel="canonical" href="'+meta[path.split('/')[0]]+'"'));
   assert(page.includes('hreflang="zh-Hans"'));
   assert(page.includes('og:image'));
+  assert(page.includes('name="twitter:card"'));
+  const main = page.match(/<main\b[^>]*>([\s\S]+?)<\/main>/)?.[1];
+  assert(main, path);
+  assert.equal((main.match(/<h1\b/g) || []).length,1,path);
+  assert(main.includes('<h2') || main.includes('<section'),path);
+  assert(!main.includes('<video') || /^\w+\/$/.test(path), `Eager media element: ${path}`);
 }
+const home = (await read('en/index.html')).toString();
+assert(home.includes('The laboratory itself becomes programmable'));
+assert.equal((home.match(/<section[^>]+id="sec-/g) || []).length,6);
 for (const exp of experiments.experiments) assert(runs.has(exp.primaryRunId));
 
 for (const asset of assets.values()) {

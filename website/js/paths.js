@@ -1,11 +1,11 @@
 export const siteRoot = new URL('../../', import.meta.url);
 
 export function assetUrl(path) {
-  return new URL(path, siteRoot).href;
+  return siteRoot.protocol === 'file:' ? `/${path}` : new URL(path, siteRoot).href;
 }
 
 export function routeUrl(path) {
-  const url = new URL(path.replace(/^\//, ''), siteRoot);
+  const url = new URL(path.replace(/^\//, ''), siteRoot.protocol === 'file:' ? 'https://showcase.invalid/' : siteRoot);
   if (!url.pathname.endsWith('/')) url.pathname += '/';
   return url.pathname + url.search + url.hash;
 }
