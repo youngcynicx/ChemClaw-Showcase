@@ -5,6 +5,7 @@ import { fileURLToPath } from 'node:url';
 const root = fileURLToPath(new URL('../', import.meta.url));
 const out = join(root, '_site');
 const deployRoot = new URL(process.env.SITE_URL || 'https://youngcynicx.github.io/ChemClaw-Showcase/');
+deployRoot.pathname = deployRoot.pathname.replace(/\/+$/, '') + '/';
 const read = name => readFile(join(root, name), 'utf8');
 const json = async name => JSON.parse(await read(name));
 const [shell, project, experimentData, runData] = await Promise.all([
