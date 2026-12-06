@@ -45,7 +45,7 @@ for (const asset of assets.values()) {
   assert((await stat(join(root, asset.poster))).size > 0);
   if (asset.timeline_ref) assert.equal((await json(asset.timeline_ref)).run_id,asset.run_id);
 }
-const artifactFields = ['report','events','samples','inventory','audit','video_index','web_capture_index','timeline','timeline_csv','timeline_original','acceptance'];
+const artifactFields = ['report','events','samples','inventory','audit','video_index','web_capture_index','timeline','timeline_csv','timeline_original','acceptance','recording_report'];
 const cameras = { overview:'overview_frame_index', overhead:'overhead_frame_index', web:'web_frame_index' };
 for (const run of runs.values()) {
   assert(!run.timeline_verified || run.timeline);
@@ -53,6 +53,29 @@ for (const run of runs.values()) {
     for (const file of [].concat(run[field] || [])) assert((await stat(join(root,file))).isFile());
   }
   for (const id of Object.values(run.media)) assert.equal(assets.get(id).run_id,run.run_id);
+  if (run.recording_report) {
+    const report = await json(run.recording_report);
+    assert.equal(report.run_id,run.run_id);
+    assert.equal(report.render_id,run.render_id);
+    assert.equal(report.source_event_count,run.events_count);
+    assert.equal(report.timeline_status,'verified');
+    assert.equal(report.execution_complete,true);
+    for (const track of Object.keys(cameras)) {
+      const asset = assets.get(run.media[track]);
+      const result = report.tracks[track];
+      assert.equal(asset.render_id,run.render_id);
+      assert.equal(asset.asset_status,'current');
+      assert.equal(asset.timeline_ref,run.timeline);
+      assert.equal(asset.sha256,result.sha256);
+      assert.equal(asset.frames,result.frame_count);
+      assert.equal(asset.fps,result.fps);
+      assert.deepEqual(asset.resolution,result.resolution);
+    }
+    for (const previous of run.media_history) {
+      assert.equal((await json(previous.timeline)).run_id,run.run_id);
+      for (const id of Object.values(previous.media)) assert.equal(assets.get(id).asset_status,'historical');
+    }
+  }
   if (!run.timeline) continue;
   const timeline = await json(run.timeline);
   const webIndex = run.web_capture_index ? await json(run.web_capture_index) : null;

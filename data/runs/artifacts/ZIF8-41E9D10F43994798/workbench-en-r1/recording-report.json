@@ -1,0 +1,81 @@
+{
+  "camera_provenance": {
+    "method": "first_member_frame_extraction",
+    "source_run_id": "CAM-AA4C4CCE39AC4AD3"
+  },
+  "execution_complete": true,
+  "fps": 24,
+  "last_event_seq": 956,
+  "render_id": "workbench-en-r1",
+  "run_id": "ZIF8-41E9D10F43994798",
+  "schema": "chemclaw.web-integration.recording.v1",
+  "source_event_count": 956,
+  "sync_end": {
+    "browser_frame": 3600,
+    "event_id": "ZIF8-41E9D10F43994798/000956",
+    "presentation_frame": 3576
+  },
+  "sync_start": {
+    "browser_frame": 24,
+    "event_id": "ZIF8-41E9D10F43994798/000001",
+    "presentation_frame": 0
+  },
+  "timeline_status": "verified",
+  "tracks": {
+    "overhead": {
+      "camera": "overhead",
+      "duration": 149.04166666666666,
+      "fps": 24,
+      "frame_count": 3577,
+      "full_decode": true,
+      "path": "overhead_clean.mp4",
+      "render_id": "workbench-en-r1",
+      "resolution": [
+        960,
+        600
+      ],
+      "run_id": "ZIF8-41E9D10F43994798",
+      "sha256": "1df51d9d1125744bc8dd0068b51ac2b954aea1e74b63d616864481e37a62a309",
+      "source_event_count": 956,
+      "source_sha256": "c14dcad918f25d6eec4a43c8fe38043f73ff176997905fb0e08eaa3784938a90",
+      "timeline_status": "verified"
+    },
+    "overview": {
+      "camera": "overview",
+      "duration": 149.04166666666666,
+      "fps": 24,
+      "frame_count": 3577,
+      "full_decode": true,
+      "path": "overview_clean.mp4",
+      "render_id": "workbench-en-r1",
+      "resolution": [
+        960,
+        600
+      ],
+      "run_id": "ZIF8-41E9D10F43994798",
+      "sha256": "2be822476f7c5b35c5eb00a8a25eb6c5f1a21694f4b9dfc6d4db07189b4f5b53",
+      "source_event_count": 956,
+      "source_sha256": "b2c154833a871acc990e2da30b1cf009cd9de161bccb82d10cc9d1684805ff08",
+      "timeline_status": "verified"
+    },
+    "web": {
+      "camera": "web",
+      "duration": 150.04166666666666,
+      "fps": 24,
+      "frame_count": 3601,
+      "full_decode": true,
+      "path": "web_feedback.mp4",
+      "render_id": "workbench-en-r1",
+      "resolution": [
+        1280,
+        800
+      ],
+      "run_id": "ZIF8-41E9D10F43994798",
+      "sha256": "09b2d5c0a1192ee60c24f5f819e0f9ba0c01633cc900466c1072ff5f77e5173d",
+      "source_event_count": 956,
+      "timeline_status": "verified"
+    }
+  },
+  "web_language": "en",
+  "web_offset_frames": 24
+}

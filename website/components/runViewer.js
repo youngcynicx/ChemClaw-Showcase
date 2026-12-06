@@ -92,7 +92,7 @@ export function mountRunViewer(root, run, lang, assets) {
                 : tr('Recording unavailable for this run.', '当前运行暂无对应录像。')}</div>`}
         </figure>`).join('')}
       </div>
-      ${!zh && media.web ? feedbackGuide() : ''}
+      ${!zh && media.web && media.web.language !== 'en' ? feedbackGuide() : ''}
       <div class="archive-timeline">
         ${available.length ? `<div class="archive-scrubber">
           <span>${tr('Presentation time', '录像时钟')}</span>

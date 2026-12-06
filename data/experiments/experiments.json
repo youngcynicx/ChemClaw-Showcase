@@ -3,7 +3,7 @@
     {
       "id": "zif8",
       "slug": "zif8",
-      "campaignTag": "v0.3 · MuJoCo",
+      "campaignTag": "v0.4.1 · MuJoCo · 68 mm",
       "statusBadge": {
         "en": "Simulation verified",
         "zh": "仿真已核验"
@@ -20,7 +20,7 @@
         "en": "A full metal–organic framework workflow covering reagent preparation, timed aging, sampling and sample lineage across workcell layouts.",
         "zh": "涵盖试剂配制、定时老化、取样和样品谱系的完整金属有机框架流程，已在多种工作台布局下验证。"
       },
-      "primaryRunId": "ZIF8-6CFDD94069D84FEF",
+      "primaryRunId": "ZIF8-41E9D10F43994798",
       "metrics": [
         {
           "value": 18,
@@ -30,14 +30,14 @@
           }
         },
         {
-          "value": "386/386",
+          "value": "298/298",
           "label": {
             "en": "Applied trajectories audited",
             "zh": "已审计应用轨迹"
           }
         },
         {
-          "value": "1,291",
+          "value": "956",
           "label": {
             "en": "Recorded events",
             "zh": "记录事件"
@@ -46,8 +46,8 @@
       ],
       "chapters": {
         "context": {
-          "en": "The v0.3 ZIF-8 campaign tests whether the same workflow can run on Grid, Services and Split workcells.",
-          "zh": "v0.3 的 ZIF-8 运行用于检验同一工作流在 Grid、Services 和 Split 三种布局中的执行能力。"
+          "en": "The featured recording follows the complete first member of the v0.4.1 cross-material campaign. Earlier work tested Grid, Services and Split layouts.",
+          "zh": "主推录像覆盖 v0.4.1 跨材料 Campaign 的完整首段。早期研究验证了 Grid、Services 和 Split 布局。"
         },
         "protocol": {
           "en": "The full protocol includes three working-stock preparations, nine reactions and nine characterization preparations. The scheduler tracks aging constraints for individual samples.",
@@ -58,20 +58,20 @@
           "zh": "Grid 锚点运行完成五次布局重构。Split 布局因一个 Dock 被占用而采用替代顺序，总计完成六次重构。"
         },
         "execution": {
-          "en": "The Grid run committed 399 protocol nodes. The v0.4.1 68 mm regression is a separate full run.",
-          "zh": "Grid 运行提交了 399 个协议节点。v0.4.1 的 68 mm 工具回归是一轮独立的完整运行。"
+          "en": "The featured ZIF-8 member committed 313 protocol steps, then handed the read-back workcell to Stöber.",
+          "zh": "主推 ZIF-8 成员提交了 313 个协议步骤，随后将完成状态读回的工作台交接给 Stöber。"
         },
         "motion": {
-          "en": "The Grid anchor applied 386 trajectories. All passed the archived application and independent audit checks.",
-          "zh": "Grid 锚点运行应用 386 条轨迹，均通过归档记录中的应用证据核对与独立审计。"
+          "en": "All 298 applied trajectories in the featured member passed audit.",
+          "zh": "主推成员的 298 条应用轨迹全部通过审计。"
         },
         "workbench": {
-          "en": "The archive includes the sample and inventory tables and the recorded event stream. Select Web Feedback to inspect the structured events.",
-          "zh": "档案提供样品清单、库存账目和记录事件流。选择工作台反馈可查看结构化事件。"
+          "en": "Open Web Feedback for committed program state, reagent pools, and reaction clocks synchronized to both camera tracks.",
+          "zh": "选择工作台反馈，可查看与两路相机同步的程序状态、试剂池和反应时钟。"
         },
         "results": {
-          "en": "The anchor ended at event 1,291 with 18 samples archived and a reconciled liquid ledger.",
-          "zh": "锚点运行结束于第 1,291 条事件，归档 18 支样品，液体账目通过复核。"
+          "en": "The featured member ended at event 956, with 18 samples archived and the liquid ledger reconciled.",
+          "zh": "主推成员结束于第 956 条事件，归档 18 支样品，液体账目通过复核。"
         },
         "limitations": {
           "en": "The archive validates simulated protocol state, sample accounting and motion. Physical yields, composition, particle size and unattended hardware execution remain unmeasured in this archive.",
@@ -84,7 +84,7 @@
             "en": "Layout ID",
             "zh": "布局标识"
           },
-          "v": "grid"
+          "v": "shared_v041"
         },
         {
           "k": {
@@ -129,6 +129,13 @@
             "zh": "版本演进"
           },
           "href": "/development"
+        },
+        {
+          "href": "/evidence/ZIF8-6CFDD94069D84FEF",
+          "label": {
+            "en": "Historical Grid campaign",
+            "zh": "历史 Grid 运行"
+          }
         }
       ]
     },

@@ -104,5 +104,28 @@
       "en": "Historical applied-motion benchmark. The v0.4 baseline started with 120 mL ethanol; the other runs started with 100 mL. B0 stopped early. Duration follows the simulation clock.",
       "zh": "历史应用轨迹基准。v0.4 基线的起始乙醇量为 120 mL，其余为 100 mL。B0 提前停止。时长按仿真时钟统计。"
     }
-  }
+  },
+  "recording_integration": [
+    {
+      "run_id": "CAM-AA4C4CCE39AC4AD3",
+      "render_id": "workbench-en-r1",
+      "events_count": 3019,
+      "timeline": "data/runs/artifacts/CAM-AA4C4CCE39AC4AD3/workbench-en-r1/timeline.public.json",
+      "recording_report": "data/runs/artifacts/CAM-AA4C4CCE39AC4AD3/workbench-en-r1/recording-report.json"
+    },
+    {
+      "run_id": "SIM-E6C6F0DA684F4BE4",
+      "render_id": "workbench-en-r1",
+      "events_count": 1742,
+      "timeline": "data/runs/artifacts/SIM-E6C6F0DA684F4BE4/workbench-en-r1/timeline.public.json",
+      "recording_report": "data/runs/artifacts/SIM-E6C6F0DA684F4BE4/workbench-en-r1/recording-report.json"
+    },
+    {
+      "run_id": "ZIF8-41E9D10F43994798",
+      "render_id": "workbench-en-r1",
+      "events_count": 956,
+      "timeline": "data/runs/artifacts/ZIF8-41E9D10F43994798/workbench-en-r1/timeline.public.json",
+      "recording_report": "data/runs/artifacts/ZIF8-41E9D10F43994798/workbench-en-r1/recording-report.json"
+    }
+  ]
 }

@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "featured_run_id": "CAM-AA4C4CCE39AC4AD3",
-  "hero_asset_id": "hero-cross-material",
+  "hero_asset_id": "hero-cross-material-workbench-en-r1",
   "runs": [
     {
       "run_id": "CAM-AA4C4CCE39AC4AD3",
@@ -46,22 +46,35 @@
         "data/runs/artifacts/ZIF8-11264C90DE7A46CD/inventory.csv"
       ],
       "media": {
-        "overview": "CAM-AA4C4CCE39AC4AD3-overview",
-        "overhead": "CAM-AA4C4CCE39AC4AD3-overhead",
-        "web": "CAM-AA4C4CCE39AC4AD3-web"
+        "overview": "CAM-AA4C4CCE39AC4AD3-workbench-en-r1-overview",
+        "overhead": "CAM-AA4C4CCE39AC4AD3-workbench-en-r1-overhead",
+        "web": "CAM-AA4C4CCE39AC4AD3-workbench-en-r1-web"
       },
       "events": "data/runs/artifacts/CAM-AA4C4CCE39AC4AD3/events.public.jsonl",
-      "timeline": "data/runs/artifacts/CAM-AA4C4CCE39AC4AD3/timeline.public.json",
+      "timeline": "data/runs/artifacts/CAM-AA4C4CCE39AC4AD3/workbench-en-r1/timeline.public.json",
       "timeline_verified": true,
-      "video_index": "data/runs/artifacts/CAM-AA4C4CCE39AC4AD3/video_index.json",
-      "web_capture_index": "data/runs/artifacts/CAM-AA4C4CCE39AC4AD3/web_capture_index.json",
-      "timeline_csv": "data/runs/artifacts/CAM-AA4C4CCE39AC4AD3/timeline_sync.csv",
-      "timeline_original": "data/runs/artifacts/CAM-AA4C4CCE39AC4AD3/timeline_sync.json",
+      "video_index": "data/runs/artifacts/CAM-AA4C4CCE39AC4AD3/workbench-en-r1/video-index.public.json",
+      "web_capture_index": "data/runs/artifacts/CAM-AA4C4CCE39AC4AD3/workbench-en-r1/web-index.public.json",
+      "timeline_csv": "data/runs/artifacts/CAM-AA4C4CCE39AC4AD3/workbench-en-r1/timeline.public.csv",
+      "timeline_original": "data/runs/artifacts/CAM-AA4C4CCE39AC4AD3/workbench-en-r1/timeline-sync.public.json",
       "acceptance": "data/runs/artifacts/v041-acceptance.json",
       "source": {
         "archive": "ChemClaw_Harness_v0.4.1_Final_Tool_Gate.zip",
         "entry": "ChemClaw_Harness_v0.4.1/evidence/long-tip-final/cross-material/"
-      }
+      },
+      "media_history": [
+        {
+          "render_id": null,
+          "media": {
+            "overview": "CAM-AA4C4CCE39AC4AD3-overview",
+            "overhead": "CAM-AA4C4CCE39AC4AD3-overhead",
+            "web": "CAM-AA4C4CCE39AC4AD3-web"
+          },
+          "timeline": "data/runs/artifacts/CAM-AA4C4CCE39AC4AD3/timeline.public.json"
+        }
+      ],
+      "render_id": "workbench-en-r1",
+      "recording_report": "data/runs/artifacts/CAM-AA4C4CCE39AC4AD3/workbench-en-r1/recording-report.json"
     },
     {
       "run_id": "SIM-E6C6F0DA684F4BE4",
@@ -97,21 +110,88 @@
       "samples": "data/runs/artifacts/SIM-E6C6F0DA684F4BE4/samples.csv",
       "inventory": "data/runs/artifacts/SIM-E6C6F0DA684F4BE4/inventory.csv",
       "media": {
-        "overview": "SIM-E6C6F0DA684F4BE4-overview",
-        "overhead": "SIM-E6C6F0DA684F4BE4-overhead",
-        "web": "SIM-E6C6F0DA684F4BE4-web"
+        "overview": "SIM-E6C6F0DA684F4BE4-workbench-en-r1-overview",
+        "overhead": "SIM-E6C6F0DA684F4BE4-workbench-en-r1-overhead",
+        "web": "SIM-E6C6F0DA684F4BE4-workbench-en-r1-web"
       },
       "events": "data/runs/artifacts/SIM-E6C6F0DA684F4BE4/events.public.jsonl",
-      "timeline": "data/runs/artifacts/SIM-E6C6F0DA684F4BE4/timeline.public.json",
+      "timeline": "data/runs/artifacts/SIM-E6C6F0DA684F4BE4/workbench-en-r1/timeline.public.json",
       "timeline_verified": true,
-      "video_index": "data/runs/artifacts/SIM-E6C6F0DA684F4BE4/video_index.json",
-      "web_capture_index": "data/runs/artifacts/SIM-E6C6F0DA684F4BE4/web_capture_index.json",
-      "timeline_csv": "data/runs/artifacts/SIM-E6C6F0DA684F4BE4/timeline_sync.csv",
-      "timeline_original": "data/runs/artifacts/SIM-E6C6F0DA684F4BE4/timeline_sync.json",
+      "video_index": "data/runs/artifacts/SIM-E6C6F0DA684F4BE4/workbench-en-r1/video-index.public.json",
+      "web_capture_index": "data/runs/artifacts/SIM-E6C6F0DA684F4BE4/workbench-en-r1/web-index.public.json",
+      "timeline_csv": "data/runs/artifacts/SIM-E6C6F0DA684F4BE4/workbench-en-r1/timeline.public.csv",
+      "timeline_original": "data/runs/artifacts/SIM-E6C6F0DA684F4BE4/workbench-en-r1/timeline-sync.public.json",
       "acceptance": "data/runs/artifacts/v041-acceptance.json",
       "source": {
         "archive": "ChemClaw_Harness_v0.4.1_Final_Tool_Gate.zip",
         "entry": "ChemClaw_Harness_v0.4.1/evidence/long-tip-final/full-stober/runs/SIM-E6C6F0DA684F4BE4/"
+      },
+      "media_history": [
+        {
+          "render_id": null,
+          "media": {
+            "overview": "SIM-E6C6F0DA684F4BE4-overview",
+            "overhead": "SIM-E6C6F0DA684F4BE4-overhead",
+            "web": "SIM-E6C6F0DA684F4BE4-web"
+          },
+          "timeline": "data/runs/artifacts/SIM-E6C6F0DA684F4BE4/timeline.public.json"
+        }
+      ],
+      "render_id": "workbench-en-r1",
+      "recording_report": "data/runs/artifacts/SIM-E6C6F0DA684F4BE4/workbench-en-r1/recording-report.json"
+    },
+    {
+      "run_id": "ZIF8-41E9D10F43994798",
+      "campaign_id": "CAM-AA4C4CCE39AC4AD3",
+      "version": "v0.4.1",
+      "experiment": "zif8_synthesis",
+      "title": {
+        "en": "ZIF-8 · full protocol with 68 mm tool",
+        "zh": "ZIF-8 · 68 mm 工具完整实验"
+      },
+      "notes": {
+        "en": "Complete first member of the accepted cross-material campaign. Both camera views cover exactly this member.",
+        "zh": "已验收跨材料 Campaign 的完整首段。两路相机均覆盖该成员运行的准确起止帧。"
+      },
+      "layout": "shared_v041",
+      "layout_label": {
+        "en": "shared_v041",
+        "zh": "shared_v041"
+      },
+      "scheduling": "B2",
+      "strategy": "B2",
+      "execution_mode": "simulation",
+      "status": "completed",
+      "verification_status": "verified",
+      "samples_archived": 18,
+      "events_count": 956,
+      "applied_trajectories": 298,
+      "audited_trajectories": 298,
+      "tips_used": 44,
+      "campaign_time_s": 3656.2414919693038,
+      "source": {
+        "archive": "ChemClaw_Harness_v0.4.1_Final_Tool_Gate.zip",
+        "entry": "ChemClaw_Harness_v0.4.1/evidence/long-tip-final/cross-material/runs/ZIF8-41E9D10F43994798/"
+      },
+      "acceptance": "data/runs/artifacts/v041-acceptance.json",
+      "report": "data/runs/artifacts/ZIF8-41E9D10F43994798/report.json",
+      "audit": "data/runs/artifacts/ZIF8-41E9D10F43994798/audit-summary.json",
+      "samples": "data/runs/artifacts/ZIF8-41E9D10F43994798/samples.csv",
+      "inventory": "data/runs/artifacts/ZIF8-41E9D10F43994798/inventory.csv",
+      "events": "data/runs/artifacts/ZIF8-41E9D10F43994798/events.public.jsonl",
+      "media_history": [],
+      "render_id": "workbench-en-r1",
+      "timeline": "data/runs/artifacts/ZIF8-41E9D10F43994798/workbench-en-r1/timeline.public.json",
+      "timeline_verified": true,
+      "timeline_csv": "data/runs/artifacts/ZIF8-41E9D10F43994798/workbench-en-r1/timeline.public.csv",
+      "timeline_original": "data/runs/artifacts/ZIF8-41E9D10F43994798/workbench-en-r1/timeline-sync.public.json",
+      "video_index": "data/runs/artifacts/ZIF8-41E9D10F43994798/workbench-en-r1/video-index.public.json",
+      "web_capture_index": "data/runs/artifacts/ZIF8-41E9D10F43994798/workbench-en-r1/web-index.public.json",
+      "recording_report": "data/runs/artifacts/ZIF8-41E9D10F43994798/workbench-en-r1/recording-report.json",
+      "media": {
+        "overview": "ZIF8-41E9D10F43994798-workbench-en-r1-overview",
+        "overhead": "ZIF8-41E9D10F43994798-workbench-en-r1-overhead",
+        "web": "ZIF8-41E9D10F43994798-workbench-en-r1-web"
       }
     },
     {

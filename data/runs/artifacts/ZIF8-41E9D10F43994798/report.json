@@ -1,0 +1,64 @@
+{
+  "run_id": "ZIF8-41E9D10F43994798",
+  "protocol_id": "zif8_screen_v1",
+  "layout_id": "shared_v041",
+  "material": "ZIF-8",
+  "mode": "mujoco",
+  "status": "completed",
+  "profile": "full",
+  "motion_policy": "continuous",
+  "measurement_status": "not_measured",
+  "campaign_time_s": 3656.2414919693038,
+  "physical_sim_time_s": 2762.6280224663506,
+  "last_event_seq": 956,
+  "world_revision": 317,
+  "progress": {
+    "completed_steps": 313,
+    "relocations": 3,
+    "samples_archived": 18,
+    "samples_total": 18,
+    "total_steps": 313,
+    "work_completed": 3
+  },
+  "liquid_balance": {
+    "current": {
+      "amounts_nmol": {
+        "ligand": "15360000",
+        "zn": "1280000"
+      },
+      "source_uL": {
+        "AMMONIA": "12200",
+        "DI-STOCK": "4000",
+        "ETOH-01": "40000",
+        "ETOH-02": "40000",
+        "ETOH-03": "20000",
+        "L-STOCK": "12000",
+        "TEOS": "4200",
+        "WATER": "18000",
+        "ZN-STOCK": "16000"
+      },
+      "volume_uL": 166400
+    },
+    "initial": {
+      "amounts_nmol": {
+        "ligand": "15360000",
+        "zn": "1280000"
+      },
+      "source_uL": {
+        "AMMONIA": "12200",
+        "DI-STOCK": "4000",
+        "ETOH-01": "40000",
+        "ETOH-02": "40000",
+        "ETOH-03": "20000",
+        "L-STOCK": "12000",
+        "TEOS": "4200",
+        "WATER": "18000",
+        "ZN-STOCK": "16000"
+      },
+      "volume_uL": 166400
+    }
+  },
+  "source_campaign_id": "CAM-AA4C4CCE39AC4AD3",
+  "source_archive": "ChemClaw_Harness_v0.4.1_Final_Tool_Gate.zip",
+  "source_entry": "ChemClaw_Harness_v0.4.1/evidence/long-tip-final/cross-material/runs/ZIF8-41E9D10F43994798/report.json"
+}

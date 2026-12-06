@@ -93,6 +93,7 @@ export function renderRunDetailPage({ lang, data }, runId) {
     ['Event-to-frame mapping','事件帧映射',run.timeline],
     ['Original timeline','原始时间轴',run.timeline_original],
     ['Timeline CSV','时间轴 CSV',run.timeline_csv],
+    ['Recording verification','录像核验报告',run.recording_report],
     ['Acceptance record','验收记录',run.acceptance]
   ];
   const html = `

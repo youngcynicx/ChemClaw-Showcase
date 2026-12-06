@@ -1,0 +1,5767 @@
+{
+  "browser_frames": 3601,
+  "decode": {
+    "bytes": 4401644,
+    "codec": "h264",
+    "decoded_frames": 3601,
+    "fps": 24,
+    "full_decode": true,
+    "height": 800,
+    "width": 1280
+  },
+  "every_event_marker": [
+    {
+      "browser_frame": 24,
+      "event_frame": 0,
+      "event_id": "ZIF8-41E9D10F43994798/000001",
+      "timecode": "T+00:00:00"
+    },
+    {
+      "browser_frame": 25,
+      "event_frame": 1,
+      "event_id": "ZIF8-41E9D10F43994798/000002",
+      "timecode": "T+00:00:00"
+    },
+    {
+      "browser_frame": 26,
+      "event_frame": 2,
+      "event_id": "ZIF8-41E9D10F43994798/000003",
+      "timecode": "T+00:00:00"
+    },
+    {
+      "browser_frame": 27,
+      "event_frame": 3,
+      "event_id": "ZIF8-41E9D10F43994798/000004",
+      "timecode": "T+00:00:00"
+    },
+    {
+      "browser_frame": 28,
+      "event_frame": 4,
+      "event_id": "ZIF8-41E9D10F43994798/000005",
+      "timecode": "T+00:00:00"
+    },
+    {
+      "browser_frame": 29,
+      "event_frame": 5,
+      "event_id": "ZIF8-41E9D10F43994798/000006",
+      "timecode": "T+00:00:00"
+    },
+    {
+      "browser_frame": 30,
+      "event_frame": 6,
+      "event_id": "ZIF8-41E9D10F43994798/000007",
+      "timecode": "T+00:00:00"
+    },
+    {
+      "browser_frame": 31,
+      "event_frame": 7,
+      "event_id": "ZIF8-41E9D10F43994798/000008",
+      "timecode": "T+00:00:00"
+    },
+    {
+      "browser_frame": 32,
+      "event_frame": 8,
+      "event_id": "ZIF8-41E9D10F43994798/000009",
+      "timecode": "T+00:00:00"
+    },
+    {
+      "browser_frame": 33,
+      "event_frame": 9,
+      "event_id": "ZIF8-41E9D10F43994798/000010",
+      "timecode": "T+00:00:00"
+    },
+    {
+      "browser_frame": 34,
+      "event_frame": 10,
+      "event_id": "ZIF8-41E9D10F43994798/000011",
+      "timecode": "T+00:00:00"
+    },
+    {
+      "browser_frame": 35,
+      "event_frame": 11,
+      "event_id": "ZIF8-41E9D10F43994798/000012",
+      "timecode": "T+00:00:00"
+    },
+    {
+      "browser_frame": 36,
+      "event_frame": 12,
+      "event_id": "ZIF8-41E9D10F43994798/000013",
+      "timecode": "T+00:00:00"
+    },
+    {
+      "browser_frame": 37,
+      "event_frame": 13,
+      "event_id": "ZIF8-41E9D10F43994798/000014",
+      "timecode": "T+00:00:00"
+    },
+    {
+      "browser_frame": 38,
+      "event_frame": 14,
+      "event_id": "ZIF8-41E9D10F43994798/000015",
+      "timecode": "T+00:00:00"
+    },
+    {
+      "browser_frame": 39,
+      "event_frame": 15,
+      "event_id": "ZIF8-41E9D10F43994798/000016",
+      "timecode": "T+00:00:00"
+    },
+    {
+      "browser_frame": 40,
+      "event_frame": 16,
+      "event_id": "ZIF8-41E9D10F43994798/000017",
+      "timecode": "T+00:00:00"
+    },
+    {
+      "browser_frame": 41,
+      "event_frame": 17,
+      "event_id": "ZIF8-41E9D10F43994798/000018",
+      "timecode": "T+00:00:00"
+    },
+    {
+      "browser_frame": 42,
+      "event_frame": 18,
+      "event_id": "ZIF8-41E9D10F43994798/000019",
+      "timecode": "T+00:00:00"
+    },
+    {
+      "browser_frame": 43,
+      "event_frame": 19,
+      "event_id": "ZIF8-41E9D10F43994798/000020",
+      "timecode": "T+00:00:00"
+    },
+    {
+      "browser_frame": 44,
+      "event_frame": 20,
+      "event_id": "ZIF8-41E9D10F43994798/000021",
+      "timecode": "T+00:00:00"
+    },
+    {
+      "browser_frame": 45,
+      "event_frame": 21,
+      "event_id": "ZIF8-41E9D10F43994798/000022",
+      "timecode": "T+00:00:00"
+    },
+    {
+      "browser_frame": 46,
+      "event_frame": 22,
+      "event_id": "ZIF8-41E9D10F43994798/000023",
+      "timecode": "T+00:00:00"
+    },
+    {
+      "browser_frame": 47,
+      "event_frame": 23,
+      "event_id": "ZIF8-41E9D10F43994798/000024",
+      "timecode": "T+00:00:00"
+    },
+    {
+      "browser_frame": 48,
+      "event_frame": 24,
+      "event_id": "ZIF8-41E9D10F43994798/000025",
+      "timecode": "T+00:00:01"
+    },
+    {
+      "browser_frame": 49,
+      "event_frame": 25,
+      "event_id": "ZIF8-41E9D10F43994798/000026",
+      "timecode": "T+00:00:01"
+    },
+    {
+      "browser_frame": 50,
+      "event_frame": 26,
+      "event_id": "ZIF8-41E9D10F43994798/000027",
+      "timecode": "T+00:00:01"
+    },
+    {
+      "browser_frame": 51,
+      "event_frame": 27,
+      "event_id": "ZIF8-41E9D10F43994798/000028",
+      "timecode": "T+00:00:01"
+    },
+    {
+      "browser_frame": 52,
+      "event_frame": 28,
+      "event_id": "ZIF8-41E9D10F43994798/000029",
+      "timecode": "T+00:00:01"
+    },
+    {
+      "browser_frame": 53,
+      "event_frame": 29,
+      "event_id": "ZIF8-41E9D10F43994798/000030",
+      "timecode": "T+00:00:01"
+    },
+    {
+      "browser_frame": 54,
+      "event_frame": 30,
+      "event_id": "ZIF8-41E9D10F43994798/000031",
+      "timecode": "T+00:00:01"
+    },
+    {
+      "browser_frame": 55,
+      "event_frame": 31,
+      "event_id": "ZIF8-41E9D10F43994798/000032",
+      "timecode": "T+00:00:01"
+    },
+    {
+      "browser_frame": 56,
+      "event_frame": 32,
+      "event_id": "ZIF8-41E9D10F43994798/000033",
+      "timecode": "T+00:00:01"
+    },
+    {
+      "browser_frame": 57,
+      "event_frame": 33,
+      "event_id": "ZIF8-41E9D10F43994798/000034",
+      "timecode": "T+00:00:01"
+    },
+    {
+      "browser_frame": 58,
+      "event_frame": 34,
+      "event_id": "ZIF8-41E9D10F43994798/000035",
+      "timecode": "T+00:00:01"
+    },
+    {
+      "browser_frame": 59,
+      "event_frame": 35,
+      "event_id": "ZIF8-41E9D10F43994798/000036",
+      "timecode": "T+00:00:01"
+    },
+    {
+      "browser_frame": 60,
+      "event_frame": 36,
+      "event_id": "ZIF8-41E9D10F43994798/000037",
+      "timecode": "T+00:00:01"
+    },
+    {
+      "browser_frame": 61,
+      "event_frame": 37,
+      "event_id": "ZIF8-41E9D10F43994798/000038",
+      "timecode": "T+00:00:01"
+    },
+    {
+      "browser_frame": 62,
+      "event_frame": 38,
+      "event_id": "ZIF8-41E9D10F43994798/000039",
+      "timecode": "T+00:00:01"
+    },
+    {
+      "browser_frame": 63,
+      "event_frame": 39,
+      "event_id": "ZIF8-41E9D10F43994798/000040",
+      "timecode": "T+00:00:01"
+    },
+    {
+      "browser_frame": 64,
+      "event_frame": 40,
+      "event_id": "ZIF8-41E9D10F43994798/000041",
+      "timecode": "T+00:00:01"
+    },
+    {
+      "browser_frame": 65,
+      "event_frame": 41,
+      "event_id": "ZIF8-41E9D10F43994798/000042",
+      "timecode": "T+00:00:01"
+    },
+    {
+      "browser_frame": 66,
+      "event_frame": 42,
+      "event_id": "ZIF8-41E9D10F43994798/000043",
+      "timecode": "T+00:00:01"
+    },
+    {
+      "browser_frame": 67,
+      "event_frame": 43,
+      "event_id": "ZIF8-41E9D10F43994798/000044",
+      "timecode": "T+00:00:01"
+    },
+    {
+      "browser_frame": 68,
+      "event_frame": 44,
+      "event_id": "ZIF8-41E9D10F43994798/000045",
+      "timecode": "T+00:00:01"
+    },
+    {
+      "browser_frame": 69,
+      "event_frame": 45,
+      "event_id": "ZIF8-41E9D10F43994798/000046",
+      "timecode": "T+00:00:01"
+    },
+    {
+      "browser_frame": 70,
+      "event_frame": 46,
+      "event_id": "ZIF8-41E9D10F43994798/000047",
+      "timecode": "T+00:00:01"
+    },
+    {
+      "browser_frame": 71,
+      "event_frame": 47,
+      "event_id": "ZIF8-41E9D10F43994798/000048",
+      "timecode": "T+00:00:01"
+    },
+    {
+      "browser_frame": 72,
+      "event_frame": 48,
+      "event_id": "ZIF8-41E9D10F43994798/000049",
+      "timecode": "T+00:00:02"
+    },
+    {
+      "browser_frame": 73,
+      "event_frame": 49,
+      "event_id": "ZIF8-41E9D10F43994798/000050",
+      "timecode": "T+00:00:02"
+    },
+    {
+      "browser_frame": 74,
+      "event_frame": 50,
+      "event_id": "ZIF8-41E9D10F43994798/000051",
+      "timecode": "T+00:00:02"
+    },
+    {
+      "browser_frame": 75,
+      "event_frame": 51,
+      "event_id": "ZIF8-41E9D10F43994798/000052",
+      "timecode": "T+00:00:02"
+    },
+    {
+      "browser_frame": 85,
+      "event_frame": 61,
+      "event_id": "ZIF8-41E9D10F43994798/000053",
+      "timecode": "T+00:00:02"
+    },
+    {
+      "browser_frame": 86,
+      "event_frame": 62,
+      "event_id": "ZIF8-41E9D10F43994798/000054",
+      "timecode": "T+00:00:02"
+    },
+    {
+      "browser_frame": 106,
+      "event_frame": 82,
+      "event_id": "ZIF8-41E9D10F43994798/000055",
+      "timecode": "T+00:00:03"
+    },
+    {
+      "browser_frame": 107,
+      "event_frame": 83,
+      "event_id": "ZIF8-41E9D10F43994798/000056",
+      "timecode": "T+00:00:03"
+    },
+    {
+      "browser_frame": 126,
+      "event_frame": 102,
+      "event_id": "ZIF8-41E9D10F43994798/000057",
+      "timecode": "T+00:00:04"
+    },
+    {
+      "browser_frame": 127,
+      "event_frame": 103,
+      "event_id": "ZIF8-41E9D10F43994798/000058",
+      "timecode": "T+00:00:04"
+    },
+    {
+      "browser_frame": 145,
+      "event_frame": 121,
+      "event_id": "ZIF8-41E9D10F43994798/000059",
+      "timecode": "T+00:00:05"
+    },
+    {
+      "browser_frame": 146,
+      "event_frame": 122,
+      "event_id": "ZIF8-41E9D10F43994798/000060",
+      "timecode": "T+00:00:05"
+    },
+    {
+      "browser_frame": 165,
+      "event_frame": 141,
+      "event_id": "ZIF8-41E9D10F43994798/000061",
+      "timecode": "T+00:00:05"
+    },
+    {
+      "browser_frame": 166,
+      "event_frame": 142,
+      "event_id": "ZIF8-41E9D10F43994798/000062",
+      "timecode": "T+00:00:05"
+    },
+    {
+      "browser_frame": 168,
+      "event_frame": 144,
+      "event_id": "ZIF8-41E9D10F43994798/000063",
+      "timecode": "T+00:00:06"
+    },
+    {
+      "browser_frame": 169,
+      "event_frame": 145,
+      "event_id": "ZIF8-41E9D10F43994798/000064",
+      "timecode": "T+00:00:06"
+    },
+    {
+      "browser_frame": 177,
+      "event_frame": 153,
+      "event_id": "ZIF8-41E9D10F43994798/000065",
+      "timecode": "T+00:00:06"
+    },
+    {
+      "browser_frame": 178,
+      "event_frame": 154,
+      "event_id": "ZIF8-41E9D10F43994798/000066",
+      "timecode": "T+00:00:06"
+    },
+    {
+      "browser_frame": 184,
+      "event_frame": 160,
+      "event_id": "ZIF8-41E9D10F43994798/000067",
+      "timecode": "T+00:00:06"
+    },
+    {
+      "browser_frame": 185,
+      "event_frame": 161,
+      "event_id": "ZIF8-41E9D10F43994798/000068",
+      "timecode": "T+00:00:06"
+    },
+    {
+      "browser_frame": 193,
+      "event_frame": 169,
+      "event_id": "ZIF8-41E9D10F43994798/000069",
+      "timecode": "T+00:00:07"
+    },
+    {
+      "browser_frame": 194,
+      "event_frame": 170,
+      "event_id": "ZIF8-41E9D10F43994798/000070",
+      "timecode": "T+00:00:07"
+    },
+    {
+      "browser_frame": 200,
+      "event_frame": 176,
+      "event_id": "ZIF8-41E9D10F43994798/000071",
+      "timecode": "T+00:00:07"
+    },
+    {
+      "browser_frame": 201,
+      "event_frame": 177,
+      "event_id": "ZIF8-41E9D10F43994798/000072",
+      "timecode": "T+00:00:07"
+    },
+    {
+      "browser_frame": 211,
+      "event_frame": 187,
+      "event_id": "ZIF8-41E9D10F43994798/000073",
+      "timecode": "T+00:00:07"
+    },
+    {
+      "browser_frame": 212,
+      "event_frame": 188,
+      "event_id": "ZIF8-41E9D10F43994798/000074",
+      "timecode": "T+00:00:07"
+    },
+    {
+      "browser_frame": 219,
+      "event_frame": 195,
+      "event_id": "ZIF8-41E9D10F43994798/000075",
+      "timecode": "T+00:00:08"
+    },
+    {
+      "browser_frame": 220,
+      "event_frame": 196,
+      "event_id": "ZIF8-41E9D10F43994798/000076",
+      "timecode": "T+00:00:08"
+    },
+    {
+      "browser_frame": 230,
+      "event_frame": 206,
+      "event_id": "ZIF8-41E9D10F43994798/000077",
+      "timecode": "T+00:00:08"
+    },
+    {
+      "browser_frame": 231,
+      "event_frame": 207,
+      "event_id": "ZIF8-41E9D10F43994798/000078",
+      "timecode": "T+00:00:08"
+    },
+    {
+      "browser_frame": 238,
+      "event_frame": 214,
+      "event_id": "ZIF8-41E9D10F43994798/000079",
+      "timecode": "T+00:00:08"
+    },
+    {
+      "browser_frame": 239,
+      "event_frame": 215,
+      "event_id": "ZIF8-41E9D10F43994798/000080",
+      "timecode": "T+00:00:08"
+    },
+    {
+      "browser_frame": 249,
+      "event_frame": 225,
+      "event_id": "ZIF8-41E9D10F43994798/000081",
+      "timecode": "T+00:00:09"
+    },
+    {
+      "browser_frame": 250,
+      "event_frame": 226,
+      "event_id": "ZIF8-41E9D10F43994798/000082",
+      "timecode": "T+00:00:09"
+    },
+    {
+      "browser_frame": 257,
+      "event_frame": 233,
+      "event_id": "ZIF8-41E9D10F43994798/000083",
+      "timecode": "T+00:00:09"
+    },
+    {
+      "browser_frame": 258,
+      "event_frame": 234,
+      "event_id": "ZIF8-41E9D10F43994798/000084",
+      "timecode": "T+00:00:09"
+    },
+    {
+      "browser_frame": 270,
+      "event_frame": 246,
+      "event_id": "ZIF8-41E9D10F43994798/000085",
+      "timecode": "T+00:00:10"
+    },
+    {
+      "browser_frame": 271,
+      "event_frame": 247,
+      "event_id": "ZIF8-41E9D10F43994798/000086",
+      "timecode": "T+00:00:10"
+    },
+    {
+      "browser_frame": 279,
+      "event_frame": 255,
+      "event_id": "ZIF8-41E9D10F43994798/000087",
+      "timecode": "T+00:00:10"
+    },
+    {
+      "browser_frame": 280,
+      "event_frame": 256,
+      "event_id": "ZIF8-41E9D10F43994798/000088",
+      "timecode": "T+00:00:10"
+    },
+    {
+      "browser_frame": 292,
+      "event_frame": 268,
+      "event_id": "ZIF8-41E9D10F43994798/000089",
+      "timecode": "T+00:00:11"
+    },
+    {
+      "browser_frame": 293,
+      "event_frame": 269,
+      "event_id": "ZIF8-41E9D10F43994798/000090",
+      "timecode": "T+00:00:11"
+    },
+    {
+      "browser_frame": 301,
+      "event_frame": 277,
+      "event_id": "ZIF8-41E9D10F43994798/000091",
+      "timecode": "T+00:00:11"
+    },
+    {
+      "browser_frame": 302,
+      "event_frame": 278,
+      "event_id": "ZIF8-41E9D10F43994798/000092",
+      "timecode": "T+00:00:11"
+    },
+    {
+      "browser_frame": 314,
+      "event_frame": 290,
+      "event_id": "ZIF8-41E9D10F43994798/000093",
+      "timecode": "T+00:00:12"
+    },
+    {
+      "browser_frame": 315,
+      "event_frame": 291,
+      "event_id": "ZIF8-41E9D10F43994798/000094",
+      "timecode": "T+00:00:12"
+    },
+    {
+      "browser_frame": 326,
+      "event_frame": 302,
+      "event_id": "ZIF8-41E9D10F43994798/000095",
+      "timecode": "T+00:00:12"
+    },
+    {
+      "browser_frame": 327,
+      "event_frame": 303,
+      "event_id": "ZIF8-41E9D10F43994798/000096",
+      "timecode": "T+00:00:12"
+    },
+    {
+      "browser_frame": 330,
+      "event_frame": 306,
+      "event_id": "ZIF8-41E9D10F43994798/000097",
+      "timecode": "T+00:00:12"
+    },
+    {
+      "browser_frame": 331,
+      "event_frame": 307,
+      "event_id": "ZIF8-41E9D10F43994798/000098",
+      "timecode": "T+00:00:12"
+    },
+    {
+      "browser_frame": 350,
+      "event_frame": 326,
+      "event_id": "ZIF8-41E9D10F43994798/000099",
+      "timecode": "T+00:00:13"
+    },
+    {
+      "browser_frame": 351,
+      "event_frame": 327,
+      "event_id": "ZIF8-41E9D10F43994798/000100",
+      "timecode": "T+00:00:13"
+    },
+    {
+      "browser_frame": 368,
+      "event_frame": 344,
+      "event_id": "ZIF8-41E9D10F43994798/000101",
+      "timecode": "T+00:00:14"
+    },
+    {
+      "browser_frame": 369,
+      "event_frame": 345,
+      "event_id": "ZIF8-41E9D10F43994798/000102",
+      "timecode": "T+00:00:14"
+    },
+    {
+      "browser_frame": 371,
+      "event_frame": 347,
+      "event_id": "ZIF8-41E9D10F43994798/000103",
+      "timecode": "T+00:00:14"
+    },
+    {
+      "browser_frame": 372,
+      "event_frame": 348,
+      "event_id": "ZIF8-41E9D10F43994798/000104",
+      "timecode": "T+00:00:14"
+    },
+    {
+      "browser_frame": 385,
+      "event_frame": 361,
+      "event_id": "ZIF8-41E9D10F43994798/000105",
+      "timecode": "T+00:00:15"
+    },
+    {
+      "browser_frame": 386,
+      "event_frame": 362,
+      "event_id": "ZIF8-41E9D10F43994798/000106",
+      "timecode": "T+00:00:15"
+    },
+    {
+      "browser_frame": 395,
+      "event_frame": 371,
+      "event_id": "ZIF8-41E9D10F43994798/000107",
+      "timecode": "T+00:00:15"
+    },
+    {
+      "browser_frame": 396,
+      "event_frame": 372,
+      "event_id": "ZIF8-41E9D10F43994798/000108",
+      "timecode": "T+00:00:15"
+    },
+    {
+      "browser_frame": 408,
+      "event_frame": 384,
+      "event_id": "ZIF8-41E9D10F43994798/000109",
+      "timecode": "T+00:00:16"
+    },
+    {
+      "browser_frame": 409,
+      "event_frame": 385,
+      "event_id": "ZIF8-41E9D10F43994798/000110",
+      "timecode": "T+00:00:16"
+    },
+    {
+      "browser_frame": 418,
+      "event_frame": 394,
+      "event_id": "ZIF8-41E9D10F43994798/000111",
+      "timecode": "T+00:00:16"
+    },
+    {
+      "browser_frame": 419,
+      "event_frame": 395,
+      "event_id": "ZIF8-41E9D10F43994798/000112",
+      "timecode": "T+00:00:16"
+    },
+    {
+      "browser_frame": 429,
+      "event_frame": 405,
+      "event_id": "ZIF8-41E9D10F43994798/000113",
+      "timecode": "T+00:00:16"
+    },
+    {
+      "browser_frame": 430,
+      "event_frame": 406,
+      "event_id": "ZIF8-41E9D10F43994798/000114",
+      "timecode": "T+00:00:16"
+    },
+    {
+      "browser_frame": 440,
+      "event_frame": 416,
+      "event_id": "ZIF8-41E9D10F43994798/000115",
+      "timecode": "T+00:00:17"
+    },
+    {
+      "browser_frame": 441,
+      "event_frame": 417,
+      "event_id": "ZIF8-41E9D10F43994798/000116",
+      "timecode": "T+00:00:17"
+    },
+    {
+      "browser_frame": 444,
+      "event_frame": 420,
+      "event_id": "ZIF8-41E9D10F43994798/000117",
+      "timecode": "T+00:00:17"
+    },
+    {
+      "browser_frame": 445,
+      "event_frame": 421,
+      "event_id": "ZIF8-41E9D10F43994798/000118",
+      "timecode": "T+00:00:17"
+    },
+    {
+      "browser_frame": 462,
+      "event_frame": 438,
+      "event_id": "ZIF8-41E9D10F43994798/000119",
+      "timecode": "T+00:00:18"
+    },
+    {
+      "browser_frame": 463,
+      "event_frame": 439,
+      "event_id": "ZIF8-41E9D10F43994798/000120",
+      "timecode": "T+00:00:18"
+    },
+    {
+      "browser_frame": 465,
+      "event_frame": 441,
+      "event_id": "ZIF8-41E9D10F43994798/000121",
+      "timecode": "T+00:00:18"
+    },
+    {
+      "browser_frame": 466,
+      "event_frame": 442,
+      "event_id": "ZIF8-41E9D10F43994798/000122",
+      "timecode": "T+00:00:18"
+    },
+    {
+      "browser_frame": 478,
+      "event_frame": 454,
+      "event_id": "ZIF8-41E9D10F43994798/000123",
+      "timecode": "T+00:00:18"
+    },
+    {
+      "browser_frame": 479,
+      "event_frame": 455,
+      "event_id": "ZIF8-41E9D10F43994798/000124",
+      "timecode": "T+00:00:18"
+    },
+    {
+      "browser_frame": 482,
+      "event_frame": 458,
+      "event_id": "ZIF8-41E9D10F43994798/000125",
+      "timecode": "T+00:00:19"
+    },
+    {
+      "browser_frame": 483,
+      "event_frame": 459,
+      "event_id": "ZIF8-41E9D10F43994798/000126",
+      "timecode": "T+00:00:19"
+    },
+    {
+      "browser_frame": 485,
+      "event_frame": 461,
+      "event_id": "ZIF8-41E9D10F43994798/000127",
+      "timecode": "T+00:00:19"
+    },
+    {
+      "browser_frame": 486,
+      "event_frame": 462,
+      "event_id": "ZIF8-41E9D10F43994798/000128",
+      "timecode": "T+00:00:19"
+    },
+    {
+      "browser_frame": 498,
+      "event_frame": 474,
+      "event_id": "ZIF8-41E9D10F43994798/000129",
+      "timecode": "T+00:00:19"
+    },
+    {
+      "browser_frame": 499,
+      "event_frame": 475,
+      "event_id": "ZIF8-41E9D10F43994798/000130",
+      "timecode": "T+00:00:19"
+    },
+    {
+      "browser_frame": 502,
+      "event_frame": 478,
+      "event_id": "ZIF8-41E9D10F43994798/000131",
+      "timecode": "T+00:00:19"
+    },
+    {
+      "browser_frame": 503,
+      "event_frame": 479,
+      "event_id": "ZIF8-41E9D10F43994798/000132",
+      "timecode": "T+00:00:19"
+    },
+    {
+      "browser_frame": 505,
+      "event_frame": 481,
+      "event_id": "ZIF8-41E9D10F43994798/000133",
+      "timecode": "T+00:00:20"
+    },
+    {
+      "browser_frame": 506,
+      "event_frame": 482,
+      "event_id": "ZIF8-41E9D10F43994798/000134",
+      "timecode": "T+00:00:20"
+    },
+    {
+      "browser_frame": 519,
+      "event_frame": 495,
+      "event_id": "ZIF8-41E9D10F43994798/000135",
+      "timecode": "T+00:00:20"
+    },
+    {
+      "browser_frame": 520,
+      "event_frame": 496,
+      "event_id": "ZIF8-41E9D10F43994798/000136",
+      "timecode": "T+00:00:20"
+    },
+    {
+      "browser_frame": 523,
+      "event_frame": 499,
+      "event_id": "ZIF8-41E9D10F43994798/000137",
+      "timecode": "T+00:00:20"
+    },
+    {
+      "browser_frame": 524,
+      "event_frame": 500,
+      "event_id": "ZIF8-41E9D10F43994798/000138",
+      "timecode": "T+00:00:20"
+    },
+    {
+      "browser_frame": 544,
+      "event_frame": 520,
+      "event_id": "ZIF8-41E9D10F43994798/000139",
+      "timecode": "T+00:00:21"
+    },
+    {
+      "browser_frame": 545,
+      "event_frame": 521,
+      "event_id": "ZIF8-41E9D10F43994798/000140",
+      "timecode": "T+00:00:21"
+    },
+    {
+      "browser_frame": 564,
+      "event_frame": 540,
+      "event_id": "ZIF8-41E9D10F43994798/000141",
+      "timecode": "T+00:00:22"
+    },
+    {
+      "browser_frame": 565,
+      "event_frame": 541,
+      "event_id": "ZIF8-41E9D10F43994798/000142",
+      "timecode": "T+00:00:22"
+    },
+    {
+      "browser_frame": 583,
+      "event_frame": 559,
+      "event_id": "ZIF8-41E9D10F43994798/000143",
+      "timecode": "T+00:00:23"
+    },
+    {
+      "browser_frame": 584,
+      "event_frame": 560,
+      "event_id": "ZIF8-41E9D10F43994798/000144",
+      "timecode": "T+00:00:23"
+    },
+    {
+      "browser_frame": 585,
+      "event_frame": 561,
+      "event_id": "ZIF8-41E9D10F43994798/000145",
+      "timecode": "T+00:00:23"
+    },
+    {
+      "browser_frame": 586,
+      "event_frame": 562,
+      "event_id": "ZIF8-41E9D10F43994798/000146",
+      "timecode": "T+00:00:23"
+    },
+    {
+      "browser_frame": 587,
+      "event_frame": 563,
+      "event_id": "ZIF8-41E9D10F43994798/000147",
+      "timecode": "T+00:00:23"
+    },
+    {
+      "browser_frame": 588,
+      "event_frame": 564,
+      "event_id": "ZIF8-41E9D10F43994798/000148",
+      "timecode": "T+00:00:23"
+    },
+    {
+      "browser_frame": 589,
+      "event_frame": 565,
+      "event_id": "ZIF8-41E9D10F43994798/000149",
+      "timecode": "T+00:00:23"
+    },
+    {
+      "browser_frame": 590,
+      "event_frame": 566,
+      "event_id": "ZIF8-41E9D10F43994798/000150",
+      "timecode": "T+00:00:23"
+    },
+    {
+      "browser_frame": 591,
+      "event_frame": 567,
+      "event_id": "ZIF8-41E9D10F43994798/000151",
+      "timecode": "T+00:00:23"
+    },
+    {
+      "browser_frame": 592,
+      "event_frame": 568,
+      "event_id": "ZIF8-41E9D10F43994798/000152",
+      "timecode": "T+00:00:23"
+    },
+    {
+      "browser_frame": 593,
+      "event_frame": 569,
+      "event_id": "ZIF8-41E9D10F43994798/000153",
+      "timecode": "T+00:00:23"
+    },
+    {
+      "browser_frame": 594,
+      "event_frame": 570,
+      "event_id": "ZIF8-41E9D10F43994798/000154",
+      "timecode": "T+00:00:23"
+    },
+    {
+      "browser_frame": 595,
+      "event_frame": 571,
+      "event_id": "ZIF8-41E9D10F43994798/000155",
+      "timecode": "T+00:00:23"
+    },
+    {
+      "browser_frame": 596,
+      "event_frame": 572,
+      "event_id": "ZIF8-41E9D10F43994798/000156",
+      "timecode": "T+00:00:23"
+    },
+    {
+      "browser_frame": 597,
+      "event_frame": 573,
+      "event_id": "ZIF8-41E9D10F43994798/000157",
+      "timecode": "T+00:00:23"
+    },
+    {
+      "browser_frame": 598,
+      "event_frame": 574,
+      "event_id": "ZIF8-41E9D10F43994798/000158",
+      "timecode": "T+00:00:23"
+    },
+    {
+      "browser_frame": 599,
+      "event_frame": 575,
+      "event_id": "ZIF8-41E9D10F43994798/000159",
+      "timecode": "T+00:00:23"
+    },
+    {
+      "browser_frame": 600,
+      "event_frame": 576,
+      "event_id": "ZIF8-41E9D10F43994798/000160",
+      "timecode": "T+00:00:24"
+    },
+    {
+      "browser_frame": 601,
+      "event_frame": 577,
+      "event_id": "ZIF8-41E9D10F43994798/000161",
+      "timecode": "T+00:00:24"
+    },
+    {
+      "browser_frame": 602,
+      "event_frame": 578,
+      "event_id": "ZIF8-41E9D10F43994798/000162",
+      "timecode": "T+00:00:24"
+    },
+    {
+      "browser_frame": 603,
+      "event_frame": 579,
+      "event_id": "ZIF8-41E9D10F43994798/000163",
+      "timecode": "T+00:00:24"
+    },
+    {
+      "browser_frame": 604,
+      "event_frame": 580,
+      "event_id": "ZIF8-41E9D10F43994798/000164",
+      "timecode": "T+00:00:24"
+    },
+    {
+      "browser_frame": 605,
+      "event_frame": 581,
+      "event_id": "ZIF8-41E9D10F43994798/000165",
+      "timecode": "T+00:00:24"
+    },
+    {
+      "browser_frame": 606,
+      "event_frame": 582,
+      "event_id": "ZIF8-41E9D10F43994798/000166",
+      "timecode": "T+00:00:24"
+    },
+    {
+      "browser_frame": 607,
+      "event_frame": 583,
+      "event_id": "ZIF8-41E9D10F43994798/000167",
+      "timecode": "T+00:00:24"
+    },
+    {
+      "browser_frame": 608,
+      "event_frame": 584,
+      "event_id": "ZIF8-41E9D10F43994798/000168",
+      "timecode": "T+00:00:24"
+    },
+    {
+      "browser_frame": 609,
+      "event_frame": 585,
+      "event_id": "ZIF8-41E9D10F43994798/000169",
+      "timecode": "T+00:00:24"
+    },
+    {
+      "browser_frame": 610,
+      "event_frame": 586,
+      "event_id": "ZIF8-41E9D10F43994798/000170",
+      "timecode": "T+00:00:24"
+    },
+    {
+      "browser_frame": 611,
+      "event_frame": 587,
+      "event_id": "ZIF8-41E9D10F43994798/000171",
+      "timecode": "T+00:00:24"
+    },
+    {
+      "browser_frame": 612,
+      "event_frame": 588,
+      "event_id": "ZIF8-41E9D10F43994798/000172",
+      "timecode": "T+00:00:24"
+    },
+    {
+      "browser_frame": 613,
+      "event_frame": 589,
+      "event_id": "ZIF8-41E9D10F43994798/000173",
+      "timecode": "T+00:00:24"
+    },
+    {
+      "browser_frame": 614,
+      "event_frame": 590,
+      "event_id": "ZIF8-41E9D10F43994798/000174",
+      "timecode": "T+00:00:24"
+    },
+    {
+      "browser_frame": 615,
+      "event_frame": 591,
+      "event_id": "ZIF8-41E9D10F43994798/000175",
+      "timecode": "T+00:00:24"
+    },
+    {
+      "browser_frame": 616,
+      "event_frame": 592,
+      "event_id": "ZIF8-41E9D10F43994798/000176",
+      "timecode": "T+00:00:24"
+    },
+    {
+      "browser_frame": 617,
+      "event_frame": 593,
+      "event_id": "ZIF8-41E9D10F43994798/000177",
+      "timecode": "T+00:00:24"
+    },
+    {
+      "browser_frame": 618,
+      "event_frame": 594,
+      "event_id": "ZIF8-41E9D10F43994798/000178",
+      "timecode": "T+00:00:24"
+    },
+    {
+      "browser_frame": 619,
+      "event_frame": 595,
+      "event_id": "ZIF8-41E9D10F43994798/000179",
+      "timecode": "T+00:00:24"
+    },
+    {
+      "browser_frame": 620,
+      "event_frame": 596,
+      "event_id": "ZIF8-41E9D10F43994798/000180",
+      "timecode": "T+00:00:24"
+    },
+    {
+      "browser_frame": 621,
+      "event_frame": 597,
+      "event_id": "ZIF8-41E9D10F43994798/000181",
+      "timecode": "T+00:00:24"
+    },
+    {
+      "browser_frame": 622,
+      "event_frame": 598,
+      "event_id": "ZIF8-41E9D10F43994798/000182",
+      "timecode": "T+00:00:24"
+    },
+    {
+      "browser_frame": 623,
+      "event_frame": 599,
+      "event_id": "ZIF8-41E9D10F43994798/000183",
+      "timecode": "T+00:00:24"
+    },
+    {
+      "browser_frame": 624,
+      "event_frame": 600,
+      "event_id": "ZIF8-41E9D10F43994798/000184",
+      "timecode": "T+00:00:25"
+    },
+    {
+      "browser_frame": 625,
+      "event_frame": 601,
+      "event_id": "ZIF8-41E9D10F43994798/000185",
+      "timecode": "T+00:00:25"
+    },
+    {
+      "browser_frame": 626,
+      "event_frame": 602,
+      "event_id": "ZIF8-41E9D10F43994798/000186",
+      "timecode": "T+00:00:25"
+    },
+    {
+      "browser_frame": 627,
+      "event_frame": 603,
+      "event_id": "ZIF8-41E9D10F43994798/000187",
+      "timecode": "T+00:00:25"
+    },
+    {
+      "browser_frame": 628,
+      "event_frame": 604,
+      "event_id": "ZIF8-41E9D10F43994798/000188",
+      "timecode": "T+00:00:25"
+    },
+    {
+      "browser_frame": 648,
+      "event_frame": 624,
+      "event_id": "ZIF8-41E9D10F43994798/000189",
+      "timecode": "T+00:00:26"
+    },
+    {
+      "browser_frame": 649,
+      "event_frame": 625,
+      "event_id": "ZIF8-41E9D10F43994798/000190",
+      "timecode": "T+00:00:26"
+    },
+    {
+      "browser_frame": 668,
+      "event_frame": 644,
+      "event_id": "ZIF8-41E9D10F43994798/000191",
+      "timecode": "T+00:00:26"
+    },
+    {
+      "browser_frame": 669,
+      "event_frame": 645,
+      "event_id": "ZIF8-41E9D10F43994798/000192",
+      "timecode": "T+00:00:26"
+    },
+    {
+      "browser_frame": 687,
+      "event_frame": 663,
+      "event_id": "ZIF8-41E9D10F43994798/000193",
+      "timecode": "T+00:00:27"
+    },
+    {
+      "browser_frame": 688,
+      "event_frame": 664,
+      "event_id": "ZIF8-41E9D10F43994798/000194",
+      "timecode": "T+00:00:27"
+    },
+    {
+      "browser_frame": 705,
+      "event_frame": 681,
+      "event_id": "ZIF8-41E9D10F43994798/000195",
+      "timecode": "T+00:00:28"
+    },
+    {
+      "browser_frame": 706,
+      "event_frame": 682,
+      "event_id": "ZIF8-41E9D10F43994798/000196",
+      "timecode": "T+00:00:28"
+    },
+    {
+      "browser_frame": 708,
+      "event_frame": 684,
+      "event_id": "ZIF8-41E9D10F43994798/000197",
+      "timecode": "T+00:00:28"
+    },
+    {
+      "browser_frame": 709,
+      "event_frame": 685,
+      "event_id": "ZIF8-41E9D10F43994798/000198",
+      "timecode": "T+00:00:28"
+    },
+    {
+      "browser_frame": 721,
+      "event_frame": 697,
+      "event_id": "ZIF8-41E9D10F43994798/000199",
+      "timecode": "T+00:00:29"
+    },
+    {
+      "browser_frame": 722,
+      "event_frame": 698,
+      "event_id": "ZIF8-41E9D10F43994798/000200",
+      "timecode": "T+00:00:29"
+    },
+    {
+      "browser_frame": 727,
+      "event_frame": 703,
+      "event_id": "ZIF8-41E9D10F43994798/000201",
+      "timecode": "T+00:00:29"
+    },
+    {
+      "browser_frame": 728,
+      "event_frame": 704,
+      "event_id": "ZIF8-41E9D10F43994798/000202",
+      "timecode": "T+00:00:29"
+    },
+    {
+      "browser_frame": 731,
+      "event_frame": 707,
+      "event_id": "ZIF8-41E9D10F43994798/000203",
+      "timecode": "T+00:00:29"
+    },
+    {
+      "browser_frame": 732,
+      "event_frame": 708,
+      "event_id": "ZIF8-41E9D10F43994798/000204",
+      "timecode": "T+00:00:29"
+    },
+    {
+      "browser_frame": 737,
+      "event_frame": 713,
+      "event_id": "ZIF8-41E9D10F43994798/000205",
+      "timecode": "T+00:00:29"
+    },
+    {
+      "browser_frame": 738,
+      "event_frame": 714,
+      "event_id": "ZIF8-41E9D10F43994798/000206",
+      "timecode": "T+00:00:29"
+    },
+    {
+      "browser_frame": 744,
+      "event_frame": 720,
+      "event_id": "ZIF8-41E9D10F43994798/000207",
+      "timecode": "T+00:00:30"
+    },
+    {
+      "browser_frame": 745,
+      "event_frame": 721,
+      "event_id": "ZIF8-41E9D10F43994798/000208",
+      "timecode": "T+00:00:30"
+    },
+    {
+      "browser_frame": 748,
+      "event_frame": 724,
+      "event_id": "ZIF8-41E9D10F43994798/000209",
+      "timecode": "T+00:00:30"
+    },
+    {
+      "browser_frame": 749,
+      "event_frame": 725,
+      "event_id": "ZIF8-41E9D10F43994798/000210",
+      "timecode": "T+00:00:30"
+    },
+    {
+      "browser_frame": 766,
+      "event_frame": 742,
+      "event_id": "ZIF8-41E9D10F43994798/000211",
+      "timecode": "T+00:00:30"
+    },
+    {
+      "browser_frame": 767,
+      "event_frame": 743,
+      "event_id": "ZIF8-41E9D10F43994798/000212",
+      "timecode": "T+00:00:30"
+    },
+    {
+      "browser_frame": 790,
+      "event_frame": 766,
+      "event_id": "ZIF8-41E9D10F43994798/000213",
+      "timecode": "T+00:00:31"
+    },
+    {
+      "browser_frame": 791,
+      "event_frame": 767,
+      "event_id": "ZIF8-41E9D10F43994798/000214",
+      "timecode": "T+00:00:31"
+    },
+    {
+      "browser_frame": 793,
+      "event_frame": 769,
+      "event_id": "ZIF8-41E9D10F43994798/000215",
+      "timecode": "T+00:00:32"
+    },
+    {
+      "browser_frame": 794,
+      "event_frame": 770,
+      "event_id": "ZIF8-41E9D10F43994798/000216",
+      "timecode": "T+00:00:32"
+    },
+    {
+      "browser_frame": 803,
+      "event_frame": 779,
+      "event_id": "ZIF8-41E9D10F43994798/000217",
+      "timecode": "T+00:00:32"
+    },
+    {
+      "browser_frame": 804,
+      "event_frame": 780,
+      "event_id": "ZIF8-41E9D10F43994798/000218",
+      "timecode": "T+00:00:32"
+    },
+    {
+      "browser_frame": 808,
+      "event_frame": 784,
+      "event_id": "ZIF8-41E9D10F43994798/000219",
+      "timecode": "T+00:00:32"
+    },
+    {
+      "browser_frame": 809,
+      "event_frame": 785,
+      "event_id": "ZIF8-41E9D10F43994798/000220",
+      "timecode": "T+00:00:32"
+    },
+    {
+      "browser_frame": 811,
+      "event_frame": 787,
+      "event_id": "ZIF8-41E9D10F43994798/000221",
+      "timecode": "T+00:00:32"
+    },
+    {
+      "browser_frame": 812,
+      "event_frame": 788,
+      "event_id": "ZIF8-41E9D10F43994798/000222",
+      "timecode": "T+00:00:32"
+    },
+    {
+      "browser_frame": 817,
+      "event_frame": 793,
+      "event_id": "ZIF8-41E9D10F43994798/000223",
+      "timecode": "T+00:00:33"
+    },
+    {
+      "browser_frame": 818,
+      "event_frame": 794,
+      "event_id": "ZIF8-41E9D10F43994798/000224",
+      "timecode": "T+00:00:33"
+    },
+    {
+      "browser_frame": 821,
+      "event_frame": 797,
+      "event_id": "ZIF8-41E9D10F43994798/000225",
+      "timecode": "T+00:00:33"
+    },
+    {
+      "browser_frame": 822,
+      "event_frame": 798,
+      "event_id": "ZIF8-41E9D10F43994798/000226",
+      "timecode": "T+00:00:33"
+    },
+    {
+      "browser_frame": 845,
+      "event_frame": 821,
+      "event_id": "ZIF8-41E9D10F43994798/000227",
+      "timecode": "T+00:00:34"
+    },
+    {
+      "browser_frame": 846,
+      "event_frame": 822,
+      "event_id": "ZIF8-41E9D10F43994798/000228",
+      "timecode": "T+00:00:34"
+    },
+    {
+      "browser_frame": 866,
+      "event_frame": 842,
+      "event_id": "ZIF8-41E9D10F43994798/000229",
+      "timecode": "T+00:00:35"
+    },
+    {
+      "browser_frame": 867,
+      "event_frame": 843,
+      "event_id": "ZIF8-41E9D10F43994798/000230",
+      "timecode": "T+00:00:35"
+    },
+    {
+      "browser_frame": 869,
+      "event_frame": 845,
+      "event_id": "ZIF8-41E9D10F43994798/000231",
+      "timecode": "T+00:00:35"
+    },
+    {
+      "browser_frame": 870,
+      "event_frame": 846,
+      "event_id": "ZIF8-41E9D10F43994798/000232",
+      "timecode": "T+00:00:35"
+    },
+    {
+      "browser_frame": 882,
+      "event_frame": 858,
+      "event_id": "ZIF8-41E9D10F43994798/000233",
+      "timecode": "T+00:00:35"
+    },
+    {
+      "browser_frame": 883,
+      "event_frame": 859,
+      "event_id": "ZIF8-41E9D10F43994798/000234",
+      "timecode": "T+00:00:35"
+    },
+    {
+      "browser_frame": 888,
+      "event_frame": 864,
+      "event_id": "ZIF8-41E9D10F43994798/000235",
+      "timecode": "T+00:00:36"
+    },
+    {
+      "browser_frame": 889,
+      "event_frame": 865,
+      "event_id": "ZIF8-41E9D10F43994798/000236",
+      "timecode": "T+00:00:36"
+    },
+    {
+      "browser_frame": 893,
+      "event_frame": 869,
+      "event_id": "ZIF8-41E9D10F43994798/000237",
+      "timecode": "T+00:00:36"
+    },
+    {
+      "browser_frame": 894,
+      "event_frame": 870,
+      "event_id": "ZIF8-41E9D10F43994798/000238",
+      "timecode": "T+00:00:36"
+    },
+    {
+      "browser_frame": 901,
+      "event_frame": 877,
+      "event_id": "ZIF8-41E9D10F43994798/000239",
+      "timecode": "T+00:00:36"
+    },
+    {
+      "browser_frame": 902,
+      "event_frame": 878,
+      "event_id": "ZIF8-41E9D10F43994798/000240",
+      "timecode": "T+00:00:36"
+    },
+    {
+      "browser_frame": 910,
+      "event_frame": 886,
+      "event_id": "ZIF8-41E9D10F43994798/000241",
+      "timecode": "T+00:00:36"
+    },
+    {
+      "browser_frame": 911,
+      "event_frame": 887,
+      "event_id": "ZIF8-41E9D10F43994798/000242",
+      "timecode": "T+00:00:36"
+    },
+    {
+      "browser_frame": 913,
+      "event_frame": 889,
+      "event_id": "ZIF8-41E9D10F43994798/000243",
+      "timecode": "T+00:00:37"
+    },
+    {
+      "browser_frame": 914,
+      "event_frame": 890,
+      "event_id": "ZIF8-41E9D10F43994798/000244",
+      "timecode": "T+00:00:37"
+    },
+    {
+      "browser_frame": 934,
+      "event_frame": 910,
+      "event_id": "ZIF8-41E9D10F43994798/000245",
+      "timecode": "T+00:00:37"
+    },
+    {
+      "browser_frame": 935,
+      "event_frame": 911,
+      "event_id": "ZIF8-41E9D10F43994798/000246",
+      "timecode": "T+00:00:37"
+    },
+    {
+      "browser_frame": 937,
+      "event_frame": 913,
+      "event_id": "ZIF8-41E9D10F43994798/000247",
+      "timecode": "T+00:00:38"
+    },
+    {
+      "browser_frame": 938,
+      "event_frame": 914,
+      "event_id": "ZIF8-41E9D10F43994798/000248",
+      "timecode": "T+00:00:38"
+    },
+    {
+      "browser_frame": 948,
+      "event_frame": 924,
+      "event_id": "ZIF8-41E9D10F43994798/000249",
+      "timecode": "T+00:00:38"
+    },
+    {
+      "browser_frame": 949,
+      "event_frame": 925,
+      "event_id": "ZIF8-41E9D10F43994798/000250",
+      "timecode": "T+00:00:38"
+    },
+    {
+      "browser_frame": 951,
+      "event_frame": 927,
+      "event_id": "ZIF8-41E9D10F43994798/000251",
+      "timecode": "T+00:00:38"
+    },
+    {
+      "browser_frame": 952,
+      "event_frame": 928,
+      "event_id": "ZIF8-41E9D10F43994798/000252",
+      "timecode": "T+00:00:38"
+    },
+    {
+      "browser_frame": 954,
+      "event_frame": 930,
+      "event_id": "ZIF8-41E9D10F43994798/000253",
+      "timecode": "T+00:00:38"
+    },
+    {
+      "browser_frame": 955,
+      "event_frame": 931,
+      "event_id": "ZIF8-41E9D10F43994798/000254",
+      "timecode": "T+00:00:38"
+    },
+    {
+      "browser_frame": 966,
+      "event_frame": 942,
+      "event_id": "ZIF8-41E9D10F43994798/000255",
+      "timecode": "T+00:00:39"
+    },
+    {
+      "browser_frame": 967,
+      "event_frame": 943,
+      "event_id": "ZIF8-41E9D10F43994798/000256",
+      "timecode": "T+00:00:39"
+    },
+    {
+      "browser_frame": 969,
+      "event_frame": 945,
+      "event_id": "ZIF8-41E9D10F43994798/000257",
+      "timecode": "T+00:00:39"
+    },
+    {
+      "browser_frame": 970,
+      "event_frame": 946,
+      "event_id": "ZIF8-41E9D10F43994798/000258",
+      "timecode": "T+00:00:39"
+    },
+    {
+      "browser_frame": 972,
+      "event_frame": 948,
+      "event_id": "ZIF8-41E9D10F43994798/000259",
+      "timecode": "T+00:00:39"
+    },
+    {
+      "browser_frame": 973,
+      "event_frame": 949,
+      "event_id": "ZIF8-41E9D10F43994798/000260",
+      "timecode": "T+00:00:39"
+    },
+    {
+      "browser_frame": 985,
+      "event_frame": 961,
+      "event_id": "ZIF8-41E9D10F43994798/000261",
+      "timecode": "T+00:00:40"
+    },
+    {
+      "browser_frame": 986,
+      "event_frame": 962,
+      "event_id": "ZIF8-41E9D10F43994798/000262",
+      "timecode": "T+00:00:40"
+    },
+    {
+      "browser_frame": 988,
+      "event_frame": 964,
+      "event_id": "ZIF8-41E9D10F43994798/000263",
+      "timecode": "T+00:00:40"
+    },
+    {
+      "browser_frame": 989,
+      "event_frame": 965,
+      "event_id": "ZIF8-41E9D10F43994798/000264",
+      "timecode": "T+00:00:40"
+    },
+    {
+      "browser_frame": 1009,
+      "event_frame": 985,
+      "event_id": "ZIF8-41E9D10F43994798/000265",
+      "timecode": "T+00:00:41"
+    },
+    {
+      "browser_frame": 1010,
+      "event_frame": 986,
+      "event_id": "ZIF8-41E9D10F43994798/000266",
+      "timecode": "T+00:00:41"
+    },
+    {
+      "browser_frame": 1029,
+      "event_frame": 1005,
+      "event_id": "ZIF8-41E9D10F43994798/000267",
+      "timecode": "T+00:00:41"
+    },
+    {
+      "browser_frame": 1030,
+      "event_frame": 1006,
+      "event_id": "ZIF8-41E9D10F43994798/000268",
+      "timecode": "T+00:00:41"
+    },
+    {
+      "browser_frame": 1048,
+      "event_frame": 1024,
+      "event_id": "ZIF8-41E9D10F43994798/000269",
+      "timecode": "T+00:00:42"
+    },
+    {
+      "browser_frame": 1049,
+      "event_frame": 1025,
+      "event_id": "ZIF8-41E9D10F43994798/000270",
+      "timecode": "T+00:00:42"
+    },
+    {
+      "browser_frame": 1050,
+      "event_frame": 1026,
+      "event_id": "ZIF8-41E9D10F43994798/000271",
+      "timecode": "T+00:00:42"
+    },
+    {
+      "browser_frame": 1051,
+      "event_frame": 1027,
+      "event_id": "ZIF8-41E9D10F43994798/000272",
+      "timecode": "T+00:00:42"
+    },
+    {
+      "browser_frame": 1052,
+      "event_frame": 1028,
+      "event_id": "ZIF8-41E9D10F43994798/000273",
+      "timecode": "T+00:00:42"
+    },
+    {
+      "browser_frame": 1053,
+      "event_frame": 1029,
+      "event_id": "ZIF8-41E9D10F43994798/000274",
+      "timecode": "T+00:00:42"
+    },
+    {
+      "browser_frame": 1054,
+      "event_frame": 1030,
+      "event_id": "ZIF8-41E9D10F43994798/000275",
+      "timecode": "T+00:00:42"
+    },
+    {
+      "browser_frame": 1055,
+      "event_frame": 1031,
+      "event_id": "ZIF8-41E9D10F43994798/000276",
+      "timecode": "T+00:00:42"
+    },
+    {
+      "browser_frame": 1056,
+      "event_frame": 1032,
+      "event_id": "ZIF8-41E9D10F43994798/000277",
+      "timecode": "T+00:00:43"
+    },
+    {
+      "browser_frame": 1057,
+      "event_frame": 1033,
+      "event_id": "ZIF8-41E9D10F43994798/000278",
+      "timecode": "T+00:00:43"
+    },
+    {
+      "browser_frame": 1058,
+      "event_frame": 1034,
+      "event_id": "ZIF8-41E9D10F43994798/000279",
+      "timecode": "T+00:00:43"
+    },
+    {
+      "browser_frame": 1059,
+      "event_frame": 1035,
+      "event_id": "ZIF8-41E9D10F43994798/000280",
+      "timecode": "T+00:00:43"
+    },
+    {
+      "browser_frame": 1060,
+      "event_frame": 1036,
+      "event_id": "ZIF8-41E9D10F43994798/000281",
+      "timecode": "T+00:00:43"
+    },
+    {
+      "browser_frame": 1061,
+      "event_frame": 1037,
+      "event_id": "ZIF8-41E9D10F43994798/000282",
+      "timecode": "T+00:00:43"
+    },
+    {
+      "browser_frame": 1062,
+      "event_frame": 1038,
+      "event_id": "ZIF8-41E9D10F43994798/000283",
+      "timecode": "T+00:00:43"
+    },
+    {
+      "browser_frame": 1063,
+      "event_frame": 1039,
+      "event_id": "ZIF8-41E9D10F43994798/000284",
+      "timecode": "T+00:00:43"
+    },
+    {
+      "browser_frame": 1064,
+      "event_frame": 1040,
+      "event_id": "ZIF8-41E9D10F43994798/000285",
+      "timecode": "T+00:00:43"
+    },
+    {
+      "browser_frame": 1065,
+      "event_frame": 1041,
+      "event_id": "ZIF8-41E9D10F43994798/000286",
+      "timecode": "T+00:00:43"
+    },
+    {
+      "browser_frame": 1066,
+      "event_frame": 1042,
+      "event_id": "ZIF8-41E9D10F43994798/000287",
+      "timecode": "T+00:00:43"
+    },
+    {
+      "browser_frame": 1067,
+      "event_frame": 1043,
+      "event_id": "ZIF8-41E9D10F43994798/000288",
+      "timecode": "T+00:00:43"
+    },
+    {
+      "browser_frame": 1068,
+      "event_frame": 1044,
+      "event_id": "ZIF8-41E9D10F43994798/000289",
+      "timecode": "T+00:00:43"
+    },
+    {
+      "browser_frame": 1069,
+      "event_frame": 1045,
+      "event_id": "ZIF8-41E9D10F43994798/000290",
+      "timecode": "T+00:00:43"
+    },
+    {
+      "browser_frame": 1070,
+      "event_frame": 1046,
+      "event_id": "ZIF8-41E9D10F43994798/000291",
+      "timecode": "T+00:00:43"
+    },
+    {
+      "browser_frame": 1071,
+      "event_frame": 1047,
+      "event_id": "ZIF8-41E9D10F43994798/000292",
+      "timecode": "T+00:00:43"
+    },
+    {
+      "browser_frame": 1072,
+      "event_frame": 1048,
+      "event_id": "ZIF8-41E9D10F43994798/000293",
+      "timecode": "T+00:00:43"
+    },
+    {
+      "browser_frame": 1073,
+      "event_frame": 1049,
+      "event_id": "ZIF8-41E9D10F43994798/000294",
+      "timecode": "T+00:00:43"
+    },
+    {
+      "browser_frame": 1074,
+      "event_frame": 1050,
+      "event_id": "ZIF8-41E9D10F43994798/000295",
+      "timecode": "T+00:00:43"
+    },
+    {
+      "browser_frame": 1075,
+      "event_frame": 1051,
+      "event_id": "ZIF8-41E9D10F43994798/000296",
+      "timecode": "T+00:00:43"
+    },
+    {
+      "browser_frame": 1076,
+      "event_frame": 1052,
+      "event_id": "ZIF8-41E9D10F43994798/000297",
+      "timecode": "T+00:00:43"
+    },
+    {
+      "browser_frame": 1077,
+      "event_frame": 1053,
+      "event_id": "ZIF8-41E9D10F43994798/000298",
+      "timecode": "T+00:00:43"
+    },
+    {
+      "browser_frame": 1078,
+      "event_frame": 1054,
+      "event_id": "ZIF8-41E9D10F43994798/000299",
+      "timecode": "T+00:00:43"
+    },
+    {
+      "browser_frame": 1079,
+      "event_frame": 1055,
+      "event_id": "ZIF8-41E9D10F43994798/000300",
+      "timecode": "T+00:00:43"
+    },
+    {
+      "browser_frame": 1080,
+      "event_frame": 1056,
+      "event_id": "ZIF8-41E9D10F43994798/000301",
+      "timecode": "T+00:00:44"
+    },
+    {
+      "browser_frame": 1081,
+      "event_frame": 1057,
+      "event_id": "ZIF8-41E9D10F43994798/000302",
+      "timecode": "T+00:00:44"
+    },
+    {
+      "browser_frame": 1082,
+      "event_frame": 1058,
+      "event_id": "ZIF8-41E9D10F43994798/000303",
+      "timecode": "T+00:00:44"
+    },
+    {
+      "browser_frame": 1083,
+      "event_frame": 1059,
+      "event_id": "ZIF8-41E9D10F43994798/000304",
+      "timecode": "T+00:00:44"
+    },
+    {
+      "browser_frame": 1084,
+      "event_frame": 1060,
+      "event_id": "ZIF8-41E9D10F43994798/000305",
+      "timecode": "T+00:00:44"
+    },
+    {
+      "browser_frame": 1085,
+      "event_frame": 1061,
+      "event_id": "ZIF8-41E9D10F43994798/000306",
+      "timecode": "T+00:00:44"
+    },
+    {
+      "browser_frame": 1086,
+      "event_frame": 1062,
+      "event_id": "ZIF8-41E9D10F43994798/000307",
+      "timecode": "T+00:00:44"
+    },
+    {
+      "browser_frame": 1087,
+      "event_frame": 1063,
+      "event_id": "ZIF8-41E9D10F43994798/000308",
+      "timecode": "T+00:00:44"
+    },
+    {
+      "browser_frame": 1088,
+      "event_frame": 1064,
+      "event_id": "ZIF8-41E9D10F43994798/000309",
+      "timecode": "T+00:00:44"
+    },
+    {
+      "browser_frame": 1089,
+      "event_frame": 1065,
+      "event_id": "ZIF8-41E9D10F43994798/000310",
+      "timecode": "T+00:00:44"
+    },
+    {
+      "browser_frame": 1090,
+      "event_frame": 1066,
+      "event_id": "ZIF8-41E9D10F43994798/000311",
+      "timecode": "T+00:00:44"
+    },
+    {
+      "browser_frame": 1091,
+      "event_frame": 1067,
+      "event_id": "ZIF8-41E9D10F43994798/000312",
+      "timecode": "T+00:00:44"
+    },
+    {
+      "browser_frame": 1092,
+      "event_frame": 1068,
+      "event_id": "ZIF8-41E9D10F43994798/000313",
+      "timecode": "T+00:00:44"
+    },
+    {
+      "browser_frame": 1112,
+      "event_frame": 1088,
+      "event_id": "ZIF8-41E9D10F43994798/000314",
+      "timecode": "T+00:00:45"
+    },
+    {
+      "browser_frame": 1113,
+      "event_frame": 1089,
+      "event_id": "ZIF8-41E9D10F43994798/000315",
+      "timecode": "T+00:00:45"
+    },
+    {
+      "browser_frame": 1132,
+      "event_frame": 1108,
+      "event_id": "ZIF8-41E9D10F43994798/000316",
+      "timecode": "T+00:00:46"
+    },
+    {
+      "browser_frame": 1133,
+      "event_frame": 1109,
+      "event_id": "ZIF8-41E9D10F43994798/000317",
+      "timecode": "T+00:00:46"
+    },
+    {
+      "browser_frame": 1151,
+      "event_frame": 1127,
+      "event_id": "ZIF8-41E9D10F43994798/000318",
+      "timecode": "T+00:00:46"
+    },
+    {
+      "browser_frame": 1152,
+      "event_frame": 1128,
+      "event_id": "ZIF8-41E9D10F43994798/000319",
+      "timecode": "T+00:00:47"
+    },
+    {
+      "browser_frame": 1169,
+      "event_frame": 1145,
+      "event_id": "ZIF8-41E9D10F43994798/000320",
+      "timecode": "T+00:00:47"
+    },
+    {
+      "browser_frame": 1170,
+      "event_frame": 1146,
+      "event_id": "ZIF8-41E9D10F43994798/000321",
+      "timecode": "T+00:00:47"
+    },
+    {
+      "browser_frame": 1172,
+      "event_frame": 1148,
+      "event_id": "ZIF8-41E9D10F43994798/000322",
+      "timecode": "T+00:00:47"
+    },
+    {
+      "browser_frame": 1173,
+      "event_frame": 1149,
+      "event_id": "ZIF8-41E9D10F43994798/000323",
+      "timecode": "T+00:00:47"
+    },
+    {
+      "browser_frame": 1184,
+      "event_frame": 1160,
+      "event_id": "ZIF8-41E9D10F43994798/000324",
+      "timecode": "T+00:00:48"
+    },
+    {
+      "browser_frame": 1185,
+      "event_frame": 1161,
+      "event_id": "ZIF8-41E9D10F43994798/000325",
+      "timecode": "T+00:00:48"
+    },
+    {
+      "browser_frame": 1190,
+      "event_frame": 1166,
+      "event_id": "ZIF8-41E9D10F43994798/000326",
+      "timecode": "T+00:00:48"
+    },
+    {
+      "browser_frame": 1191,
+      "event_frame": 1167,
+      "event_id": "ZIF8-41E9D10F43994798/000327",
+      "timecode": "T+00:00:48"
+    },
+    {
+      "browser_frame": 1193,
+      "event_frame": 1169,
+      "event_id": "ZIF8-41E9D10F43994798/000328",
+      "timecode": "T+00:00:48"
+    },
+    {
+      "browser_frame": 1194,
+      "event_frame": 1170,
+      "event_id": "ZIF8-41E9D10F43994798/000329",
+      "timecode": "T+00:00:48"
+    },
+    {
+      "browser_frame": 1199,
+      "event_frame": 1175,
+      "event_id": "ZIF8-41E9D10F43994798/000330",
+      "timecode": "T+00:00:48"
+    },
+    {
+      "browser_frame": 1200,
+      "event_frame": 1176,
+      "event_id": "ZIF8-41E9D10F43994798/000331",
+      "timecode": "T+00:00:49"
+    },
+    {
+      "browser_frame": 1202,
+      "event_frame": 1178,
+      "event_id": "ZIF8-41E9D10F43994798/000332",
+      "timecode": "T+00:00:49"
+    },
+    {
+      "browser_frame": 1203,
+      "event_frame": 1179,
+      "event_id": "ZIF8-41E9D10F43994798/000333",
+      "timecode": "T+00:00:49"
+    },
+    {
+      "browser_frame": 1220,
+      "event_frame": 1196,
+      "event_id": "ZIF8-41E9D10F43994798/000334",
+      "timecode": "T+00:00:49"
+    },
+    {
+      "browser_frame": 1221,
+      "event_frame": 1197,
+      "event_id": "ZIF8-41E9D10F43994798/000335",
+      "timecode": "T+00:00:49"
+    },
+    {
+      "browser_frame": 1244,
+      "event_frame": 1220,
+      "event_id": "ZIF8-41E9D10F43994798/000336",
+      "timecode": "T+00:00:50"
+    },
+    {
+      "browser_frame": 1245,
+      "event_frame": 1221,
+      "event_id": "ZIF8-41E9D10F43994798/000337",
+      "timecode": "T+00:00:50"
+    },
+    {
+      "browser_frame": 1247,
+      "event_frame": 1223,
+      "event_id": "ZIF8-41E9D10F43994798/000338",
+      "timecode": "T+00:00:50"
+    },
+    {
+      "browser_frame": 1248,
+      "event_frame": 1224,
+      "event_id": "ZIF8-41E9D10F43994798/000339",
+      "timecode": "T+00:00:51"
+    },
+    {
+      "browser_frame": 1260,
+      "event_frame": 1236,
+      "event_id": "ZIF8-41E9D10F43994798/000340",
+      "timecode": "T+00:00:51"
+    },
+    {
+      "browser_frame": 1261,
+      "event_frame": 1237,
+      "event_id": "ZIF8-41E9D10F43994798/000341",
+      "timecode": "T+00:00:51"
+    },
+    {
+      "browser_frame": 1265,
+      "event_frame": 1241,
+      "event_id": "ZIF8-41E9D10F43994798/000342",
+      "timecode": "T+00:00:51"
+    },
+    {
+      "browser_frame": 1266,
+      "event_frame": 1242,
+      "event_id": "ZIF8-41E9D10F43994798/000343",
+      "timecode": "T+00:00:51"
+    },
+    {
+      "browser_frame": 1269,
+      "event_frame": 1245,
+      "event_id": "ZIF8-41E9D10F43994798/000344",
+      "timecode": "T+00:00:51"
+    },
+    {
+      "browser_frame": 1270,
+      "event_frame": 1246,
+      "event_id": "ZIF8-41E9D10F43994798/000345",
+      "timecode": "T+00:00:51"
+    },
+    {
+      "browser_frame": 1276,
+      "event_frame": 1252,
+      "event_id": "ZIF8-41E9D10F43994798/000346",
+      "timecode": "T+00:00:52"
+    },
+    {
+      "browser_frame": 1277,
+      "event_frame": 1253,
+      "event_id": "ZIF8-41E9D10F43994798/000347",
+      "timecode": "T+00:00:52"
+    },
+    {
+      "browser_frame": 1280,
+      "event_frame": 1256,
+      "event_id": "ZIF8-41E9D10F43994798/000348",
+      "timecode": "T+00:00:52"
+    },
+    {
+      "browser_frame": 1281,
+      "event_frame": 1257,
+      "event_id": "ZIF8-41E9D10F43994798/000349",
+      "timecode": "T+00:00:52"
+    },
+    {
+      "browser_frame": 1304,
+      "event_frame": 1280,
+      "event_id": "ZIF8-41E9D10F43994798/000350",
+      "timecode": "T+00:00:53"
+    },
+    {
+      "browser_frame": 1305,
+      "event_frame": 1281,
+      "event_id": "ZIF8-41E9D10F43994798/000351",
+      "timecode": "T+00:00:53"
+    },
+    {
+      "browser_frame": 1323,
+      "event_frame": 1299,
+      "event_id": "ZIF8-41E9D10F43994798/000352",
+      "timecode": "T+00:00:54"
+    },
+    {
+      "browser_frame": 1324,
+      "event_frame": 1300,
+      "event_id": "ZIF8-41E9D10F43994798/000353",
+      "timecode": "T+00:00:54"
+    },
+    {
+      "browser_frame": 1326,
+      "event_frame": 1302,
+      "event_id": "ZIF8-41E9D10F43994798/000354",
+      "timecode": "T+00:00:54"
+    },
+    {
+      "browser_frame": 1327,
+      "event_frame": 1303,
+      "event_id": "ZIF8-41E9D10F43994798/000355",
+      "timecode": "T+00:00:54"
+    },
+    {
+      "browser_frame": 1340,
+      "event_frame": 1316,
+      "event_id": "ZIF8-41E9D10F43994798/000356",
+      "timecode": "T+00:00:54"
+    },
+    {
+      "browser_frame": 1341,
+      "event_frame": 1317,
+      "event_id": "ZIF8-41E9D10F43994798/000357",
+      "timecode": "T+00:00:54"
+    },
+    {
+      "browser_frame": 1346,
+      "event_frame": 1322,
+      "event_id": "ZIF8-41E9D10F43994798/000358",
+      "timecode": "T+00:00:55"
+    },
+    {
+      "browser_frame": 1347,
+      "event_frame": 1323,
+      "event_id": "ZIF8-41E9D10F43994798/000359",
+      "timecode": "T+00:00:55"
+    },
+    {
+      "browser_frame": 1351,
+      "event_frame": 1327,
+      "event_id": "ZIF8-41E9D10F43994798/000360",
+      "timecode": "T+00:00:55"
+    },
+    {
+      "browser_frame": 1352,
+      "event_frame": 1328,
+      "event_id": "ZIF8-41E9D10F43994798/000361",
+      "timecode": "T+00:00:55"
+    },
+    {
+      "browser_frame": 1359,
+      "event_frame": 1335,
+      "event_id": "ZIF8-41E9D10F43994798/000362",
+      "timecode": "T+00:00:55"
+    },
+    {
+      "browser_frame": 1360,
+      "event_frame": 1336,
+      "event_id": "ZIF8-41E9D10F43994798/000363",
+      "timecode": "T+00:00:55"
+    },
+    {
+      "browser_frame": 1367,
+      "event_frame": 1343,
+      "event_id": "ZIF8-41E9D10F43994798/000364",
+      "timecode": "T+00:00:55"
+    },
+    {
+      "browser_frame": 1368,
+      "event_frame": 1344,
+      "event_id": "ZIF8-41E9D10F43994798/000365",
+      "timecode": "T+00:00:56"
+    },
+    {
+      "browser_frame": 1371,
+      "event_frame": 1347,
+      "event_id": "ZIF8-41E9D10F43994798/000366",
+      "timecode": "T+00:00:56"
+    },
+    {
+      "browser_frame": 1372,
+      "event_frame": 1348,
+      "event_id": "ZIF8-41E9D10F43994798/000367",
+      "timecode": "T+00:00:56"
+    },
+    {
+      "browser_frame": 1390,
+      "event_frame": 1366,
+      "event_id": "ZIF8-41E9D10F43994798/000368",
+      "timecode": "T+00:00:56"
+    },
+    {
+      "browser_frame": 1391,
+      "event_frame": 1367,
+      "event_id": "ZIF8-41E9D10F43994798/000369",
+      "timecode": "T+00:00:56"
+    },
+    {
+      "browser_frame": 1393,
+      "event_frame": 1369,
+      "event_id": "ZIF8-41E9D10F43994798/000370",
+      "timecode": "T+00:00:57"
+    },
+    {
+      "browser_frame": 1394,
+      "event_frame": 1370,
+      "event_id": "ZIF8-41E9D10F43994798/000371",
+      "timecode": "T+00:00:57"
+    },
+    {
+      "browser_frame": 1404,
+      "event_frame": 1380,
+      "event_id": "ZIF8-41E9D10F43994798/000372",
+      "timecode": "T+00:00:57"
+    },
+    {
+      "browser_frame": 1405,
+      "event_frame": 1381,
+      "event_id": "ZIF8-41E9D10F43994798/000373",
+      "timecode": "T+00:00:57"
+    },
+    {
+      "browser_frame": 1408,
+      "event_frame": 1384,
+      "event_id": "ZIF8-41E9D10F43994798/000374",
+      "timecode": "T+00:00:57"
+    },
+    {
+      "browser_frame": 1409,
+      "event_frame": 1385,
+      "event_id": "ZIF8-41E9D10F43994798/000375",
+      "timecode": "T+00:00:57"
+    },
+    {
+      "browser_frame": 1411,
+      "event_frame": 1387,
+      "event_id": "ZIF8-41E9D10F43994798/000376",
+      "timecode": "T+00:00:57"
+    },
+    {
+      "browser_frame": 1412,
+      "event_frame": 1388,
+      "event_id": "ZIF8-41E9D10F43994798/000377",
+      "timecode": "T+00:00:57"
+    },
+    {
+      "browser_frame": 1423,
+      "event_frame": 1399,
+      "event_id": "ZIF8-41E9D10F43994798/000378",
+      "timecode": "T+00:00:58"
+    },
+    {
+      "browser_frame": 1424,
+      "event_frame": 1400,
+      "event_id": "ZIF8-41E9D10F43994798/000379",
+      "timecode": "T+00:00:58"
+    },
+    {
+      "browser_frame": 1427,
+      "event_frame": 1403,
+      "event_id": "ZIF8-41E9D10F43994798/000380",
+      "timecode": "T+00:00:58"
+    },
+    {
+      "browser_frame": 1428,
+      "event_frame": 1404,
+      "event_id": "ZIF8-41E9D10F43994798/000381",
+      "timecode": "T+00:00:58"
+    },
+    {
+      "browser_frame": 1430,
+      "event_frame": 1406,
+      "event_id": "ZIF8-41E9D10F43994798/000382",
+      "timecode": "T+00:00:58"
+    },
+    {
+      "browser_frame": 1431,
+      "event_frame": 1407,
+      "event_id": "ZIF8-41E9D10F43994798/000383",
+      "timecode": "T+00:00:58"
+    },
+    {
+      "browser_frame": 1443,
+      "event_frame": 1419,
+      "event_id": "ZIF8-41E9D10F43994798/000384",
+      "timecode": "T+00:00:59"
+    },
+    {
+      "browser_frame": 1444,
+      "event_frame": 1420,
+      "event_id": "ZIF8-41E9D10F43994798/000385",
+      "timecode": "T+00:00:59"
+    },
+    {
+      "browser_frame": 1447,
+      "event_frame": 1423,
+      "event_id": "ZIF8-41E9D10F43994798/000386",
+      "timecode": "T+00:00:59"
+    },
+    {
+      "browser_frame": 1448,
+      "event_frame": 1424,
+      "event_id": "ZIF8-41E9D10F43994798/000387",
+      "timecode": "T+00:00:59"
+    },
+    {
+      "browser_frame": 1468,
+      "event_frame": 1444,
+      "event_id": "ZIF8-41E9D10F43994798/000388",
+      "timecode": "T+00:01:00"
+    },
+    {
+      "browser_frame": 1469,
+      "event_frame": 1445,
+      "event_id": "ZIF8-41E9D10F43994798/000389",
+      "timecode": "T+00:01:00"
+    },
+    {
+      "browser_frame": 1488,
+      "event_frame": 1464,
+      "event_id": "ZIF8-41E9D10F43994798/000390",
+      "timecode": "T+00:01:01"
+    },
+    {
+      "browser_frame": 1489,
+      "event_frame": 1465,
+      "event_id": "ZIF8-41E9D10F43994798/000391",
+      "timecode": "T+00:01:01"
+    },
+    {
+      "browser_frame": 1507,
+      "event_frame": 1483,
+      "event_id": "ZIF8-41E9D10F43994798/000392",
+      "timecode": "T+00:01:01"
+    },
+    {
+      "browser_frame": 1508,
+      "event_frame": 1484,
+      "event_id": "ZIF8-41E9D10F43994798/000393",
+      "timecode": "T+00:01:01"
+    },
+    {
+      "browser_frame": 1509,
+      "event_frame": 1485,
+      "event_id": "ZIF8-41E9D10F43994798/000394",
+      "timecode": "T+00:01:01"
+    },
+    {
+      "browser_frame": 1510,
+      "event_frame": 1486,
+      "event_id": "ZIF8-41E9D10F43994798/000395",
+      "timecode": "T+00:01:01"
+    },
+    {
+      "browser_frame": 1511,
+      "event_frame": 1487,
+      "event_id": "ZIF8-41E9D10F43994798/000396",
+      "timecode": "T+00:01:01"
+    },
+    {
+      "browser_frame": 1512,
+      "event_frame": 1488,
+      "event_id": "ZIF8-41E9D10F43994798/000397",
+      "timecode": "T+00:01:02"
+    },
+    {
+      "browser_frame": 1513,
+      "event_frame": 1489,
+      "event_id": "ZIF8-41E9D10F43994798/000398",
+      "timecode": "T+00:01:02"
+    },
+    {
+      "browser_frame": 1514,
+      "event_frame": 1490,
+      "event_id": "ZIF8-41E9D10F43994798/000399",
+      "timecode": "T+00:01:02"
+    },
+    {
+      "browser_frame": 1515,
+      "event_frame": 1491,
+      "event_id": "ZIF8-41E9D10F43994798/000400",
+      "timecode": "T+00:01:02"
+    },
+    {
+      "browser_frame": 1516,
+      "event_frame": 1492,
+      "event_id": "ZIF8-41E9D10F43994798/000401",
+      "timecode": "T+00:01:02"
+    },
+    {
+      "browser_frame": 1517,
+      "event_frame": 1493,
+      "event_id": "ZIF8-41E9D10F43994798/000402",
+      "timecode": "T+00:01:02"
+    },
+    {
+      "browser_frame": 1518,
+      "event_frame": 1494,
+      "event_id": "ZIF8-41E9D10F43994798/000403",
+      "timecode": "T+00:01:02"
+    },
+    {
+      "browser_frame": 1519,
+      "event_frame": 1495,
+      "event_id": "ZIF8-41E9D10F43994798/000404",
+      "timecode": "T+00:01:02"
+    },
+    {
+      "browser_frame": 1520,
+      "event_frame": 1496,
+      "event_id": "ZIF8-41E9D10F43994798/000405",
+      "timecode": "T+00:01:02"
+    },
+    {
+      "browser_frame": 1521,
+      "event_frame": 1497,
+      "event_id": "ZIF8-41E9D10F43994798/000406",
+      "timecode": "T+00:01:02"
+    },
+    {
+      "browser_frame": 1522,
+      "event_frame": 1498,
+      "event_id": "ZIF8-41E9D10F43994798/000407",
+      "timecode": "T+00:01:02"
+    },
+    {
+      "browser_frame": 1523,
+      "event_frame": 1499,
+      "event_id": "ZIF8-41E9D10F43994798/000408",
+      "timecode": "T+00:01:02"
+    },
+    {
+      "browser_frame": 1524,
+      "event_frame": 1500,
+      "event_id": "ZIF8-41E9D10F43994798/000409",
+      "timecode": "T+00:01:02"
+    },
+    {
+      "browser_frame": 1525,
+      "event_frame": 1501,
+      "event_id": "ZIF8-41E9D10F43994798/000410",
+      "timecode": "T+00:01:02"
+    },
+    {
+      "browser_frame": 1526,
+      "event_frame": 1502,
+      "event_id": "ZIF8-41E9D10F43994798/000411",
+      "timecode": "T+00:01:02"
+    },
+    {
+      "browser_frame": 1527,
+      "event_frame": 1503,
+      "event_id": "ZIF8-41E9D10F43994798/000412",
+      "timecode": "T+00:01:02"
+    },
+    {
+      "browser_frame": 1528,
+      "event_frame": 1504,
+      "event_id": "ZIF8-41E9D10F43994798/000413",
+      "timecode": "T+00:01:02"
+    },
+    {
+      "browser_frame": 1529,
+      "event_frame": 1505,
+      "event_id": "ZIF8-41E9D10F43994798/000414",
+      "timecode": "T+00:01:02"
+    },
+    {
+      "browser_frame": 1530,
+      "event_frame": 1506,
+      "event_id": "ZIF8-41E9D10F43994798/000415",
+      "timecode": "T+00:01:02"
+    },
+    {
+      "browser_frame": 1531,
+      "event_frame": 1507,
+      "event_id": "ZIF8-41E9D10F43994798/000416",
+      "timecode": "T+00:01:02"
+    },
+    {
+      "browser_frame": 1532,
+      "event_frame": 1508,
+      "event_id": "ZIF8-41E9D10F43994798/000417",
+      "timecode": "T+00:01:02"
+    },
+    {
+      "browser_frame": 1533,
+      "event_frame": 1509,
+      "event_id": "ZIF8-41E9D10F43994798/000418",
+      "timecode": "T+00:01:02"
+    },
+    {
+      "browser_frame": 1534,
+      "event_frame": 1510,
+      "event_id": "ZIF8-41E9D10F43994798/000419",
+      "timecode": "T+00:01:02"
+    },
+    {
+      "browser_frame": 1535,
+      "event_frame": 1511,
+      "event_id": "ZIF8-41E9D10F43994798/000420",
+      "timecode": "T+00:01:02"
+    },
+    {
+      "browser_frame": 1536,
+      "event_frame": 1512,
+      "event_id": "ZIF8-41E9D10F43994798/000421",
+      "timecode": "T+00:01:03"
+    },
+    {
+      "browser_frame": 1537,
+      "event_frame": 1513,
+      "event_id": "ZIF8-41E9D10F43994798/000422",
+      "timecode": "T+00:01:03"
+    },
+    {
+      "browser_frame": 1538,
+      "event_frame": 1514,
+      "event_id": "ZIF8-41E9D10F43994798/000423",
+      "timecode": "T+00:01:03"
+    },
+    {
+      "browser_frame": 1539,
+      "event_frame": 1515,
+      "event_id": "ZIF8-41E9D10F43994798/000424",
+      "timecode": "T+00:01:03"
+    },
+    {
+      "browser_frame": 1540,
+      "event_frame": 1516,
+      "event_id": "ZIF8-41E9D10F43994798/000425",
+      "timecode": "T+00:01:03"
+    },
+    {
+      "browser_frame": 1541,
+      "event_frame": 1517,
+      "event_id": "ZIF8-41E9D10F43994798/000426",
+      "timecode": "T+00:01:03"
+    },
+    {
+      "browser_frame": 1542,
+      "event_frame": 1518,
+      "event_id": "ZIF8-41E9D10F43994798/000427",
+      "timecode": "T+00:01:03"
+    },
+    {
+      "browser_frame": 1543,
+      "event_frame": 1519,
+      "event_id": "ZIF8-41E9D10F43994798/000428",
+      "timecode": "T+00:01:03"
+    },
+    {
+      "browser_frame": 1544,
+      "event_frame": 1520,
+      "event_id": "ZIF8-41E9D10F43994798/000429",
+      "timecode": "T+00:01:03"
+    },
+    {
+      "browser_frame": 1545,
+      "event_frame": 1521,
+      "event_id": "ZIF8-41E9D10F43994798/000430",
+      "timecode": "T+00:01:03"
+    },
+    {
+      "browser_frame": 1546,
+      "event_frame": 1522,
+      "event_id": "ZIF8-41E9D10F43994798/000431",
+      "timecode": "T+00:01:03"
+    },
+    {
+      "browser_frame": 1547,
+      "event_frame": 1523,
+      "event_id": "ZIF8-41E9D10F43994798/000432",
+      "timecode": "T+00:01:03"
+    },
+    {
+      "browser_frame": 1548,
+      "event_frame": 1524,
+      "event_id": "ZIF8-41E9D10F43994798/000433",
+      "timecode": "T+00:01:03"
+    },
+    {
+      "browser_frame": 1549,
+      "event_frame": 1525,
+      "event_id": "ZIF8-41E9D10F43994798/000434",
+      "timecode": "T+00:01:03"
+    },
+    {
+      "browser_frame": 1550,
+      "event_frame": 1526,
+      "event_id": "ZIF8-41E9D10F43994798/000435",
+      "timecode": "T+00:01:03"
+    },
+    {
+      "browser_frame": 1551,
+      "event_frame": 1527,
+      "event_id": "ZIF8-41E9D10F43994798/000436",
+      "timecode": "T+00:01:03"
+    },
+    {
+      "browser_frame": 1571,
+      "event_frame": 1547,
+      "event_id": "ZIF8-41E9D10F43994798/000437",
+      "timecode": "T+00:01:04"
+    },
+    {
+      "browser_frame": 1572,
+      "event_frame": 1548,
+      "event_id": "ZIF8-41E9D10F43994798/000438",
+      "timecode": "T+00:01:04"
+    },
+    {
+      "browser_frame": 1591,
+      "event_frame": 1567,
+      "event_id": "ZIF8-41E9D10F43994798/000439",
+      "timecode": "T+00:01:05"
+    },
+    {
+      "browser_frame": 1592,
+      "event_frame": 1568,
+      "event_id": "ZIF8-41E9D10F43994798/000440",
+      "timecode": "T+00:01:05"
+    },
+    {
+      "browser_frame": 1610,
+      "event_frame": 1586,
+      "event_id": "ZIF8-41E9D10F43994798/000441",
+      "timecode": "T+00:01:06"
+    },
+    {
+      "browser_frame": 1611,
+      "event_frame": 1587,
+      "event_id": "ZIF8-41E9D10F43994798/000442",
+      "timecode": "T+00:01:06"
+    },
+    {
+      "browser_frame": 1628,
+      "event_frame": 1604,
+      "event_id": "ZIF8-41E9D10F43994798/000443",
+      "timecode": "T+00:01:06"
+    },
+    {
+      "browser_frame": 1629,
+      "event_frame": 1605,
+      "event_id": "ZIF8-41E9D10F43994798/000444",
+      "timecode": "T+00:01:06"
+    },
+    {
+      "browser_frame": 1631,
+      "event_frame": 1607,
+      "event_id": "ZIF8-41E9D10F43994798/000445",
+      "timecode": "T+00:01:06"
+    },
+    {
+      "browser_frame": 1632,
+      "event_frame": 1608,
+      "event_id": "ZIF8-41E9D10F43994798/000446",
+      "timecode": "T+00:01:07"
+    },
+    {
+      "browser_frame": 1641,
+      "event_frame": 1617,
+      "event_id": "ZIF8-41E9D10F43994798/000447",
+      "timecode": "T+00:01:07"
+    },
+    {
+      "browser_frame": 1642,
+      "event_frame": 1618,
+      "event_id": "ZIF8-41E9D10F43994798/000448",
+      "timecode": "T+00:01:07"
+    },
+    {
+      "browser_frame": 1647,
+      "event_frame": 1623,
+      "event_id": "ZIF8-41E9D10F43994798/000449",
+      "timecode": "T+00:01:07"
+    },
+    {
+      "browser_frame": 1648,
+      "event_frame": 1624,
+      "event_id": "ZIF8-41E9D10F43994798/000450",
+      "timecode": "T+00:01:07"
+    },
+    {
+      "browser_frame": 1653,
+      "event_frame": 1629,
+      "event_id": "ZIF8-41E9D10F43994798/000451",
+      "timecode": "T+00:01:07"
+    },
+    {
+      "browser_frame": 1654,
+      "event_frame": 1630,
+      "event_id": "ZIF8-41E9D10F43994798/000452",
+      "timecode": "T+00:01:07"
+    },
+    {
+      "browser_frame": 1657,
+      "event_frame": 1633,
+      "event_id": "ZIF8-41E9D10F43994798/000453",
+      "timecode": "T+00:01:08"
+    },
+    {
+      "browser_frame": 1658,
+      "event_frame": 1634,
+      "event_id": "ZIF8-41E9D10F43994798/000454",
+      "timecode": "T+00:01:08"
+    },
+    {
+      "browser_frame": 1675,
+      "event_frame": 1651,
+      "event_id": "ZIF8-41E9D10F43994798/000455",
+      "timecode": "T+00:01:08"
+    },
+    {
+      "browser_frame": 1676,
+      "event_frame": 1652,
+      "event_id": "ZIF8-41E9D10F43994798/000456",
+      "timecode": "T+00:01:08"
+    },
+    {
+      "browser_frame": 1699,
+      "event_frame": 1675,
+      "event_id": "ZIF8-41E9D10F43994798/000457",
+      "timecode": "T+00:01:09"
+    },
+    {
+      "browser_frame": 1700,
+      "event_frame": 1676,
+      "event_id": "ZIF8-41E9D10F43994798/000458",
+      "timecode": "T+00:01:09"
+    },
+    {
+      "browser_frame": 1702,
+      "event_frame": 1678,
+      "event_id": "ZIF8-41E9D10F43994798/000459",
+      "timecode": "T+00:01:09"
+    },
+    {
+      "browser_frame": 1703,
+      "event_frame": 1679,
+      "event_id": "ZIF8-41E9D10F43994798/000460",
+      "timecode": "T+00:01:09"
+    },
+    {
+      "browser_frame": 1713,
+      "event_frame": 1689,
+      "event_id": "ZIF8-41E9D10F43994798/000461",
+      "timecode": "T+00:01:10"
+    },
+    {
+      "browser_frame": 1714,
+      "event_frame": 1690,
+      "event_id": "ZIF8-41E9D10F43994798/000462",
+      "timecode": "T+00:01:10"
+    },
+    {
+      "browser_frame": 1718,
+      "event_frame": 1694,
+      "event_id": "ZIF8-41E9D10F43994798/000463",
+      "timecode": "T+00:01:10"
+    },
+    {
+      "browser_frame": 1719,
+      "event_frame": 1695,
+      "event_id": "ZIF8-41E9D10F43994798/000464",
+      "timecode": "T+00:01:10"
+    },
+    {
+      "browser_frame": 1722,
+      "event_frame": 1698,
+      "event_id": "ZIF8-41E9D10F43994798/000465",
+      "timecode": "T+00:01:10"
+    },
+    {
+      "browser_frame": 1723,
+      "event_frame": 1699,
+      "event_id": "ZIF8-41E9D10F43994798/000466",
+      "timecode": "T+00:01:10"
+    },
+    {
+      "browser_frame": 1731,
+      "event_frame": 1707,
+      "event_id": "ZIF8-41E9D10F43994798/000467",
+      "timecode": "T+00:01:11"
+    },
+    {
+      "browser_frame": 1732,
+      "event_frame": 1708,
+      "event_id": "ZIF8-41E9D10F43994798/000468",
+      "timecode": "T+00:01:11"
+    },
+    {
+      "browser_frame": 1740,
+      "event_frame": 1716,
+      "event_id": "ZIF8-41E9D10F43994798/000469",
+      "timecode": "T+00:01:11"
+    },
+    {
+      "browser_frame": 1741,
+      "event_frame": 1717,
+      "event_id": "ZIF8-41E9D10F43994798/000470",
+      "timecode": "T+00:01:11"
+    },
+    {
+      "browser_frame": 1744,
+      "event_frame": 1720,
+      "event_id": "ZIF8-41E9D10F43994798/000471",
+      "timecode": "T+00:01:11"
+    },
+    {
+      "browser_frame": 1745,
+      "event_frame": 1721,
+      "event_id": "ZIF8-41E9D10F43994798/000472",
+      "timecode": "T+00:01:11"
+    },
+    {
+      "browser_frame": 1768,
+      "event_frame": 1744,
+      "event_id": "ZIF8-41E9D10F43994798/000473",
+      "timecode": "T+00:01:12"
+    },
+    {
+      "browser_frame": 1769,
+      "event_frame": 1745,
+      "event_id": "ZIF8-41E9D10F43994798/000474",
+      "timecode": "T+00:01:12"
+    },
+    {
+      "browser_frame": 1786,
+      "event_frame": 1762,
+      "event_id": "ZIF8-41E9D10F43994798/000475",
+      "timecode": "T+00:01:13"
+    },
+    {
+      "browser_frame": 1787,
+      "event_frame": 1763,
+      "event_id": "ZIF8-41E9D10F43994798/000476",
+      "timecode": "T+00:01:13"
+    },
+    {
+      "browser_frame": 1789,
+      "event_frame": 1765,
+      "event_id": "ZIF8-41E9D10F43994798/000477",
+      "timecode": "T+00:01:13"
+    },
+    {
+      "browser_frame": 1790,
+      "event_frame": 1766,
+      "event_id": "ZIF8-41E9D10F43994798/000478",
+      "timecode": "T+00:01:13"
+    },
+    {
+      "browser_frame": 1803,
+      "event_frame": 1779,
+      "event_id": "ZIF8-41E9D10F43994798/000479",
+      "timecode": "T+00:01:14"
+    },
+    {
+      "browser_frame": 1804,
+      "event_frame": 1780,
+      "event_id": "ZIF8-41E9D10F43994798/000480",
+      "timecode": "T+00:01:14"
+    },
+    {
+      "browser_frame": 1809,
+      "event_frame": 1785,
+      "event_id": "ZIF8-41E9D10F43994798/000481",
+      "timecode": "T+00:01:14"
+    },
+    {
+      "browser_frame": 1810,
+      "event_frame": 1786,
+      "event_id": "ZIF8-41E9D10F43994798/000482",
+      "timecode": "T+00:01:14"
+    },
+    {
+      "browser_frame": 1814,
+      "event_frame": 1790,
+      "event_id": "ZIF8-41E9D10F43994798/000483",
+      "timecode": "T+00:01:14"
+    },
+    {
+      "browser_frame": 1815,
+      "event_frame": 1791,
+      "event_id": "ZIF8-41E9D10F43994798/000484",
+      "timecode": "T+00:01:14"
+    },
+    {
+      "browser_frame": 1822,
+      "event_frame": 1798,
+      "event_id": "ZIF8-41E9D10F43994798/000485",
+      "timecode": "T+00:01:14"
+    },
+    {
+      "browser_frame": 1823,
+      "event_frame": 1799,
+      "event_id": "ZIF8-41E9D10F43994798/000486",
+      "timecode": "T+00:01:14"
+    },
+    {
+      "browser_frame": 1830,
+      "event_frame": 1806,
+      "event_id": "ZIF8-41E9D10F43994798/000487",
+      "timecode": "T+00:01:15"
+    },
+    {
+      "browser_frame": 1831,
+      "event_frame": 1807,
+      "event_id": "ZIF8-41E9D10F43994798/000488",
+      "timecode": "T+00:01:15"
+    },
+    {
+      "browser_frame": 1833,
+      "event_frame": 1809,
+      "event_id": "ZIF8-41E9D10F43994798/000489",
+      "timecode": "T+00:01:15"
+    },
+    {
+      "browser_frame": 1834,
+      "event_frame": 1810,
+      "event_id": "ZIF8-41E9D10F43994798/000490",
+      "timecode": "T+00:01:15"
+    },
+    {
+      "browser_frame": 1851,
+      "event_frame": 1827,
+      "event_id": "ZIF8-41E9D10F43994798/000491",
+      "timecode": "T+00:01:16"
+    },
+    {
+      "browser_frame": 1852,
+      "event_frame": 1828,
+      "event_id": "ZIF8-41E9D10F43994798/000492",
+      "timecode": "T+00:01:16"
+    },
+    {
+      "browser_frame": 1854,
+      "event_frame": 1830,
+      "event_id": "ZIF8-41E9D10F43994798/000493",
+      "timecode": "T+00:01:16"
+    },
+    {
+      "browser_frame": 1855,
+      "event_frame": 1831,
+      "event_id": "ZIF8-41E9D10F43994798/000494",
+      "timecode": "T+00:01:16"
+    },
+    {
+      "browser_frame": 1866,
+      "event_frame": 1842,
+      "event_id": "ZIF8-41E9D10F43994798/000495",
+      "timecode": "T+00:01:16"
+    },
+    {
+      "browser_frame": 1867,
+      "event_frame": 1843,
+      "event_id": "ZIF8-41E9D10F43994798/000496",
+      "timecode": "T+00:01:16"
+    },
+    {
+      "browser_frame": 1869,
+      "event_frame": 1845,
+      "event_id": "ZIF8-41E9D10F43994798/000497",
+      "timecode": "T+00:01:16"
+    },
+    {
+      "browser_frame": 1870,
+      "event_frame": 1846,
+      "event_id": "ZIF8-41E9D10F43994798/000498",
+      "timecode": "T+00:01:16"
+    },
+    {
+      "browser_frame": 1872,
+      "event_frame": 1848,
+      "event_id": "ZIF8-41E9D10F43994798/000499",
+      "timecode": "T+00:01:17"
+    },
+    {
+      "browser_frame": 1873,
+      "event_frame": 1849,
+      "event_id": "ZIF8-41E9D10F43994798/000500",
+      "timecode": "T+00:01:17"
+    },
+    {
+      "browser_frame": 1884,
+      "event_frame": 1860,
+      "event_id": "ZIF8-41E9D10F43994798/000501",
+      "timecode": "T+00:01:17"
+    },
+    {
+      "browser_frame": 1885,
+      "event_frame": 1861,
+      "event_id": "ZIF8-41E9D10F43994798/000502",
+      "timecode": "T+00:01:17"
+    },
+    {
+      "browser_frame": 1887,
+      "event_frame": 1863,
+      "event_id": "ZIF8-41E9D10F43994798/000503",
+      "timecode": "T+00:01:17"
+    },
+    {
+      "browser_frame": 1888,
+      "event_frame": 1864,
+      "event_id": "ZIF8-41E9D10F43994798/000504",
+      "timecode": "T+00:01:17"
+    },
+    {
+      "browser_frame": 1890,
+      "event_frame": 1866,
+      "event_id": "ZIF8-41E9D10F43994798/000505",
+      "timecode": "T+00:01:17"
+    },
+    {
+      "browser_frame": 1891,
+      "event_frame": 1867,
+      "event_id": "ZIF8-41E9D10F43994798/000506",
+      "timecode": "T+00:01:17"
+    },
+    {
+      "browser_frame": 1903,
+      "event_frame": 1879,
+      "event_id": "ZIF8-41E9D10F43994798/000507",
+      "timecode": "T+00:01:18"
+    },
+    {
+      "browser_frame": 1904,
+      "event_frame": 1880,
+      "event_id": "ZIF8-41E9D10F43994798/000508",
+      "timecode": "T+00:01:18"
+    },
+    {
+      "browser_frame": 1906,
+      "event_frame": 1882,
+      "event_id": "ZIF8-41E9D10F43994798/000509",
+      "timecode": "T+00:01:18"
+    },
+    {
+      "browser_frame": 1907,
+      "event_frame": 1883,
+      "event_id": "ZIF8-41E9D10F43994798/000510",
+      "timecode": "T+00:01:18"
+    },
+    {
+      "browser_frame": 1927,
+      "event_frame": 1903,
+      "event_id": "ZIF8-41E9D10F43994798/000511",
+      "timecode": "T+00:01:19"
+    },
+    {
+      "browser_frame": 1928,
+      "event_frame": 1904,
+      "event_id": "ZIF8-41E9D10F43994798/000512",
+      "timecode": "T+00:01:19"
+    },
+    {
+      "browser_frame": 1947,
+      "event_frame": 1923,
+      "event_id": "ZIF8-41E9D10F43994798/000513",
+      "timecode": "T+00:01:20"
+    },
+    {
+      "browser_frame": 1948,
+      "event_frame": 1924,
+      "event_id": "ZIF8-41E9D10F43994798/000514",
+      "timecode": "T+00:01:20"
+    },
+    {
+      "browser_frame": 1966,
+      "event_frame": 1942,
+      "event_id": "ZIF8-41E9D10F43994798/000515",
+      "timecode": "T+00:01:20"
+    },
+    {
+      "browser_frame": 1967,
+      "event_frame": 1943,
+      "event_id": "ZIF8-41E9D10F43994798/000516",
+      "timecode": "T+00:01:20"
+    },
+    {
+      "browser_frame": 1985,
+      "event_frame": 1961,
+      "event_id": "ZIF8-41E9D10F43994798/000517",
+      "timecode": "T+00:01:21"
+    },
+    {
+      "browser_frame": 1986,
+      "event_frame": 1962,
+      "event_id": "ZIF8-41E9D10F43994798/000518",
+      "timecode": "T+00:01:21"
+    },
+    {
+      "browser_frame": 1987,
+      "event_frame": 1963,
+      "event_id": "ZIF8-41E9D10F43994798/000519",
+      "timecode": "T+00:01:21"
+    },
+    {
+      "browser_frame": 1988,
+      "event_frame": 1964,
+      "event_id": "ZIF8-41E9D10F43994798/000520",
+      "timecode": "T+00:01:21"
+    },
+    {
+      "browser_frame": 1989,
+      "event_frame": 1965,
+      "event_id": "ZIF8-41E9D10F43994798/000521",
+      "timecode": "T+00:01:21"
+    },
+    {
+      "browser_frame": 1990,
+      "event_frame": 1966,
+      "event_id": "ZIF8-41E9D10F43994798/000522",
+      "timecode": "T+00:01:21"
+    },
+    {
+      "browser_frame": 1991,
+      "event_frame": 1967,
+      "event_id": "ZIF8-41E9D10F43994798/000523",
+      "timecode": "T+00:01:21"
+    },
+    {
+      "browser_frame": 1992,
+      "event_frame": 1968,
+      "event_id": "ZIF8-41E9D10F43994798/000524",
+      "timecode": "T+00:01:22"
+    },
+    {
+      "browser_frame": 1993,
+      "event_frame": 1969,
+      "event_id": "ZIF8-41E9D10F43994798/000525",
+      "timecode": "T+00:01:22"
+    },
+    {
+      "browser_frame": 1994,
+      "event_frame": 1970,
+      "event_id": "ZIF8-41E9D10F43994798/000526",
+      "timecode": "T+00:01:22"
+    },
+    {
+      "browser_frame": 1995,
+      "event_frame": 1971,
+      "event_id": "ZIF8-41E9D10F43994798/000527",
+      "timecode": "T+00:01:22"
+    },
+    {
+      "browser_frame": 1996,
+      "event_frame": 1972,
+      "event_id": "ZIF8-41E9D10F43994798/000528",
+      "timecode": "T+00:01:22"
+    },
+    {
+      "browser_frame": 1997,
+      "event_frame": 1973,
+      "event_id": "ZIF8-41E9D10F43994798/000529",
+      "timecode": "T+00:01:22"
+    },
+    {
+      "browser_frame": 1998,
+      "event_frame": 1974,
+      "event_id": "ZIF8-41E9D10F43994798/000530",
+      "timecode": "T+00:01:22"
+    },
+    {
+      "browser_frame": 1999,
+      "event_frame": 1975,
+      "event_id": "ZIF8-41E9D10F43994798/000531",
+      "timecode": "T+00:01:22"
+    },
+    {
+      "browser_frame": 2000,
+      "event_frame": 1976,
+      "event_id": "ZIF8-41E9D10F43994798/000532",
+      "timecode": "T+00:01:22"
+    },
+    {
+      "browser_frame": 2001,
+      "event_frame": 1977,
+      "event_id": "ZIF8-41E9D10F43994798/000533",
+      "timecode": "T+00:01:22"
+    },
+    {
+      "browser_frame": 2002,
+      "event_frame": 1978,
+      "event_id": "ZIF8-41E9D10F43994798/000534",
+      "timecode": "T+00:01:22"
+    },
+    {
+      "browser_frame": 2003,
+      "event_frame": 1979,
+      "event_id": "ZIF8-41E9D10F43994798/000535",
+      "timecode": "T+00:01:22"
+    },
+    {
+      "browser_frame": 2004,
+      "event_frame": 1980,
+      "event_id": "ZIF8-41E9D10F43994798/000536",
+      "timecode": "T+00:01:22"
+    },
+    {
+      "browser_frame": 2005,
+      "event_frame": 1981,
+      "event_id": "ZIF8-41E9D10F43994798/000537",
+      "timecode": "T+00:01:22"
+    },
+    {
+      "browser_frame": 2006,
+      "event_frame": 1982,
+      "event_id": "ZIF8-41E9D10F43994798/000538",
+      "timecode": "T+00:01:22"
+    },
+    {
+      "browser_frame": 2007,
+      "event_frame": 1983,
+      "event_id": "ZIF8-41E9D10F43994798/000539",
+      "timecode": "T+00:01:22"
+    },
+    {
+      "browser_frame": 2008,
+      "event_frame": 1984,
+      "event_id": "ZIF8-41E9D10F43994798/000540",
+      "timecode": "T+00:01:22"
+    },
+    {
+      "browser_frame": 2009,
+      "event_frame": 1985,
+      "event_id": "ZIF8-41E9D10F43994798/000541",
+      "timecode": "T+00:01:22"
+    },
+    {
+      "browser_frame": 2010,
+      "event_frame": 1986,
+      "event_id": "ZIF8-41E9D10F43994798/000542",
+      "timecode": "T+00:01:22"
+    },
+    {
+      "browser_frame": 2011,
+      "event_frame": 1987,
+      "event_id": "ZIF8-41E9D10F43994798/000543",
+      "timecode": "T+00:01:22"
+    },
+    {
+      "browser_frame": 2012,
+      "event_frame": 1988,
+      "event_id": "ZIF8-41E9D10F43994798/000544",
+      "timecode": "T+00:01:22"
+    },
+    {
+      "browser_frame": 2013,
+      "event_frame": 1989,
+      "event_id": "ZIF8-41E9D10F43994798/000545",
+      "timecode": "T+00:01:22"
+    },
+    {
+      "browser_frame": 2014,
+      "event_frame": 1990,
+      "event_id": "ZIF8-41E9D10F43994798/000546",
+      "timecode": "T+00:01:22"
+    },
+    {
+      "browser_frame": 2015,
+      "event_frame": 1991,
+      "event_id": "ZIF8-41E9D10F43994798/000547",
+      "timecode": "T+00:01:22"
+    },
+    {
+      "browser_frame": 2016,
+      "event_frame": 1992,
+      "event_id": "ZIF8-41E9D10F43994798/000548",
+      "timecode": "T+00:01:23"
+    },
+    {
+      "browser_frame": 2017,
+      "event_frame": 1993,
+      "event_id": "ZIF8-41E9D10F43994798/000549",
+      "timecode": "T+00:01:23"
+    },
+    {
+      "browser_frame": 2018,
+      "event_frame": 1994,
+      "event_id": "ZIF8-41E9D10F43994798/000550",
+      "timecode": "T+00:01:23"
+    },
+    {
+      "browser_frame": 2019,
+      "event_frame": 1995,
+      "event_id": "ZIF8-41E9D10F43994798/000551",
+      "timecode": "T+00:01:23"
+    },
+    {
+      "browser_frame": 2020,
+      "event_frame": 1996,
+      "event_id": "ZIF8-41E9D10F43994798/000552",
+      "timecode": "T+00:01:23"
+    },
+    {
+      "browser_frame": 2021,
+      "event_frame": 1997,
+      "event_id": "ZIF8-41E9D10F43994798/000553",
+      "timecode": "T+00:01:23"
+    },
+    {
+      "browser_frame": 2022,
+      "event_frame": 1998,
+      "event_id": "ZIF8-41E9D10F43994798/000554",
+      "timecode": "T+00:01:23"
+    },
+    {
+      "browser_frame": 2023,
+      "event_frame": 1999,
+      "event_id": "ZIF8-41E9D10F43994798/000555",
+      "timecode": "T+00:01:23"
+    },
+    {
+      "browser_frame": 2024,
+      "event_frame": 2000,
+      "event_id": "ZIF8-41E9D10F43994798/000556",
+      "timecode": "T+00:01:23"
+    },
+    {
+      "browser_frame": 2025,
+      "event_frame": 2001,
+      "event_id": "ZIF8-41E9D10F43994798/000557",
+      "timecode": "T+00:01:23"
+    },
+    {
+      "browser_frame": 2026,
+      "event_frame": 2002,
+      "event_id": "ZIF8-41E9D10F43994798/000558",
+      "timecode": "T+00:01:23"
+    },
+    {
+      "browser_frame": 2027,
+      "event_frame": 2003,
+      "event_id": "ZIF8-41E9D10F43994798/000559",
+      "timecode": "T+00:01:23"
+    },
+    {
+      "browser_frame": 2028,
+      "event_frame": 2004,
+      "event_id": "ZIF8-41E9D10F43994798/000560",
+      "timecode": "T+00:01:23"
+    },
+    {
+      "browser_frame": 2029,
+      "event_frame": 2005,
+      "event_id": "ZIF8-41E9D10F43994798/000561",
+      "timecode": "T+00:01:23"
+    },
+    {
+      "browser_frame": 2030,
+      "event_frame": 2006,
+      "event_id": "ZIF8-41E9D10F43994798/000562",
+      "timecode": "T+00:01:23"
+    },
+    {
+      "browser_frame": 2031,
+      "event_frame": 2007,
+      "event_id": "ZIF8-41E9D10F43994798/000563",
+      "timecode": "T+00:01:23"
+    },
+    {
+      "browser_frame": 2032,
+      "event_frame": 2008,
+      "event_id": "ZIF8-41E9D10F43994798/000564",
+      "timecode": "T+00:01:23"
+    },
+    {
+      "browser_frame": 2033,
+      "event_frame": 2009,
+      "event_id": "ZIF8-41E9D10F43994798/000565",
+      "timecode": "T+00:01:23"
+    },
+    {
+      "browser_frame": 2034,
+      "event_frame": 2010,
+      "event_id": "ZIF8-41E9D10F43994798/000566",
+      "timecode": "T+00:01:23"
+    },
+    {
+      "browser_frame": 2044,
+      "event_frame": 2020,
+      "event_id": "ZIF8-41E9D10F43994798/000567",
+      "timecode": "T+00:01:24"
+    },
+    {
+      "browser_frame": 2045,
+      "event_frame": 2021,
+      "event_id": "ZIF8-41E9D10F43994798/000568",
+      "timecode": "T+00:01:24"
+    },
+    {
+      "browser_frame": 2055,
+      "event_frame": 2031,
+      "event_id": "ZIF8-41E9D10F43994798/000569",
+      "timecode": "T+00:01:24"
+    },
+    {
+      "browser_frame": 2056,
+      "event_frame": 2032,
+      "event_id": "ZIF8-41E9D10F43994798/000570",
+      "timecode": "T+00:01:24"
+    },
+    {
+      "browser_frame": 2077,
+      "event_frame": 2053,
+      "event_id": "ZIF8-41E9D10F43994798/000571",
+      "timecode": "T+00:01:25"
+    },
+    {
+      "browser_frame": 2078,
+      "event_frame": 2054,
+      "event_id": "ZIF8-41E9D10F43994798/000572",
+      "timecode": "T+00:01:25"
+    },
+    {
+      "browser_frame": 2098,
+      "event_frame": 2074,
+      "event_id": "ZIF8-41E9D10F43994798/000573",
+      "timecode": "T+00:01:26"
+    },
+    {
+      "browser_frame": 2099,
+      "event_frame": 2075,
+      "event_id": "ZIF8-41E9D10F43994798/000574",
+      "timecode": "T+00:01:26"
+    },
+    {
+      "browser_frame": 2118,
+      "event_frame": 2094,
+      "event_id": "ZIF8-41E9D10F43994798/000575",
+      "timecode": "T+00:01:27"
+    },
+    {
+      "browser_frame": 2119,
+      "event_frame": 2095,
+      "event_id": "ZIF8-41E9D10F43994798/000576",
+      "timecode": "T+00:01:27"
+    },
+    {
+      "browser_frame": 2138,
+      "event_frame": 2114,
+      "event_id": "ZIF8-41E9D10F43994798/000577",
+      "timecode": "T+00:01:28"
+    },
+    {
+      "browser_frame": 2139,
+      "event_frame": 2115,
+      "event_id": "ZIF8-41E9D10F43994798/000578",
+      "timecode": "T+00:01:28"
+    },
+    {
+      "browser_frame": 2141,
+      "event_frame": 2117,
+      "event_id": "ZIF8-41E9D10F43994798/000579",
+      "timecode": "T+00:01:28"
+    },
+    {
+      "browser_frame": 2142,
+      "event_frame": 2118,
+      "event_id": "ZIF8-41E9D10F43994798/000580",
+      "timecode": "T+00:01:28"
+    },
+    {
+      "browser_frame": 2146,
+      "event_frame": 2122,
+      "event_id": "ZIF8-41E9D10F43994798/000581",
+      "timecode": "T+00:01:28"
+    },
+    {
+      "browser_frame": 2147,
+      "event_frame": 2123,
+      "event_id": "ZIF8-41E9D10F43994798/000582",
+      "timecode": "T+00:01:28"
+    },
+    {
+      "browser_frame": 2152,
+      "event_frame": 2128,
+      "event_id": "ZIF8-41E9D10F43994798/000583",
+      "timecode": "T+00:01:28"
+    },
+    {
+      "browser_frame": 2153,
+      "event_frame": 2129,
+      "event_id": "ZIF8-41E9D10F43994798/000584",
+      "timecode": "T+00:01:28"
+    },
+    {
+      "browser_frame": 2155,
+      "event_frame": 2131,
+      "event_id": "ZIF8-41E9D10F43994798/000585",
+      "timecode": "T+00:01:28"
+    },
+    {
+      "browser_frame": 2156,
+      "event_frame": 2132,
+      "event_id": "ZIF8-41E9D10F43994798/000586",
+      "timecode": "T+00:01:28"
+    },
+    {
+      "browser_frame": 2175,
+      "event_frame": 2151,
+      "event_id": "ZIF8-41E9D10F43994798/000587",
+      "timecode": "T+00:01:29"
+    },
+    {
+      "browser_frame": 2176,
+      "event_frame": 2152,
+      "event_id": "ZIF8-41E9D10F43994798/000588",
+      "timecode": "T+00:01:29"
+    },
+    {
+      "browser_frame": 2194,
+      "event_frame": 2170,
+      "event_id": "ZIF8-41E9D10F43994798/000589",
+      "timecode": "T+00:01:30"
+    },
+    {
+      "browser_frame": 2195,
+      "event_frame": 2171,
+      "event_id": "ZIF8-41E9D10F43994798/000590",
+      "timecode": "T+00:01:30"
+    },
+    {
+      "browser_frame": 2197,
+      "event_frame": 2173,
+      "event_id": "ZIF8-41E9D10F43994798/000591",
+      "timecode": "T+00:01:30"
+    },
+    {
+      "browser_frame": 2198,
+      "event_frame": 2174,
+      "event_id": "ZIF8-41E9D10F43994798/000592",
+      "timecode": "T+00:01:30"
+    },
+    {
+      "browser_frame": 2203,
+      "event_frame": 2179,
+      "event_id": "ZIF8-41E9D10F43994798/000593",
+      "timecode": "T+00:01:30"
+    },
+    {
+      "browser_frame": 2204,
+      "event_frame": 2180,
+      "event_id": "ZIF8-41E9D10F43994798/000594",
+      "timecode": "T+00:01:30"
+    },
+    {
+      "browser_frame": 2209,
+      "event_frame": 2185,
+      "event_id": "ZIF8-41E9D10F43994798/000595",
+      "timecode": "T+00:01:31"
+    },
+    {
+      "browser_frame": 2210,
+      "event_frame": 2186,
+      "event_id": "ZIF8-41E9D10F43994798/000596",
+      "timecode": "T+00:01:31"
+    },
+    {
+      "browser_frame": 2213,
+      "event_frame": 2189,
+      "event_id": "ZIF8-41E9D10F43994798/000597",
+      "timecode": "T+00:01:31"
+    },
+    {
+      "browser_frame": 2214,
+      "event_frame": 2190,
+      "event_id": "ZIF8-41E9D10F43994798/000598",
+      "timecode": "T+00:01:31"
+    },
+    {
+      "browser_frame": 2232,
+      "event_frame": 2208,
+      "event_id": "ZIF8-41E9D10F43994798/000599",
+      "timecode": "T+00:01:32"
+    },
+    {
+      "browser_frame": 2233,
+      "event_frame": 2209,
+      "event_id": "ZIF8-41E9D10F43994798/000600",
+      "timecode": "T+00:01:32"
+    },
+    {
+      "browser_frame": 2250,
+      "event_frame": 2226,
+      "event_id": "ZIF8-41E9D10F43994798/000601",
+      "timecode": "T+00:01:32"
+    },
+    {
+      "browser_frame": 2251,
+      "event_frame": 2227,
+      "event_id": "ZIF8-41E9D10F43994798/000602",
+      "timecode": "T+00:01:32"
+    },
+    {
+      "browser_frame": 2253,
+      "event_frame": 2229,
+      "event_id": "ZIF8-41E9D10F43994798/000603",
+      "timecode": "T+00:01:32"
+    },
+    {
+      "browser_frame": 2254,
+      "event_frame": 2230,
+      "event_id": "ZIF8-41E9D10F43994798/000604",
+      "timecode": "T+00:01:32"
+    },
+    {
+      "browser_frame": 2259,
+      "event_frame": 2235,
+      "event_id": "ZIF8-41E9D10F43994798/000605",
+      "timecode": "T+00:01:33"
+    },
+    {
+      "browser_frame": 2260,
+      "event_frame": 2236,
+      "event_id": "ZIF8-41E9D10F43994798/000606",
+      "timecode": "T+00:01:33"
+    },
+    {
+      "browser_frame": 2266,
+      "event_frame": 2242,
+      "event_id": "ZIF8-41E9D10F43994798/000607",
+      "timecode": "T+00:01:33"
+    },
+    {
+      "browser_frame": 2267,
+      "event_frame": 2243,
+      "event_id": "ZIF8-41E9D10F43994798/000608",
+      "timecode": "T+00:01:33"
+    },
+    {
+      "browser_frame": 2270,
+      "event_frame": 2246,
+      "event_id": "ZIF8-41E9D10F43994798/000609",
+      "timecode": "T+00:01:33"
+    },
+    {
+      "browser_frame": 2271,
+      "event_frame": 2247,
+      "event_id": "ZIF8-41E9D10F43994798/000610",
+      "timecode": "T+00:01:33"
+    },
+    {
+      "browser_frame": 2288,
+      "event_frame": 2264,
+      "event_id": "ZIF8-41E9D10F43994798/000611",
+      "timecode": "T+00:01:34"
+    },
+    {
+      "browser_frame": 2289,
+      "event_frame": 2265,
+      "event_id": "ZIF8-41E9D10F43994798/000612",
+      "timecode": "T+00:01:34"
+    },
+    {
+      "browser_frame": 2306,
+      "event_frame": 2282,
+      "event_id": "ZIF8-41E9D10F43994798/000613",
+      "timecode": "T+00:01:35"
+    },
+    {
+      "browser_frame": 2307,
+      "event_frame": 2283,
+      "event_id": "ZIF8-41E9D10F43994798/000614",
+      "timecode": "T+00:01:35"
+    },
+    {
+      "browser_frame": 2309,
+      "event_frame": 2285,
+      "event_id": "ZIF8-41E9D10F43994798/000615",
+      "timecode": "T+00:01:35"
+    },
+    {
+      "browser_frame": 2310,
+      "event_frame": 2286,
+      "event_id": "ZIF8-41E9D10F43994798/000616",
+      "timecode": "T+00:01:35"
+    },
+    {
+      "browser_frame": 2323,
+      "event_frame": 2299,
+      "event_id": "ZIF8-41E9D10F43994798/000617",
+      "timecode": "T+00:01:35"
+    },
+    {
+      "browser_frame": 2324,
+      "event_frame": 2300,
+      "event_id": "ZIF8-41E9D10F43994798/000618",
+      "timecode": "T+00:01:35"
+    },
+    {
+      "browser_frame": 2333,
+      "event_frame": 2309,
+      "event_id": "ZIF8-41E9D10F43994798/000619",
+      "timecode": "T+00:01:36"
+    },
+    {
+      "browser_frame": 2334,
+      "event_frame": 2310,
+      "event_id": "ZIF8-41E9D10F43994798/000620",
+      "timecode": "T+00:01:36"
+    },
+    {
+      "browser_frame": 2346,
+      "event_frame": 2322,
+      "event_id": "ZIF8-41E9D10F43994798/000621",
+      "timecode": "T+00:01:36"
+    },
+    {
+      "browser_frame": 2347,
+      "event_frame": 2323,
+      "event_id": "ZIF8-41E9D10F43994798/000622",
+      "timecode": "T+00:01:36"
+    },
+    {
+      "browser_frame": 2355,
+      "event_frame": 2331,
+      "event_id": "ZIF8-41E9D10F43994798/000623",
+      "timecode": "T+00:01:37"
+    },
+    {
+      "browser_frame": 2356,
+      "event_frame": 2332,
+      "event_id": "ZIF8-41E9D10F43994798/000624",
+      "timecode": "T+00:01:37"
+    },
+    {
+      "browser_frame": 2368,
+      "event_frame": 2344,
+      "event_id": "ZIF8-41E9D10F43994798/000625",
+      "timecode": "T+00:01:37"
+    },
+    {
+      "browser_frame": 2369,
+      "event_frame": 2345,
+      "event_id": "ZIF8-41E9D10F43994798/000626",
+      "timecode": "T+00:01:37"
+    },
+    {
+      "browser_frame": 2380,
+      "event_frame": 2356,
+      "event_id": "ZIF8-41E9D10F43994798/000627",
+      "timecode": "T+00:01:38"
+    },
+    {
+      "browser_frame": 2381,
+      "event_frame": 2357,
+      "event_id": "ZIF8-41E9D10F43994798/000628",
+      "timecode": "T+00:01:38"
+    },
+    {
+      "browser_frame": 2384,
+      "event_frame": 2360,
+      "event_id": "ZIF8-41E9D10F43994798/000629",
+      "timecode": "T+00:01:38"
+    },
+    {
+      "browser_frame": 2385,
+      "event_frame": 2361,
+      "event_id": "ZIF8-41E9D10F43994798/000630",
+      "timecode": "T+00:01:38"
+    },
+    {
+      "browser_frame": 2402,
+      "event_frame": 2378,
+      "event_id": "ZIF8-41E9D10F43994798/000631",
+      "timecode": "T+00:01:39"
+    },
+    {
+      "browser_frame": 2403,
+      "event_frame": 2379,
+      "event_id": "ZIF8-41E9D10F43994798/000632",
+      "timecode": "T+00:01:39"
+    },
+    {
+      "browser_frame": 2405,
+      "event_frame": 2381,
+      "event_id": "ZIF8-41E9D10F43994798/000633",
+      "timecode": "T+00:01:39"
+    },
+    {
+      "browser_frame": 2406,
+      "event_frame": 2382,
+      "event_id": "ZIF8-41E9D10F43994798/000634",
+      "timecode": "T+00:01:39"
+    },
+    {
+      "browser_frame": 2417,
+      "event_frame": 2393,
+      "event_id": "ZIF8-41E9D10F43994798/000635",
+      "timecode": "T+00:01:39"
+    },
+    {
+      "browser_frame": 2418,
+      "event_frame": 2394,
+      "event_id": "ZIF8-41E9D10F43994798/000636",
+      "timecode": "T+00:01:39"
+    },
+    {
+      "browser_frame": 2421,
+      "event_frame": 2397,
+      "event_id": "ZIF8-41E9D10F43994798/000637",
+      "timecode": "T+00:01:39"
+    },
+    {
+      "browser_frame": 2422,
+      "event_frame": 2398,
+      "event_id": "ZIF8-41E9D10F43994798/000638",
+      "timecode": "T+00:01:39"
+    },
+    {
+      "browser_frame": 2424,
+      "event_frame": 2400,
+      "event_id": "ZIF8-41E9D10F43994798/000639",
+      "timecode": "T+00:01:40"
+    },
+    {
+      "browser_frame": 2425,
+      "event_frame": 2401,
+      "event_id": "ZIF8-41E9D10F43994798/000640",
+      "timecode": "T+00:01:40"
+    },
+    {
+      "browser_frame": 2437,
+      "event_frame": 2413,
+      "event_id": "ZIF8-41E9D10F43994798/000641",
+      "timecode": "T+00:01:40"
+    },
+    {
+      "browser_frame": 2438,
+      "event_frame": 2414,
+      "event_id": "ZIF8-41E9D10F43994798/000642",
+      "timecode": "T+00:01:40"
+    },
+    {
+      "browser_frame": 2441,
+      "event_frame": 2417,
+      "event_id": "ZIF8-41E9D10F43994798/000643",
+      "timecode": "T+00:01:40"
+    },
+    {
+      "browser_frame": 2442,
+      "event_frame": 2418,
+      "event_id": "ZIF8-41E9D10F43994798/000644",
+      "timecode": "T+00:01:40"
+    },
+    {
+      "browser_frame": 2444,
+      "event_frame": 2420,
+      "event_id": "ZIF8-41E9D10F43994798/000645",
+      "timecode": "T+00:01:40"
+    },
+    {
+      "browser_frame": 2445,
+      "event_frame": 2421,
+      "event_id": "ZIF8-41E9D10F43994798/000646",
+      "timecode": "T+00:01:40"
+    },
+    {
+      "browser_frame": 2457,
+      "event_frame": 2433,
+      "event_id": "ZIF8-41E9D10F43994798/000647",
+      "timecode": "T+00:01:41"
+    },
+    {
+      "browser_frame": 2458,
+      "event_frame": 2434,
+      "event_id": "ZIF8-41E9D10F43994798/000648",
+      "timecode": "T+00:01:41"
+    },
+    {
+      "browser_frame": 2461,
+      "event_frame": 2437,
+      "event_id": "ZIF8-41E9D10F43994798/000649",
+      "timecode": "T+00:01:41"
+    },
+    {
+      "browser_frame": 2462,
+      "event_frame": 2438,
+      "event_id": "ZIF8-41E9D10F43994798/000650",
+      "timecode": "T+00:01:41"
+    },
+    {
+      "browser_frame": 2483,
+      "event_frame": 2459,
+      "event_id": "ZIF8-41E9D10F43994798/000651",
+      "timecode": "T+00:01:42"
+    },
+    {
+      "browser_frame": 2484,
+      "event_frame": 2460,
+      "event_id": "ZIF8-41E9D10F43994798/000652",
+      "timecode": "T+00:01:42"
+    },
+    {
+      "browser_frame": 2504,
+      "event_frame": 2480,
+      "event_id": "ZIF8-41E9D10F43994798/000653",
+      "timecode": "T+00:01:43"
+    },
+    {
+      "browser_frame": 2505,
+      "event_frame": 2481,
+      "event_id": "ZIF8-41E9D10F43994798/000654",
+      "timecode": "T+00:01:43"
+    },
+    {
+      "browser_frame": 2524,
+      "event_frame": 2500,
+      "event_id": "ZIF8-41E9D10F43994798/000655",
+      "timecode": "T+00:01:44"
+    },
+    {
+      "browser_frame": 2525,
+      "event_frame": 2501,
+      "event_id": "ZIF8-41E9D10F43994798/000656",
+      "timecode": "T+00:01:44"
+    },
+    {
+      "browser_frame": 2526,
+      "event_frame": 2502,
+      "event_id": "ZIF8-41E9D10F43994798/000657",
+      "timecode": "T+00:01:44"
+    },
+    {
+      "browser_frame": 2527,
+      "event_frame": 2503,
+      "event_id": "ZIF8-41E9D10F43994798/000658",
+      "timecode": "T+00:01:44"
+    },
+    {
+      "browser_frame": 2528,
+      "event_frame": 2504,
+      "event_id": "ZIF8-41E9D10F43994798/000659",
+      "timecode": "T+00:01:44"
+    },
+    {
+      "browser_frame": 2529,
+      "event_frame": 2505,
+      "event_id": "ZIF8-41E9D10F43994798/000660",
+      "timecode": "T+00:01:44"
+    },
+    {
+      "browser_frame": 2530,
+      "event_frame": 2506,
+      "event_id": "ZIF8-41E9D10F43994798/000661",
+      "timecode": "T+00:01:44"
+    },
+    {
+      "browser_frame": 2531,
+      "event_frame": 2507,
+      "event_id": "ZIF8-41E9D10F43994798/000662",
+      "timecode": "T+00:01:44"
+    },
+    {
+      "browser_frame": 2532,
+      "event_frame": 2508,
+      "event_id": "ZIF8-41E9D10F43994798/000663",
+      "timecode": "T+00:01:44"
+    },
+    {
+      "browser_frame": 2533,
+      "event_frame": 2509,
+      "event_id": "ZIF8-41E9D10F43994798/000664",
+      "timecode": "T+00:01:44"
+    },
+    {
+      "browser_frame": 2534,
+      "event_frame": 2510,
+      "event_id": "ZIF8-41E9D10F43994798/000665",
+      "timecode": "T+00:01:44"
+    },
+    {
+      "browser_frame": 2535,
+      "event_frame": 2511,
+      "event_id": "ZIF8-41E9D10F43994798/000666",
+      "timecode": "T+00:01:44"
+    },
+    {
+      "browser_frame": 2536,
+      "event_frame": 2512,
+      "event_id": "ZIF8-41E9D10F43994798/000667",
+      "timecode": "T+00:01:44"
+    },
+    {
+      "browser_frame": 2537,
+      "event_frame": 2513,
+      "event_id": "ZIF8-41E9D10F43994798/000668",
+      "timecode": "T+00:01:44"
+    },
+    {
+      "browser_frame": 2538,
+      "event_frame": 2514,
+      "event_id": "ZIF8-41E9D10F43994798/000669",
+      "timecode": "T+00:01:44"
+    },
+    {
+      "browser_frame": 2539,
+      "event_frame": 2515,
+      "event_id": "ZIF8-41E9D10F43994798/000670",
+      "timecode": "T+00:01:44"
+    },
+    {
+      "browser_frame": 2540,
+      "event_frame": 2516,
+      "event_id": "ZIF8-41E9D10F43994798/000671",
+      "timecode": "T+00:01:44"
+    },
+    {
+      "browser_frame": 2541,
+      "event_frame": 2517,
+      "event_id": "ZIF8-41E9D10F43994798/000672",
+      "timecode": "T+00:01:44"
+    },
+    {
+      "browser_frame": 2542,
+      "event_frame": 2518,
+      "event_id": "ZIF8-41E9D10F43994798/000673",
+      "timecode": "T+00:01:44"
+    },
+    {
+      "browser_frame": 2543,
+      "event_frame": 2519,
+      "event_id": "ZIF8-41E9D10F43994798/000674",
+      "timecode": "T+00:01:44"
+    },
+    {
+      "browser_frame": 2544,
+      "event_frame": 2520,
+      "event_id": "ZIF8-41E9D10F43994798/000675",
+      "timecode": "T+00:01:45"
+    },
+    {
+      "browser_frame": 2545,
+      "event_frame": 2521,
+      "event_id": "ZIF8-41E9D10F43994798/000676",
+      "timecode": "T+00:01:45"
+    },
+    {
+      "browser_frame": 2546,
+      "event_frame": 2522,
+      "event_id": "ZIF8-41E9D10F43994798/000677",
+      "timecode": "T+00:01:45"
+    },
+    {
+      "browser_frame": 2547,
+      "event_frame": 2523,
+      "event_id": "ZIF8-41E9D10F43994798/000678",
+      "timecode": "T+00:01:45"
+    },
+    {
+      "browser_frame": 2548,
+      "event_frame": 2524,
+      "event_id": "ZIF8-41E9D10F43994798/000679",
+      "timecode": "T+00:01:45"
+    },
+    {
+      "browser_frame": 2549,
+      "event_frame": 2525,
+      "event_id": "ZIF8-41E9D10F43994798/000680",
+      "timecode": "T+00:01:45"
+    },
+    {
+      "browser_frame": 2550,
+      "event_frame": 2526,
+      "event_id": "ZIF8-41E9D10F43994798/000681",
+      "timecode": "T+00:01:45"
+    },
+    {
+      "browser_frame": 2551,
+      "event_frame": 2527,
+      "event_id": "ZIF8-41E9D10F43994798/000682",
+      "timecode": "T+00:01:45"
+    },
+    {
+      "browser_frame": 2552,
+      "event_frame": 2528,
+      "event_id": "ZIF8-41E9D10F43994798/000683",
+      "timecode": "T+00:01:45"
+    },
+    {
+      "browser_frame": 2553,
+      "event_frame": 2529,
+      "event_id": "ZIF8-41E9D10F43994798/000684",
+      "timecode": "T+00:01:45"
+    },
+    {
+      "browser_frame": 2554,
+      "event_frame": 2530,
+      "event_id": "ZIF8-41E9D10F43994798/000685",
+      "timecode": "T+00:01:45"
+    },
+    {
+      "browser_frame": 2555,
+      "event_frame": 2531,
+      "event_id": "ZIF8-41E9D10F43994798/000686",
+      "timecode": "T+00:01:45"
+    },
+    {
+      "browser_frame": 2556,
+      "event_frame": 2532,
+      "event_id": "ZIF8-41E9D10F43994798/000687",
+      "timecode": "T+00:01:45"
+    },
+    {
+      "browser_frame": 2557,
+      "event_frame": 2533,
+      "event_id": "ZIF8-41E9D10F43994798/000688",
+      "timecode": "T+00:01:45"
+    },
+    {
+      "browser_frame": 2558,
+      "event_frame": 2534,
+      "event_id": "ZIF8-41E9D10F43994798/000689",
+      "timecode": "T+00:01:45"
+    },
+    {
+      "browser_frame": 2559,
+      "event_frame": 2535,
+      "event_id": "ZIF8-41E9D10F43994798/000690",
+      "timecode": "T+00:01:45"
+    },
+    {
+      "browser_frame": 2560,
+      "event_frame": 2536,
+      "event_id": "ZIF8-41E9D10F43994798/000691",
+      "timecode": "T+00:01:45"
+    },
+    {
+      "browser_frame": 2561,
+      "event_frame": 2537,
+      "event_id": "ZIF8-41E9D10F43994798/000692",
+      "timecode": "T+00:01:45"
+    },
+    {
+      "browser_frame": 2562,
+      "event_frame": 2538,
+      "event_id": "ZIF8-41E9D10F43994798/000693",
+      "timecode": "T+00:01:45"
+    },
+    {
+      "browser_frame": 2563,
+      "event_frame": 2539,
+      "event_id": "ZIF8-41E9D10F43994798/000694",
+      "timecode": "T+00:01:45"
+    },
+    {
+      "browser_frame": 2564,
+      "event_frame": 2540,
+      "event_id": "ZIF8-41E9D10F43994798/000695",
+      "timecode": "T+00:01:45"
+    },
+    {
+      "browser_frame": 2565,
+      "event_frame": 2541,
+      "event_id": "ZIF8-41E9D10F43994798/000696",
+      "timecode": "T+00:01:45"
+    },
+    {
+      "browser_frame": 2566,
+      "event_frame": 2542,
+      "event_id": "ZIF8-41E9D10F43994798/000697",
+      "timecode": "T+00:01:45"
+    },
+    {
+      "browser_frame": 2567,
+      "event_frame": 2543,
+      "event_id": "ZIF8-41E9D10F43994798/000698",
+      "timecode": "T+00:01:45"
+    },
+    {
+      "browser_frame": 2568,
+      "event_frame": 2544,
+      "event_id": "ZIF8-41E9D10F43994798/000699",
+      "timecode": "T+00:01:46"
+    },
+    {
+      "browser_frame": 2569,
+      "event_frame": 2545,
+      "event_id": "ZIF8-41E9D10F43994798/000700",
+      "timecode": "T+00:01:46"
+    },
+    {
+      "browser_frame": 2570,
+      "event_frame": 2546,
+      "event_id": "ZIF8-41E9D10F43994798/000701",
+      "timecode": "T+00:01:46"
+    },
+    {
+      "browser_frame": 2571,
+      "event_frame": 2547,
+      "event_id": "ZIF8-41E9D10F43994798/000702",
+      "timecode": "T+00:01:46"
+    },
+    {
+      "browser_frame": 2572,
+      "event_frame": 2548,
+      "event_id": "ZIF8-41E9D10F43994798/000703",
+      "timecode": "T+00:01:46"
+    },
+    {
+      "browser_frame": 2573,
+      "event_frame": 2549,
+      "event_id": "ZIF8-41E9D10F43994798/000704",
+      "timecode": "T+00:01:46"
+    },
+    {
+      "browser_frame": 2574,
+      "event_frame": 2550,
+      "event_id": "ZIF8-41E9D10F43994798/000705",
+      "timecode": "T+00:01:46"
+    },
+    {
+      "browser_frame": 2575,
+      "event_frame": 2551,
+      "event_id": "ZIF8-41E9D10F43994798/000706",
+      "timecode": "T+00:01:46"
+    },
+    {
+      "browser_frame": 2576,
+      "event_frame": 2552,
+      "event_id": "ZIF8-41E9D10F43994798/000707",
+      "timecode": "T+00:01:46"
+    },
+    {
+      "browser_frame": 2577,
+      "event_frame": 2553,
+      "event_id": "ZIF8-41E9D10F43994798/000708",
+      "timecode": "T+00:01:46"
+    },
+    {
+      "browser_frame": 2578,
+      "event_frame": 2554,
+      "event_id": "ZIF8-41E9D10F43994798/000709",
+      "timecode": "T+00:01:46"
+    },
+    {
+      "browser_frame": 2579,
+      "event_frame": 2555,
+      "event_id": "ZIF8-41E9D10F43994798/000710",
+      "timecode": "T+00:01:46"
+    },
+    {
+      "browser_frame": 2580,
+      "event_frame": 2556,
+      "event_id": "ZIF8-41E9D10F43994798/000711",
+      "timecode": "T+00:01:46"
+    },
+    {
+      "browser_frame": 2581,
+      "event_frame": 2557,
+      "event_id": "ZIF8-41E9D10F43994798/000712",
+      "timecode": "T+00:01:46"
+    },
+    {
+      "browser_frame": 2582,
+      "event_frame": 2558,
+      "event_id": "ZIF8-41E9D10F43994798/000713",
+      "timecode": "T+00:01:46"
+    },
+    {
+      "browser_frame": 2583,
+      "event_frame": 2559,
+      "event_id": "ZIF8-41E9D10F43994798/000714",
+      "timecode": "T+00:01:46"
+    },
+    {
+      "browser_frame": 2604,
+      "event_frame": 2580,
+      "event_id": "ZIF8-41E9D10F43994798/000715",
+      "timecode": "T+00:01:47"
+    },
+    {
+      "browser_frame": 2605,
+      "event_frame": 2581,
+      "event_id": "ZIF8-41E9D10F43994798/000716",
+      "timecode": "T+00:01:47"
+    },
+    {
+      "browser_frame": 2625,
+      "event_frame": 2601,
+      "event_id": "ZIF8-41E9D10F43994798/000717",
+      "timecode": "T+00:01:48"
+    },
+    {
+      "browser_frame": 2626,
+      "event_frame": 2602,
+      "event_id": "ZIF8-41E9D10F43994798/000718",
+      "timecode": "T+00:01:48"
+    },
+    {
+      "browser_frame": 2645,
+      "event_frame": 2621,
+      "event_id": "ZIF8-41E9D10F43994798/000719",
+      "timecode": "T+00:01:49"
+    },
+    {
+      "browser_frame": 2646,
+      "event_frame": 2622,
+      "event_id": "ZIF8-41E9D10F43994798/000720",
+      "timecode": "T+00:01:49"
+    },
+    {
+      "browser_frame": 2665,
+      "event_frame": 2641,
+      "event_id": "ZIF8-41E9D10F43994798/000721",
+      "timecode": "T+00:01:50"
+    },
+    {
+      "browser_frame": 2666,
+      "event_frame": 2642,
+      "event_id": "ZIF8-41E9D10F43994798/000722",
+      "timecode": "T+00:01:50"
+    },
+    {
+      "browser_frame": 2668,
+      "event_frame": 2644,
+      "event_id": "ZIF8-41E9D10F43994798/000723",
+      "timecode": "T+00:01:50"
+    },
+    {
+      "browser_frame": 2669,
+      "event_frame": 2645,
+      "event_id": "ZIF8-41E9D10F43994798/000724",
+      "timecode": "T+00:01:50"
+    },
+    {
+      "browser_frame": 2673,
+      "event_frame": 2649,
+      "event_id": "ZIF8-41E9D10F43994798/000725",
+      "timecode": "T+00:01:50"
+    },
+    {
+      "browser_frame": 2674,
+      "event_frame": 2650,
+      "event_id": "ZIF8-41E9D10F43994798/000726",
+      "timecode": "T+00:01:50"
+    },
+    {
+      "browser_frame": 2679,
+      "event_frame": 2655,
+      "event_id": "ZIF8-41E9D10F43994798/000727",
+      "timecode": "T+00:01:50"
+    },
+    {
+      "browser_frame": 2680,
+      "event_frame": 2656,
+      "event_id": "ZIF8-41E9D10F43994798/000728",
+      "timecode": "T+00:01:50"
+    },
+    {
+      "browser_frame": 2682,
+      "event_frame": 2658,
+      "event_id": "ZIF8-41E9D10F43994798/000729",
+      "timecode": "T+00:01:50"
+    },
+    {
+      "browser_frame": 2683,
+      "event_frame": 2659,
+      "event_id": "ZIF8-41E9D10F43994798/000730",
+      "timecode": "T+00:01:50"
+    },
+    {
+      "browser_frame": 2702,
+      "event_frame": 2678,
+      "event_id": "ZIF8-41E9D10F43994798/000731",
+      "timecode": "T+00:01:51"
+    },
+    {
+      "browser_frame": 2703,
+      "event_frame": 2679,
+      "event_id": "ZIF8-41E9D10F43994798/000732",
+      "timecode": "T+00:01:51"
+    },
+    {
+      "browser_frame": 2721,
+      "event_frame": 2697,
+      "event_id": "ZIF8-41E9D10F43994798/000733",
+      "timecode": "T+00:01:52"
+    },
+    {
+      "browser_frame": 2722,
+      "event_frame": 2698,
+      "event_id": "ZIF8-41E9D10F43994798/000734",
+      "timecode": "T+00:01:52"
+    },
+    {
+      "browser_frame": 2724,
+      "event_frame": 2700,
+      "event_id": "ZIF8-41E9D10F43994798/000735",
+      "timecode": "T+00:01:52"
+    },
+    {
+      "browser_frame": 2725,
+      "event_frame": 2701,
+      "event_id": "ZIF8-41E9D10F43994798/000736",
+      "timecode": "T+00:01:52"
+    },
+    {
+      "browser_frame": 2730,
+      "event_frame": 2706,
+      "event_id": "ZIF8-41E9D10F43994798/000737",
+      "timecode": "T+00:01:52"
+    },
+    {
+      "browser_frame": 2731,
+      "event_frame": 2707,
+      "event_id": "ZIF8-41E9D10F43994798/000738",
+      "timecode": "T+00:01:52"
+    },
+    {
+      "browser_frame": 2736,
+      "event_frame": 2712,
+      "event_id": "ZIF8-41E9D10F43994798/000739",
+      "timecode": "T+00:01:53"
+    },
+    {
+      "browser_frame": 2737,
+      "event_frame": 2713,
+      "event_id": "ZIF8-41E9D10F43994798/000740",
+      "timecode": "T+00:01:53"
+    },
+    {
+      "browser_frame": 2739,
+      "event_frame": 2715,
+      "event_id": "ZIF8-41E9D10F43994798/000741",
+      "timecode": "T+00:01:53"
+    },
+    {
+      "browser_frame": 2740,
+      "event_frame": 2716,
+      "event_id": "ZIF8-41E9D10F43994798/000742",
+      "timecode": "T+00:01:53"
+    },
+    {
+      "browser_frame": 2758,
+      "event_frame": 2734,
+      "event_id": "ZIF8-41E9D10F43994798/000743",
+      "timecode": "T+00:01:53"
+    },
+    {
+      "browser_frame": 2759,
+      "event_frame": 2735,
+      "event_id": "ZIF8-41E9D10F43994798/000744",
+      "timecode": "T+00:01:53"
+    },
+    {
+      "browser_frame": 2776,
+      "event_frame": 2752,
+      "event_id": "ZIF8-41E9D10F43994798/000745",
+      "timecode": "T+00:01:54"
+    },
+    {
+      "browser_frame": 2777,
+      "event_frame": 2753,
+      "event_id": "ZIF8-41E9D10F43994798/000746",
+      "timecode": "T+00:01:54"
+    },
+    {
+      "browser_frame": 2779,
+      "event_frame": 2755,
+      "event_id": "ZIF8-41E9D10F43994798/000747",
+      "timecode": "T+00:01:54"
+    },
+    {
+      "browser_frame": 2780,
+      "event_frame": 2756,
+      "event_id": "ZIF8-41E9D10F43994798/000748",
+      "timecode": "T+00:01:54"
+    },
+    {
+      "browser_frame": 2785,
+      "event_frame": 2761,
+      "event_id": "ZIF8-41E9D10F43994798/000749",
+      "timecode": "T+00:01:55"
+    },
+    {
+      "browser_frame": 2786,
+      "event_frame": 2762,
+      "event_id": "ZIF8-41E9D10F43994798/000750",
+      "timecode": "T+00:01:55"
+    },
+    {
+      "browser_frame": 2792,
+      "event_frame": 2768,
+      "event_id": "ZIF8-41E9D10F43994798/000751",
+      "timecode": "T+00:01:55"
+    },
+    {
+      "browser_frame": 2793,
+      "event_frame": 2769,
+      "event_id": "ZIF8-41E9D10F43994798/000752",
+      "timecode": "T+00:01:55"
+    },
+    {
+      "browser_frame": 2795,
+      "event_frame": 2771,
+      "event_id": "ZIF8-41E9D10F43994798/000753",
+      "timecode": "T+00:01:55"
+    },
+    {
+      "browser_frame": 2796,
+      "event_frame": 2772,
+      "event_id": "ZIF8-41E9D10F43994798/000754",
+      "timecode": "T+00:01:55"
+    },
+    {
+      "browser_frame": 2813,
+      "event_frame": 2789,
+      "event_id": "ZIF8-41E9D10F43994798/000755",
+      "timecode": "T+00:01:56"
+    },
+    {
+      "browser_frame": 2814,
+      "event_frame": 2790,
+      "event_id": "ZIF8-41E9D10F43994798/000756",
+      "timecode": "T+00:01:56"
+    },
+    {
+      "browser_frame": 2831,
+      "event_frame": 2807,
+      "event_id": "ZIF8-41E9D10F43994798/000757",
+      "timecode": "T+00:01:56"
+    },
+    {
+      "browser_frame": 2832,
+      "event_frame": 2808,
+      "event_id": "ZIF8-41E9D10F43994798/000758",
+      "timecode": "T+00:01:57"
+    },
+    {
+      "browser_frame": 2834,
+      "event_frame": 2810,
+      "event_id": "ZIF8-41E9D10F43994798/000759",
+      "timecode": "T+00:01:57"
+    },
+    {
+      "browser_frame": 2835,
+      "event_frame": 2811,
+      "event_id": "ZIF8-41E9D10F43994798/000760",
+      "timecode": "T+00:01:57"
+    },
+    {
+      "browser_frame": 2848,
+      "event_frame": 2824,
+      "event_id": "ZIF8-41E9D10F43994798/000761",
+      "timecode": "T+00:01:57"
+    },
+    {
+      "browser_frame": 2849,
+      "event_frame": 2825,
+      "event_id": "ZIF8-41E9D10F43994798/000762",
+      "timecode": "T+00:01:57"
+    },
+    {
+      "browser_frame": 2858,
+      "event_frame": 2834,
+      "event_id": "ZIF8-41E9D10F43994798/000763",
+      "timecode": "T+00:01:58"
+    },
+    {
+      "browser_frame": 2859,
+      "event_frame": 2835,
+      "event_id": "ZIF8-41E9D10F43994798/000764",
+      "timecode": "T+00:01:58"
+    },
+    {
+      "browser_frame": 2871,
+      "event_frame": 2847,
+      "event_id": "ZIF8-41E9D10F43994798/000765",
+      "timecode": "T+00:01:58"
+    },
+    {
+      "browser_frame": 2872,
+      "event_frame": 2848,
+      "event_id": "ZIF8-41E9D10F43994798/000766",
+      "timecode": "T+00:01:58"
+    },
+    {
+      "browser_frame": 2881,
+      "event_frame": 2857,
+      "event_id": "ZIF8-41E9D10F43994798/000767",
+      "timecode": "T+00:01:59"
+    },
+    {
+      "browser_frame": 2882,
+      "event_frame": 2858,
+      "event_id": "ZIF8-41E9D10F43994798/000768",
+      "timecode": "T+00:01:59"
+    },
+    {
+      "browser_frame": 2894,
+      "event_frame": 2870,
+      "event_id": "ZIF8-41E9D10F43994798/000769",
+      "timecode": "T+00:01:59"
+    },
+    {
+      "browser_frame": 2895,
+      "event_frame": 2871,
+      "event_id": "ZIF8-41E9D10F43994798/000770",
+      "timecode": "T+00:01:59"
+    },
+    {
+      "browser_frame": 2906,
+      "event_frame": 2882,
+      "event_id": "ZIF8-41E9D10F43994798/000771",
+      "timecode": "T+00:02:00"
+    },
+    {
+      "browser_frame": 2907,
+      "event_frame": 2883,
+      "event_id": "ZIF8-41E9D10F43994798/000772",
+      "timecode": "T+00:02:00"
+    },
+    {
+      "browser_frame": 2909,
+      "event_frame": 2885,
+      "event_id": "ZIF8-41E9D10F43994798/000773",
+      "timecode": "T+00:02:00"
+    },
+    {
+      "browser_frame": 2910,
+      "event_frame": 2886,
+      "event_id": "ZIF8-41E9D10F43994798/000774",
+      "timecode": "T+00:02:00"
+    },
+    {
+      "browser_frame": 2927,
+      "event_frame": 2903,
+      "event_id": "ZIF8-41E9D10F43994798/000775",
+      "timecode": "T+00:02:00"
+    },
+    {
+      "browser_frame": 2928,
+      "event_frame": 2904,
+      "event_id": "ZIF8-41E9D10F43994798/000776",
+      "timecode": "T+00:02:01"
+    },
+    {
+      "browser_frame": 2930,
+      "event_frame": 2906,
+      "event_id": "ZIF8-41E9D10F43994798/000777",
+      "timecode": "T+00:02:01"
+    },
+    {
+      "browser_frame": 2931,
+      "event_frame": 2907,
+      "event_id": "ZIF8-41E9D10F43994798/000778",
+      "timecode": "T+00:02:01"
+    },
+    {
+      "browser_frame": 2942,
+      "event_frame": 2918,
+      "event_id": "ZIF8-41E9D10F43994798/000779",
+      "timecode": "T+00:02:01"
+    },
+    {
+      "browser_frame": 2943,
+      "event_frame": 2919,
+      "event_id": "ZIF8-41E9D10F43994798/000780",
+      "timecode": "T+00:02:01"
+    },
+    {
+      "browser_frame": 2945,
+      "event_frame": 2921,
+      "event_id": "ZIF8-41E9D10F43994798/000781",
+      "timecode": "T+00:02:01"
+    },
+    {
+      "browser_frame": 2946,
+      "event_frame": 2922,
+      "event_id": "ZIF8-41E9D10F43994798/000782",
+      "timecode": "T+00:02:01"
+    },
+    {
+      "browser_frame": 2948,
+      "event_frame": 2924,
+      "event_id": "ZIF8-41E9D10F43994798/000783",
+      "timecode": "T+00:02:01"
+    },
+    {
+      "browser_frame": 2949,
+      "event_frame": 2925,
+      "event_id": "ZIF8-41E9D10F43994798/000784",
+      "timecode": "T+00:02:01"
+    },
+    {
+      "browser_frame": 2961,
+      "event_frame": 2937,
+      "event_id": "ZIF8-41E9D10F43994798/000785",
+      "timecode": "T+00:02:02"
+    },
+    {
+      "browser_frame": 2962,
+      "event_frame": 2938,
+      "event_id": "ZIF8-41E9D10F43994798/000786",
+      "timecode": "T+00:02:02"
+    },
+    {
+      "browser_frame": 2964,
+      "event_frame": 2940,
+      "event_id": "ZIF8-41E9D10F43994798/000787",
+      "timecode": "T+00:02:02"
+    },
+    {
+      "browser_frame": 2965,
+      "event_frame": 2941,
+      "event_id": "ZIF8-41E9D10F43994798/000788",
+      "timecode": "T+00:02:02"
+    },
+    {
+      "browser_frame": 2967,
+      "event_frame": 2943,
+      "event_id": "ZIF8-41E9D10F43994798/000789",
+      "timecode": "T+00:02:02"
+    },
+    {
+      "browser_frame": 2968,
+      "event_frame": 2944,
+      "event_id": "ZIF8-41E9D10F43994798/000790",
+      "timecode": "T+00:02:02"
+    },
+    {
+      "browser_frame": 2980,
+      "event_frame": 2956,
+      "event_id": "ZIF8-41E9D10F43994798/000791",
+      "timecode": "T+00:02:03"
+    },
+    {
+      "browser_frame": 2981,
+      "event_frame": 2957,
+      "event_id": "ZIF8-41E9D10F43994798/000792",
+      "timecode": "T+00:02:03"
+    },
+    {
+      "browser_frame": 2984,
+      "event_frame": 2960,
+      "event_id": "ZIF8-41E9D10F43994798/000793",
+      "timecode": "T+00:02:03"
+    },
+    {
+      "browser_frame": 2985,
+      "event_frame": 2961,
+      "event_id": "ZIF8-41E9D10F43994798/000794",
+      "timecode": "T+00:02:03"
+    },
+    {
+      "browser_frame": 3006,
+      "event_frame": 2982,
+      "event_id": "ZIF8-41E9D10F43994798/000795",
+      "timecode": "T+00:02:04"
+    },
+    {
+      "browser_frame": 3007,
+      "event_frame": 2983,
+      "event_id": "ZIF8-41E9D10F43994798/000796",
+      "timecode": "T+00:02:04"
+    },
+    {
+      "browser_frame": 3027,
+      "event_frame": 3003,
+      "event_id": "ZIF8-41E9D10F43994798/000797",
+      "timecode": "T+00:02:05"
+    },
+    {
+      "browser_frame": 3028,
+      "event_frame": 3004,
+      "event_id": "ZIF8-41E9D10F43994798/000798",
+      "timecode": "T+00:02:05"
+    },
+    {
+      "browser_frame": 3047,
+      "event_frame": 3023,
+      "event_id": "ZIF8-41E9D10F43994798/000799",
+      "timecode": "T+00:02:05"
+    },
+    {
+      "browser_frame": 3048,
+      "event_frame": 3024,
+      "event_id": "ZIF8-41E9D10F43994798/000800",
+      "timecode": "T+00:02:06"
+    },
+    {
+      "browser_frame": 3049,
+      "event_frame": 3025,
+      "event_id": "ZIF8-41E9D10F43994798/000801",
+      "timecode": "T+00:02:06"
+    },
+    {
+      "browser_frame": 3050,
+      "event_frame": 3026,
+      "event_id": "ZIF8-41E9D10F43994798/000802",
+      "timecode": "T+00:02:06"
+    },
+    {
+      "browser_frame": 3051,
+      "event_frame": 3027,
+      "event_id": "ZIF8-41E9D10F43994798/000803",
+      "timecode": "T+00:02:06"
+    },
+    {
+      "browser_frame": 3052,
+      "event_frame": 3028,
+      "event_id": "ZIF8-41E9D10F43994798/000804",
+      "timecode": "T+00:02:06"
+    },
+    {
+      "browser_frame": 3053,
+      "event_frame": 3029,
+      "event_id": "ZIF8-41E9D10F43994798/000805",
+      "timecode": "T+00:02:06"
+    },
+    {
+      "browser_frame": 3054,
+      "event_frame": 3030,
+      "event_id": "ZIF8-41E9D10F43994798/000806",
+      "timecode": "T+00:02:06"
+    },
+    {
+      "browser_frame": 3055,
+      "event_frame": 3031,
+      "event_id": "ZIF8-41E9D10F43994798/000807",
+      "timecode": "T+00:02:06"
+    },
+    {
+      "browser_frame": 3056,
+      "event_frame": 3032,
+      "event_id": "ZIF8-41E9D10F43994798/000808",
+      "timecode": "T+00:02:06"
+    },
+    {
+      "browser_frame": 3057,
+      "event_frame": 3033,
+      "event_id": "ZIF8-41E9D10F43994798/000809",
+      "timecode": "T+00:02:06"
+    },
+    {
+      "browser_frame": 3058,
+      "event_frame": 3034,
+      "event_id": "ZIF8-41E9D10F43994798/000810",
+      "timecode": "T+00:02:06"
+    },
+    {
+      "browser_frame": 3059,
+      "event_frame": 3035,
+      "event_id": "ZIF8-41E9D10F43994798/000811",
+      "timecode": "T+00:02:06"
+    },
+    {
+      "browser_frame": 3060,
+      "event_frame": 3036,
+      "event_id": "ZIF8-41E9D10F43994798/000812",
+      "timecode": "T+00:02:06"
+    },
+    {
+      "browser_frame": 3061,
+      "event_frame": 3037,
+      "event_id": "ZIF8-41E9D10F43994798/000813",
+      "timecode": "T+00:02:06"
+    },
+    {
+      "browser_frame": 3062,
+      "event_frame": 3038,
+      "event_id": "ZIF8-41E9D10F43994798/000814",
+      "timecode": "T+00:02:06"
+    },
+    {
+      "browser_frame": 3063,
+      "event_frame": 3039,
+      "event_id": "ZIF8-41E9D10F43994798/000815",
+      "timecode": "T+00:02:06"
+    },
+    {
+      "browser_frame": 3064,
+      "event_frame": 3040,
+      "event_id": "ZIF8-41E9D10F43994798/000816",
+      "timecode": "T+00:02:06"
+    },
+    {
+      "browser_frame": 3065,
+      "event_frame": 3041,
+      "event_id": "ZIF8-41E9D10F43994798/000817",
+      "timecode": "T+00:02:06"
+    },
+    {
+      "browser_frame": 3066,
+      "event_frame": 3042,
+      "event_id": "ZIF8-41E9D10F43994798/000818",
+      "timecode": "T+00:02:06"
+    },
+    {
+      "browser_frame": 3067,
+      "event_frame": 3043,
+      "event_id": "ZIF8-41E9D10F43994798/000819",
+      "timecode": "T+00:02:06"
+    },
+    {
+      "browser_frame": 3068,
+      "event_frame": 3044,
+      "event_id": "ZIF8-41E9D10F43994798/000820",
+      "timecode": "T+00:02:06"
+    },
+    {
+      "browser_frame": 3069,
+      "event_frame": 3045,
+      "event_id": "ZIF8-41E9D10F43994798/000821",
+      "timecode": "T+00:02:06"
+    },
+    {
+      "browser_frame": 3070,
+      "event_frame": 3046,
+      "event_id": "ZIF8-41E9D10F43994798/000822",
+      "timecode": "T+00:02:06"
+    },
+    {
+      "browser_frame": 3071,
+      "event_frame": 3047,
+      "event_id": "ZIF8-41E9D10F43994798/000823",
+      "timecode": "T+00:02:06"
+    },
+    {
+      "browser_frame": 3072,
+      "event_frame": 3048,
+      "event_id": "ZIF8-41E9D10F43994798/000824",
+      "timecode": "T+00:02:07"
+    },
+    {
+      "browser_frame": 3073,
+      "event_frame": 3049,
+      "event_id": "ZIF8-41E9D10F43994798/000825",
+      "timecode": "T+00:02:07"
+    },
+    {
+      "browser_frame": 3074,
+      "event_frame": 3050,
+      "event_id": "ZIF8-41E9D10F43994798/000826",
+      "timecode": "T+00:02:07"
+    },
+    {
+      "browser_frame": 3075,
+      "event_frame": 3051,
+      "event_id": "ZIF8-41E9D10F43994798/000827",
+      "timecode": "T+00:02:07"
+    },
+    {
+      "browser_frame": 3076,
+      "event_frame": 3052,
+      "event_id": "ZIF8-41E9D10F43994798/000828",
+      "timecode": "T+00:02:07"
+    },
+    {
+      "browser_frame": 3077,
+      "event_frame": 3053,
+      "event_id": "ZIF8-41E9D10F43994798/000829",
+      "timecode": "T+00:02:07"
+    },
+    {
+      "browser_frame": 3078,
+      "event_frame": 3054,
+      "event_id": "ZIF8-41E9D10F43994798/000830",
+      "timecode": "T+00:02:07"
+    },
+    {
+      "browser_frame": 3079,
+      "event_frame": 3055,
+      "event_id": "ZIF8-41E9D10F43994798/000831",
+      "timecode": "T+00:02:07"
+    },
+    {
+      "browser_frame": 3080,
+      "event_frame": 3056,
+      "event_id": "ZIF8-41E9D10F43994798/000832",
+      "timecode": "T+00:02:07"
+    },
+    {
+      "browser_frame": 3081,
+      "event_frame": 3057,
+      "event_id": "ZIF8-41E9D10F43994798/000833",
+      "timecode": "T+00:02:07"
+    },
+    {
+      "browser_frame": 3082,
+      "event_frame": 3058,
+      "event_id": "ZIF8-41E9D10F43994798/000834",
+      "timecode": "T+00:02:07"
+    },
+    {
+      "browser_frame": 3083,
+      "event_frame": 3059,
+      "event_id": "ZIF8-41E9D10F43994798/000835",
+      "timecode": "T+00:02:07"
+    },
+    {
+      "browser_frame": 3084,
+      "event_frame": 3060,
+      "event_id": "ZIF8-41E9D10F43994798/000836",
+      "timecode": "T+00:02:07"
+    },
+    {
+      "browser_frame": 3085,
+      "event_frame": 3061,
+      "event_id": "ZIF8-41E9D10F43994798/000837",
+      "timecode": "T+00:02:07"
+    },
+    {
+      "browser_frame": 3086,
+      "event_frame": 3062,
+      "event_id": "ZIF8-41E9D10F43994798/000838",
+      "timecode": "T+00:02:07"
+    },
+    {
+      "browser_frame": 3087,
+      "event_frame": 3063,
+      "event_id": "ZIF8-41E9D10F43994798/000839",
+      "timecode": "T+00:02:07"
+    },
+    {
+      "browser_frame": 3088,
+      "event_frame": 3064,
+      "event_id": "ZIF8-41E9D10F43994798/000840",
+      "timecode": "T+00:02:07"
+    },
+    {
+      "browser_frame": 3089,
+      "event_frame": 3065,
+      "event_id": "ZIF8-41E9D10F43994798/000841",
+      "timecode": "T+00:02:07"
+    },
+    {
+      "browser_frame": 3090,
+      "event_frame": 3066,
+      "event_id": "ZIF8-41E9D10F43994798/000842",
+      "timecode": "T+00:02:07"
+    },
+    {
+      "browser_frame": 3091,
+      "event_frame": 3067,
+      "event_id": "ZIF8-41E9D10F43994798/000843",
+      "timecode": "T+00:02:07"
+    },
+    {
+      "browser_frame": 3092,
+      "event_frame": 3068,
+      "event_id": "ZIF8-41E9D10F43994798/000844",
+      "timecode": "T+00:02:07"
+    },
+    {
+      "browser_frame": 3093,
+      "event_frame": 3069,
+      "event_id": "ZIF8-41E9D10F43994798/000845",
+      "timecode": "T+00:02:07"
+    },
+    {
+      "browser_frame": 3094,
+      "event_frame": 3070,
+      "event_id": "ZIF8-41E9D10F43994798/000846",
+      "timecode": "T+00:02:07"
+    },
+    {
+      "browser_frame": 3095,
+      "event_frame": 3071,
+      "event_id": "ZIF8-41E9D10F43994798/000847",
+      "timecode": "T+00:02:07"
+    },
+    {
+      "browser_frame": 3096,
+      "event_frame": 3072,
+      "event_id": "ZIF8-41E9D10F43994798/000848",
+      "timecode": "T+00:02:08"
+    },
+    {
+      "browser_frame": 3097,
+      "event_frame": 3073,
+      "event_id": "ZIF8-41E9D10F43994798/000849",
+      "timecode": "T+00:02:08"
+    },
+    {
+      "browser_frame": 3098,
+      "event_frame": 3074,
+      "event_id": "ZIF8-41E9D10F43994798/000850",
+      "timecode": "T+00:02:08"
+    },
+    {
+      "browser_frame": 3099,
+      "event_frame": 3075,
+      "event_id": "ZIF8-41E9D10F43994798/000851",
+      "timecode": "T+00:02:08"
+    },
+    {
+      "browser_frame": 3100,
+      "event_frame": 3076,
+      "event_id": "ZIF8-41E9D10F43994798/000852",
+      "timecode": "T+00:02:08"
+    },
+    {
+      "browser_frame": 3101,
+      "event_frame": 3077,
+      "event_id": "ZIF8-41E9D10F43994798/000853",
+      "timecode": "T+00:02:08"
+    },
+    {
+      "browser_frame": 3102,
+      "event_frame": 3078,
+      "event_id": "ZIF8-41E9D10F43994798/000854",
+      "timecode": "T+00:02:08"
+    },
+    {
+      "browser_frame": 3103,
+      "event_frame": 3079,
+      "event_id": "ZIF8-41E9D10F43994798/000855",
+      "timecode": "T+00:02:08"
+    },
+    {
+      "browser_frame": 3104,
+      "event_frame": 3080,
+      "event_id": "ZIF8-41E9D10F43994798/000856",
+      "timecode": "T+00:02:08"
+    },
+    {
+      "browser_frame": 3105,
+      "event_frame": 3081,
+      "event_id": "ZIF8-41E9D10F43994798/000857",
+      "timecode": "T+00:02:08"
+    },
+    {
+      "browser_frame": 3106,
+      "event_frame": 3082,
+      "event_id": "ZIF8-41E9D10F43994798/000858",
+      "timecode": "T+00:02:08"
+    },
+    {
+      "browser_frame": 3128,
+      "event_frame": 3104,
+      "event_id": "ZIF8-41E9D10F43994798/000859",
+      "timecode": "T+00:02:09"
+    },
+    {
+      "browser_frame": 3129,
+      "event_frame": 3105,
+      "event_id": "ZIF8-41E9D10F43994798/000860",
+      "timecode": "T+00:02:09"
+    },
+    {
+      "browser_frame": 3150,
+      "event_frame": 3126,
+      "event_id": "ZIF8-41E9D10F43994798/000861",
+      "timecode": "T+00:02:10"
+    },
+    {
+      "browser_frame": 3151,
+      "event_frame": 3127,
+      "event_id": "ZIF8-41E9D10F43994798/000862",
+      "timecode": "T+00:02:10"
+    },
+    {
+      "browser_frame": 3171,
+      "event_frame": 3147,
+      "event_id": "ZIF8-41E9D10F43994798/000863",
+      "timecode": "T+00:02:11"
+    },
+    {
+      "browser_frame": 3172,
+      "event_frame": 3148,
+      "event_id": "ZIF8-41E9D10F43994798/000864",
+      "timecode": "T+00:02:11"
+    },
+    {
+      "browser_frame": 3191,
+      "event_frame": 3167,
+      "event_id": "ZIF8-41E9D10F43994798/000865",
+      "timecode": "T+00:02:11"
+    },
+    {
+      "browser_frame": 3192,
+      "event_frame": 3168,
+      "event_id": "ZIF8-41E9D10F43994798/000866",
+      "timecode": "T+00:02:12"
+    },
+    {
+      "browser_frame": 3194,
+      "event_frame": 3170,
+      "event_id": "ZIF8-41E9D10F43994798/000867",
+      "timecode": "T+00:02:12"
+    },
+    {
+      "browser_frame": 3195,
+      "event_frame": 3171,
+      "event_id": "ZIF8-41E9D10F43994798/000868",
+      "timecode": "T+00:02:12"
+    },
+    {
+      "browser_frame": 3199,
+      "event_frame": 3175,
+      "event_id": "ZIF8-41E9D10F43994798/000869",
+      "timecode": "T+00:02:12"
+    },
+    {
+      "browser_frame": 3200,
+      "event_frame": 3176,
+      "event_id": "ZIF8-41E9D10F43994798/000870",
+      "timecode": "T+00:02:12"
+    },
+    {
+      "browser_frame": 3205,
+      "event_frame": 3181,
+      "event_id": "ZIF8-41E9D10F43994798/000871",
+      "timecode": "T+00:02:12"
+    },
+    {
+      "browser_frame": 3206,
+      "event_frame": 3182,
+      "event_id": "ZIF8-41E9D10F43994798/000872",
+      "timecode": "T+00:02:12"
+    },
+    {
+      "browser_frame": 3209,
+      "event_frame": 3185,
+      "event_id": "ZIF8-41E9D10F43994798/000873",
+      "timecode": "T+00:02:12"
+    },
+    {
+      "browser_frame": 3210,
+      "event_frame": 3186,
+      "event_id": "ZIF8-41E9D10F43994798/000874",
+      "timecode": "T+00:02:12"
+    },
+    {
+      "browser_frame": 3230,
+      "event_frame": 3206,
+      "event_id": "ZIF8-41E9D10F43994798/000875",
+      "timecode": "T+00:02:13"
+    },
+    {
+      "browser_frame": 3231,
+      "event_frame": 3207,
+      "event_id": "ZIF8-41E9D10F43994798/000876",
+      "timecode": "T+00:02:13"
+    },
+    {
+      "browser_frame": 3249,
+      "event_frame": 3225,
+      "event_id": "ZIF8-41E9D10F43994798/000877",
+      "timecode": "T+00:02:14"
+    },
+    {
+      "browser_frame": 3250,
+      "event_frame": 3226,
+      "event_id": "ZIF8-41E9D10F43994798/000878",
+      "timecode": "T+00:02:14"
+    },
+    {
+      "browser_frame": 3252,
+      "event_frame": 3228,
+      "event_id": "ZIF8-41E9D10F43994798/000879",
+      "timecode": "T+00:02:14"
+    },
+    {
+      "browser_frame": 3253,
+      "event_frame": 3229,
+      "event_id": "ZIF8-41E9D10F43994798/000880",
+      "timecode": "T+00:02:14"
+    },
+    {
+      "browser_frame": 3258,
+      "event_frame": 3234,
+      "event_id": "ZIF8-41E9D10F43994798/000881",
+      "timecode": "T+00:02:14"
+    },
+    {
+      "browser_frame": 3259,
+      "event_frame": 3235,
+      "event_id": "ZIF8-41E9D10F43994798/000882",
+      "timecode": "T+00:02:14"
+    },
+    {
+      "browser_frame": 3265,
+      "event_frame": 3241,
+      "event_id": "ZIF8-41E9D10F43994798/000883",
+      "timecode": "T+00:02:15"
+    },
+    {
+      "browser_frame": 3266,
+      "event_frame": 3242,
+      "event_id": "ZIF8-41E9D10F43994798/000884",
+      "timecode": "T+00:02:15"
+    },
+    {
+      "browser_frame": 3269,
+      "event_frame": 3245,
+      "event_id": "ZIF8-41E9D10F43994798/000885",
+      "timecode": "T+00:02:15"
+    },
+    {
+      "browser_frame": 3270,
+      "event_frame": 3246,
+      "event_id": "ZIF8-41E9D10F43994798/000886",
+      "timecode": "T+00:02:15"
+    },
+    {
+      "browser_frame": 3288,
+      "event_frame": 3264,
+      "event_id": "ZIF8-41E9D10F43994798/000887",
+      "timecode": "T+00:02:16"
+    },
+    {
+      "browser_frame": 3289,
+      "event_frame": 3265,
+      "event_id": "ZIF8-41E9D10F43994798/000888",
+      "timecode": "T+00:02:16"
+    },
+    {
+      "browser_frame": 3306,
+      "event_frame": 3282,
+      "event_id": "ZIF8-41E9D10F43994798/000889",
+      "timecode": "T+00:02:16"
+    },
+    {
+      "browser_frame": 3307,
+      "event_frame": 3283,
+      "event_id": "ZIF8-41E9D10F43994798/000890",
+      "timecode": "T+00:02:16"
+    },
+    {
+      "browser_frame": 3309,
+      "event_frame": 3285,
+      "event_id": "ZIF8-41E9D10F43994798/000891",
+      "timecode": "T+00:02:16"
+    },
+    {
+      "browser_frame": 3310,
+      "event_frame": 3286,
+      "event_id": "ZIF8-41E9D10F43994798/000892",
+      "timecode": "T+00:02:16"
+    },
+    {
+      "browser_frame": 3315,
+      "event_frame": 3291,
+      "event_id": "ZIF8-41E9D10F43994798/000893",
+      "timecode": "T+00:02:17"
+    },
+    {
+      "browser_frame": 3316,
+      "event_frame": 3292,
+      "event_id": "ZIF8-41E9D10F43994798/000894",
+      "timecode": "T+00:02:17"
+    },
+    {
+      "browser_frame": 3322,
+      "event_frame": 3298,
+      "event_id": "ZIF8-41E9D10F43994798/000895",
+      "timecode": "T+00:02:17"
+    },
+    {
+      "browser_frame": 3323,
+      "event_frame": 3299,
+      "event_id": "ZIF8-41E9D10F43994798/000896",
+      "timecode": "T+00:02:17"
+    },
+    {
+      "browser_frame": 3326,
+      "event_frame": 3302,
+      "event_id": "ZIF8-41E9D10F43994798/000897",
+      "timecode": "T+00:02:17"
+    },
+    {
+      "browser_frame": 3327,
+      "event_frame": 3303,
+      "event_id": "ZIF8-41E9D10F43994798/000898",
+      "timecode": "T+00:02:17"
+    },
+    {
+      "browser_frame": 3344,
+      "event_frame": 3320,
+      "event_id": "ZIF8-41E9D10F43994798/000899",
+      "timecode": "T+00:02:18"
+    },
+    {
+      "browser_frame": 3345,
+      "event_frame": 3321,
+      "event_id": "ZIF8-41E9D10F43994798/000900",
+      "timecode": "T+00:02:18"
+    },
+    {
+      "browser_frame": 3362,
+      "event_frame": 3338,
+      "event_id": "ZIF8-41E9D10F43994798/000901",
+      "timecode": "T+00:02:19"
+    },
+    {
+      "browser_frame": 3363,
+      "event_frame": 3339,
+      "event_id": "ZIF8-41E9D10F43994798/000902",
+      "timecode": "T+00:02:19"
+    },
+    {
+      "browser_frame": 3365,
+      "event_frame": 3341,
+      "event_id": "ZIF8-41E9D10F43994798/000903",
+      "timecode": "T+00:02:19"
+    },
+    {
+      "browser_frame": 3366,
+      "event_frame": 3342,
+      "event_id": "ZIF8-41E9D10F43994798/000904",
+      "timecode": "T+00:02:19"
+    },
+    {
+      "browser_frame": 3379,
+      "event_frame": 3355,
+      "event_id": "ZIF8-41E9D10F43994798/000905",
+      "timecode": "T+00:02:19"
+    },
+    {
+      "browser_frame": 3380,
+      "event_frame": 3356,
+      "event_id": "ZIF8-41E9D10F43994798/000906",
+      "timecode": "T+00:02:19"
+    },
+    {
+      "browser_frame": 3389,
+      "event_frame": 3365,
+      "event_id": "ZIF8-41E9D10F43994798/000907",
+      "timecode": "T+00:02:20"
+    },
+    {
+      "browser_frame": 3390,
+      "event_frame": 3366,
+      "event_id": "ZIF8-41E9D10F43994798/000908",
+      "timecode": "T+00:02:20"
+    },
+    {
+      "browser_frame": 3403,
+      "event_frame": 3379,
+      "event_id": "ZIF8-41E9D10F43994798/000909",
+      "timecode": "T+00:02:20"
+    },
+    {
+      "browser_frame": 3404,
+      "event_frame": 3380,
+      "event_id": "ZIF8-41E9D10F43994798/000910",
+      "timecode": "T+00:02:20"
+    },
+    {
+      "browser_frame": 3413,
+      "event_frame": 3389,
+      "event_id": "ZIF8-41E9D10F43994798/000911",
+      "timecode": "T+00:02:21"
+    },
+    {
+      "browser_frame": 3414,
+      "event_frame": 3390,
+      "event_id": "ZIF8-41E9D10F43994798/000912",
+      "timecode": "T+00:02:21"
+    },
+    {
+      "browser_frame": 3427,
+      "event_frame": 3403,
+      "event_id": "ZIF8-41E9D10F43994798/000913",
+      "timecode": "T+00:02:21"
+    },
+    {
+      "browser_frame": 3428,
+      "event_frame": 3404,
+      "event_id": "ZIF8-41E9D10F43994798/000914",
+      "timecode": "T+00:02:21"
+    },
+    {
+      "browser_frame": 3440,
+      "event_frame": 3416,
+      "event_id": "ZIF8-41E9D10F43994798/000915",
+      "timecode": "T+00:02:22"
+    },
+    {
+      "browser_frame": 3441,
+      "event_frame": 3417,
+      "event_id": "ZIF8-41E9D10F43994798/000916",
+      "timecode": "T+00:02:22"
+    },
+    {
+      "browser_frame": 3444,
+      "event_frame": 3420,
+      "event_id": "ZIF8-41E9D10F43994798/000917",
+      "timecode": "T+00:02:22"
+    },
+    {
+      "browser_frame": 3445,
+      "event_frame": 3421,
+      "event_id": "ZIF8-41E9D10F43994798/000918",
+      "timecode": "T+00:02:22"
+    },
+    {
+      "browser_frame": 3462,
+      "event_frame": 3438,
+      "event_id": "ZIF8-41E9D10F43994798/000919",
+      "timecode": "T+00:02:23"
+    },
+    {
+      "browser_frame": 3463,
+      "event_frame": 3439,
+      "event_id": "ZIF8-41E9D10F43994798/000920",
+      "timecode": "T+00:02:23"
+    },
+    {
+      "browser_frame": 3465,
+      "event_frame": 3441,
+      "event_id": "ZIF8-41E9D10F43994798/000921",
+      "timecode": "T+00:02:23"
+    },
+    {
+      "browser_frame": 3466,
+      "event_frame": 3442,
+      "event_id": "ZIF8-41E9D10F43994798/000922",
+      "timecode": "T+00:02:23"
+    },
+    {
+      "browser_frame": 3478,
+      "event_frame": 3454,
+      "event_id": "ZIF8-41E9D10F43994798/000923",
+      "timecode": "T+00:02:23"
+    },
+    {
+      "browser_frame": 3479,
+      "event_frame": 3455,
+      "event_id": "ZIF8-41E9D10F43994798/000924",
+      "timecode": "T+00:02:23"
+    },
+    {
+      "browser_frame": 3482,
+      "event_frame": 3458,
+      "event_id": "ZIF8-41E9D10F43994798/000925",
+      "timecode": "T+00:02:24"
+    },
+    {
+      "browser_frame": 3483,
+      "event_frame": 3459,
+      "event_id": "ZIF8-41E9D10F43994798/000926",
+      "timecode": "T+00:02:24"
+    },
+    {
+      "browser_frame": 3485,
+      "event_frame": 3461,
+      "event_id": "ZIF8-41E9D10F43994798/000927",
+      "timecode": "T+00:02:24"
+    },
+    {
+      "browser_frame": 3486,
+      "event_frame": 3462,
+      "event_id": "ZIF8-41E9D10F43994798/000928",
+      "timecode": "T+00:02:24"
+    },
+    {
+      "browser_frame": 3498,
+      "event_frame": 3474,
+      "event_id": "ZIF8-41E9D10F43994798/000929",
+      "timecode": "T+00:02:24"
+    },
+    {
+      "browser_frame": 3499,
+      "event_frame": 3475,
+      "event_id": "ZIF8-41E9D10F43994798/000930",
+      "timecode": "T+00:02:24"
+    },
+    {
+      "browser_frame": 3501,
+      "event_frame": 3477,
+      "event_id": "ZIF8-41E9D10F43994798/000931",
+      "timecode": "T+00:02:24"
+    },
+    {
+      "browser_frame": 3502,
+      "event_frame": 3478,
+      "event_id": "ZIF8-41E9D10F43994798/000932",
+      "timecode": "T+00:02:24"
+    },
+    {
+      "browser_frame": 3504,
+      "event_frame": 3480,
+      "event_id": "ZIF8-41E9D10F43994798/000933",
+      "timecode": "T+00:02:25"
+    },
+    {
+      "browser_frame": 3505,
+      "event_frame": 3481,
+      "event_id": "ZIF8-41E9D10F43994798/000934",
+      "timecode": "T+00:02:25"
+    },
+    {
+      "browser_frame": 3518,
+      "event_frame": 3494,
+      "event_id": "ZIF8-41E9D10F43994798/000935",
+      "timecode": "T+00:02:25"
+    },
+    {
+      "browser_frame": 3519,
+      "event_frame": 3495,
+      "event_id": "ZIF8-41E9D10F43994798/000936",
+      "timecode": "T+00:02:25"
+    },
+    {
+      "browser_frame": 3521,
+      "event_frame": 3497,
+      "event_id": "ZIF8-41E9D10F43994798/000937",
+      "timecode": "T+00:02:25"
+    },
+    {
+      "browser_frame": 3522,
+      "event_frame": 3498,
+      "event_id": "ZIF8-41E9D10F43994798/000938",
+      "timecode": "T+00:02:25"
+    },
+    {
+      "browser_frame": 3544,
+      "event_frame": 3520,
+      "event_id": "ZIF8-41E9D10F43994798/000939",
+      "timecode": "T+00:02:26"
+    },
+    {
+      "browser_frame": 3545,
+      "event_frame": 3521,
+      "event_id": "ZIF8-41E9D10F43994798/000940",
+      "timecode": "T+00:02:26"
+    },
+    {
+      "browser_frame": 3566,
+      "event_frame": 3542,
+      "event_id": "ZIF8-41E9D10F43994798/000941",
+      "timecode": "T+00:02:27"
+    },
+    {
+      "browser_frame": 3567,
+      "event_frame": 3543,
+      "event_id": "ZIF8-41E9D10F43994798/000942",
+      "timecode": "T+00:02:27"
+    },
+    {
+      "browser_frame": 3587,
+      "event_frame": 3563,
+      "event_id": "ZIF8-41E9D10F43994798/000943",
+      "timecode": "T+00:02:28"
+    },
+    {
+      "browser_frame": 3588,
+      "event_frame": 3564,
+      "event_id": "ZIF8-41E9D10F43994798/000944",
+      "timecode": "T+00:02:28"
+    },
+    {
+      "browser_frame": 3589,
+      "event_frame": 3565,
+      "event_id": "ZIF8-41E9D10F43994798/000945",
+      "timecode": "T+00:02:28"
+    },
+    {
+      "browser_frame": 3590,
+      "event_frame": 3566,
+      "event_id": "ZIF8-41E9D10F43994798/000946",
+      "timecode": "T+00:02:28"
+    },
+    {
+      "browser_frame": 3591,
+      "event_frame": 3567,
+      "event_id": "ZIF8-41E9D10F43994798/000947",
+      "timecode": "T+00:02:28"
+    },
+    {
+      "browser_frame": 3592,
+      "event_frame": 3568,
+      "event_id": "ZIF8-41E9D10F43994798/000948",
+      "timecode": "T+00:02:28"
+    },
+    {
+      "browser_frame": 3593,
+      "event_frame": 3569,
+      "event_id": "ZIF8-41E9D10F43994798/000949",
+      "timecode": "T+00:02:28"
+    },
+    {
+      "browser_frame": 3594,
+      "event_frame": 3570,
+      "event_id": "ZIF8-41E9D10F43994798/000950",
+      "timecode": "T+00:02:28"
+    },
+    {
+      "browser_frame": 3595,
+      "event_frame": 3571,
+      "event_id": "ZIF8-41E9D10F43994798/000951",
+      "timecode": "T+00:02:28"
+    },
+    {
+      "browser_frame": 3596,
+      "event_frame": 3572,
+      "event_id": "ZIF8-41E9D10F43994798/000952",
+      "timecode": "T+00:02:28"
+    },
+    {
+      "browser_frame": 3597,
+      "event_frame": 3573,
+      "event_id": "ZIF8-41E9D10F43994798/000953",
+      "timecode": "T+00:02:28"
+    },
+    {
+      "browser_frame": 3598,
+      "event_frame": 3574,
+      "event_id": "ZIF8-41E9D10F43994798/000954",
+      "timecode": "T+00:02:28"
+    },
+    {
+      "browser_frame": 3599,
+      "event_frame": 3575,
+      "event_id": "ZIF8-41E9D10F43994798/000955",
+      "timecode": "T+00:02:28"
+    },
+    {
+      "browser_frame": 3600,
+      "event_frame": 3576,
+      "event_id": "ZIF8-41E9D10F43994798/000956",
+      "timecode": "T+00:02:29"
+    }
+  ],
+  "fps": 24,
+  "path": "web_feedback.mp4",
+  "presentation_to_browser_offset_frames": 24,
+  "renderer": "Chrome/158.0.8127.108",
+  "run_id": "ZIF8-41E9D10F43994798",
+  "sha256": "09b2d5c0a1192ee60c24f5f819e0f9ba0c01633cc900466c1072ff5f77e5173d",
+  "sync_basis": "observed_dom_start_and_end_markers",
+  "sync_end": {
+    "browser_frame": 3600,
+    "event_id": "ZIF8-41E9D10F43994798/000956",
+    "presentation_frame": 3576
+  },
+  "sync_start": {
+    "browser_frame": 24,
+    "event_id": "ZIF8-41E9D10F43994798/000001",
+    "presentation_frame": 0
+  }
+}
