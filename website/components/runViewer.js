@@ -206,7 +206,7 @@ export function mountRunViewer(root, run, lang, assets) {
 
   function tick() {
     const current = video[leader];
-    if (current && !current.seeking && !correctingLeader) {
+    if (current?.readyState >= HTMLMediaElement.HAVE_METADATA && !current.seeking && !correctingLeader) {
       updateClock(toClock(leader, current.currentTime), !current.paused);
       if (mode === 'multi' && playbackReady) connectedTracks().filter(track => track !== leader)
         .forEach(track => {
