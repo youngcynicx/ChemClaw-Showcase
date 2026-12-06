@@ -23,7 +23,7 @@ export function renderHomePage(ctx) {
     [featured.samples_archived, 'Samples archived', '归档样品'],
     [featured.events_count.toLocaleString(), 'Recorded events', '记录事件'],
     [`${featured.audited_trajectories}/${featured.applied_trajectories}`, 'Applied trajectories audited', '已审计的应用轨迹'],
-    [2, 'Verified handoffs', '已核验的交接']
+    [featured.handoffs_verified, 'Verified handoffs', '已核验的交接']
   ];
 
   const html = `
@@ -254,7 +254,7 @@ export function renderHomePage(ctx) {
         </div>
 
         <div class="metrics-strip">
-          ${heroMetrics.map(([value, en, cn]) => `
+          ${heroMetrics.filter(([value]) => value != null).map(([value, en, cn]) => `
             <div class="metric-block">
               <span class="metric-figure">${value}</span>
               <span class="metric-label">${zh ? cn : en}</span>

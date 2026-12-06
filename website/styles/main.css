@@ -2071,6 +2071,7 @@ html[lang="zh"] .h-hero { letter-spacing: -.03em; line-height: 1.18; }
 .hero-video { display: block; width: 100%; height: auto; background: var(--stage); }
 .hero-media-caption { flex-wrap: wrap; }
 .hero-media-sub { overflow-wrap: anywhere; }
+body[data-inline-viewer] .floating-cta { display: none; }
 .exp-card-visual { margin: 0; }
 .exp-card-visual img { display: block; width: 100%; height: auto; }
 .exp-card-visual figcaption { padding: 8px 10px; background: var(--stage); color: var(--stage-ink); font: .72rem var(--font-mono); }

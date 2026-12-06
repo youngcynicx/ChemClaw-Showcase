@@ -348,6 +348,7 @@ function renderApp() {
   state.lang = lang;
   document.documentElement.lang = lang;
   document.body.dataset.section = section || 'home';
+  document.body.toggleAttribute('data-inline-viewer', !!sub && ['experiments', 'evidence'].includes(section));
   closeRunModal();
 
   document.getElementById('mobile-drawer')?.classList.remove('open');

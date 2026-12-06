@@ -28,6 +28,7 @@
       "verification_status": "verified",
       "samples_archived": 40,
       "events_count": 3019,
+      "handoffs_verified": 2,
       "applied_trajectories": 926,
       "audited_trajectories": 926,
       "tips_used": 107,
