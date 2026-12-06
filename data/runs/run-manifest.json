@@ -247,12 +247,12 @@
       "version": "v0.4.1",
       "experiment": "zif8_synthesis",
       "title": {
-        "en": "ZIF-8 · 68 mm tool regression",
-        "zh": "ZIF-8 · 68 mm 工具回归"
+        "en": "ZIF-8 · full standalone 68 mm run",
+        "zh": "ZIF-8 · 68 mm 独立完整运行"
       },
       "notes": {
-        "en": "Standalone full simulation with the final tool. A matching video is unavailable.",
-        "zh": "使用最终工具的完整独立仿真。暂无同次运行录像。"
+        "en": "Accepted full Grid run with the final 68 mm tool. The main camera uses the c01 reference framing.",
+        "zh": "采用最终 68 mm 工具且已验收的 Grid 完整运行。主视角沿用 c01 参考机位。"
       },
       "layout": "grid",
       "layout_label": {
@@ -273,16 +273,27 @@
       "report": "data/runs/artifacts/ZIF8-A4FC2B49D6794B18/report.json",
       "events": "data/runs/artifacts/ZIF8-A4FC2B49D6794B18/events.public.jsonl",
       "audit": "data/runs/artifacts/ZIF8-A4FC2B49D6794B18/audit-summary.json",
-      "media": {},
-      "timeline": null,
-      "timeline_verified": false,
+      "media": {
+        "overview": "ZIF8-A4FC2B49D6794B18-c01-reference-r1-overview",
+        "overhead": "ZIF8-A4FC2B49D6794B18-c01-reference-r1-overhead",
+        "web": "ZIF8-A4FC2B49D6794B18-c01-reference-r1-web"
+      },
+      "timeline": "data/runs/artifacts/ZIF8-A4FC2B49D6794B18/c01-reference-r1/timeline.public.json",
+      "timeline_verified": true,
       "acceptance": "data/runs/artifacts/v041-acceptance.json",
       "source": {
         "archive": "ChemClaw_Harness_v0.4.1_Final_Tool_Gate.zip",
         "entry": "ChemClaw_Harness_v0.4.1/evidence/long-tip-final/full-zif8/runs/ZIF8-A4FC2B49D6794B18/"
       },
       "samples": "data/runs/artifacts/ZIF8-A4FC2B49D6794B18/samples.csv",
-      "inventory": "data/runs/artifacts/ZIF8-A4FC2B49D6794B18/inventory.csv"
+      "inventory": "data/runs/artifacts/ZIF8-A4FC2B49D6794B18/inventory.csv",
+      "media_history": [],
+      "render_id": "c01-reference-r1",
+      "timeline_csv": "data/runs/artifacts/ZIF8-A4FC2B49D6794B18/c01-reference-r1/timeline.public.csv",
+      "timeline_original": "data/runs/artifacts/ZIF8-A4FC2B49D6794B18/c01-reference-r1/timeline-sync.public.json",
+      "video_index": "data/runs/artifacts/ZIF8-A4FC2B49D6794B18/c01-reference-r1/video-index.public.json",
+      "web_capture_index": "data/runs/artifacts/ZIF8-A4FC2B49D6794B18/c01-reference-r1/web-index.public.json",
+      "recording_report": "data/runs/artifacts/ZIF8-A4FC2B49D6794B18/c01-reference-r1/recording-report.json"
     },
     {
       "run_id": "CAM-3C1FF458080742C1",

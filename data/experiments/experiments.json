@@ -20,7 +20,7 @@
         "en": "A full metal–organic framework workflow covering reagent preparation, timed aging, sampling and sample lineage across workcell layouts.",
         "zh": "涵盖试剂配制、定时老化、取样和样品谱系的完整金属有机框架流程，已在多种工作台布局下验证。"
       },
-      "primaryRunId": "ZIF8-41E9D10F43994798",
+      "primaryRunId": "ZIF8-A4FC2B49D6794B18",
       "metrics": [
         {
           "value": 18,
@@ -30,14 +30,14 @@
           }
         },
         {
-          "value": "298/298",
+          "value": "308/308",
           "label": {
             "en": "Applied trajectories audited",
             "zh": "已审计应用轨迹"
           }
         },
         {
-          "value": "956",
+          "value": "1,042",
           "label": {
             "en": "Recorded events",
             "zh": "记录事件"
@@ -46,32 +46,32 @@
       ],
       "chapters": {
         "context": {
-          "en": "The featured recording follows the complete first member of the v0.4.1 cross-material campaign. Earlier work tested Grid, Services and Split layouts.",
-          "zh": "主推录像覆盖 v0.4.1 跨材料 Campaign 的完整首段。早期研究验证了 Grid、Services 和 Split 布局。"
+          "en": "This recording follows an independent v0.4.1 experiment on the Grid layout using the final 68 mm tool.",
+          "zh": "本录像展示最终 68 mm 工具在 Grid 布局中的 v0.4.1 独立完整实验。"
         },
         "protocol": {
           "en": "The full protocol includes three working-stock preparations, nine reactions and nine characterization preparations. The scheduler tracks aging constraints for individual samples.",
           "zh": "完整协议包含三组工作液、九组反应及九组表征制备。调度器跟踪各样品的老化约束。"
         },
         "reconstruction": {
-          "en": "The Grid anchor committed five layout changes. The Split layout required six after a blocked dock forced an alternate sequence.",
-          "zh": "Grid 锚点运行完成五次布局重构。Split 布局因一个 Dock 被占用而采用替代顺序，总计完成六次重构。"
+          "en": "The Grid run committed five layout changes. Earlier runs documented the Services and Split layouts.",
+          "zh": "本次 Grid 运行提交了五次布局变更。Services 和 Split 布局见历史运行资料。"
         },
         "execution": {
-          "en": "The featured ZIF-8 member committed 313 protocol steps, then handed the read-back workcell to Stöber.",
-          "zh": "主推 ZIF-8 成员提交了 313 个协议步骤，随后将完成状态读回的工作台交接给 Stöber。"
+          "en": "The standalone run committed all 321 protocol steps with B2 scheduling.",
+          "zh": "独立运行使用 B2 调度，提交了全部 321 个协议步骤。"
         },
         "motion": {
-          "en": "All 298 applied trajectories in the featured member passed audit.",
-          "zh": "主推成员的 298 条应用轨迹全部通过审计。"
+          "en": "All 308 applied trajectories passed audit. Both camera tracks follow the same recorded readbacks.",
+          "zh": "308 段应用轨迹全部通过审计。全景与俯视两路均回放同一运行的实际读回。"
         },
         "workbench": {
-          "en": "Open Web Feedback for committed program state, reagent pools, and reaction clocks synchronized to both camera tracks.",
-          "zh": "选择工作台反馈，可查看与两路相机同步的程序状态、试剂池和反应时钟。"
+          "en": "Open Web Feedback for the running state, sample records and event clock synchronized to both cameras.",
+          "zh": "打开工作台反馈，可查看与两路相机同步的程序状态、样品记录和事件时钟。"
         },
         "results": {
-          "en": "The featured member ended at event 956, with 18 samples archived and the liquid ledger reconciled.",
-          "zh": "主推成员结束于第 956 条事件，归档 18 支样品，液体账目通过复核。"
+          "en": "The run ended at event 1,042 with 18 archived samples and a reconciled liquid ledger.",
+          "zh": "运行结束于第 1,042 条事件，归档 18 支样品，液体账目通过复核。"
         },
         "limitations": {
           "en": "The archive validates simulated protocol state, sample accounting and motion. Physical yields, composition, particle size and unattended hardware execution remain unmeasured in this archive.",
@@ -84,7 +84,7 @@
             "en": "Layout ID",
             "zh": "布局标识"
           },
-          "v": "shared_v041"
+          "v": "grid"
         },
         {
           "k": {
@@ -103,11 +103,11 @@
       ],
       "related": [
         {
+          "href": "/evidence/ZIF8-41E9D10F43994798",
           "label": {
-            "en": "Final-tool ZIF-8 regression",
-            "zh": "最终工具 ZIF-8 回归"
-          },
-          "href": "/evidence/ZIF8-A4FC2B49D6794B18"
+            "en": "ZIF-8 stage of the cross-material campaign",
+            "zh": "跨材料 Campaign 的 ZIF-8 首段"
+          }
         },
         {
           "label": {

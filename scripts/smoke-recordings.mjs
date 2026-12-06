@@ -5,11 +5,6 @@ import { resolve } from 'node:path';
 const [baseArg, playwrightPath] = process.argv.slice(2);
 const base = new URL(baseArg);
 const { chromium } = createRequire(import.meta.url)(resolve(playwrightPath));
-const entries = [
-  ['cross-material', 'CAM-AA4C4CCE39AC4AD3', 957],
-  ['stober', 'SIM-E6C6F0DA684F4BE4', 870],
-  ['zif8', 'ZIF8-41E9D10F43994798', 956],
-];
 
 async function json(path) {
   const response = await fetch(new URL(path, base), { cache: 'no-store' });
@@ -17,11 +12,17 @@ async function json(path) {
   return response.json();
 }
 
-const [runs, media, routes] = await Promise.all([
+const [runs, media, routes, experimentData] = await Promise.all([
   json('data/runs/run-manifest.json'), json('data/media/media-manifest.json'), json('data/routes.json'),
+  json('data/experiments/experiments.json'),
 ]);
 const index = new Map(runs.runs.map(run => [run.run_id, run]));
-assert(runs.hero_asset_id.includes('workbench-en-r1'));
+const entries = ['cross-material', 'stober', 'zif8'].map(slug => {
+  const experiment = experimentData.experiments.find(entry => entry.slug === slug);
+  assert(experiment, slug);
+  return [slug, experiment.primaryRunId];
+});
+assert(media.assets.some(asset => asset.asset_id === runs.hero_asset_id && asset.asset_status === 'current'));
 for (const asset of new Map(media.assets.map(asset => [asset.src, asset])).values()) {
   const response = await fetch(new URL(asset.src, base), { headers: { Range: 'bytes=0-1023' } });
   assert.equal(response.status, 206, asset.src);
@@ -49,10 +50,11 @@ try {
     await page.waitForFunction(() => document.querySelector('.hero-video').currentTime > 0.2);
     await page.locator('[data-switch-lang="' + (lang === 'zh' ? 'en' : 'zh') + '"]').click();
     await page.waitForURL('**/' + (lang === 'zh' ? 'en' : 'zh') + '/');
-    for (const [experiment, id, event] of entries) {
+    for (const [experiment, id] of entries) {
       const run = index.get(id);
-      assert.equal(run.render_id, 'workbench-en-r1');
+      assert(run.recording_report && run.timeline_verified);
       await go(lang + '/experiments/' + experiment + '/');
+      const event = Math.floor(run.events_count / 2);
       const mapping = (await json(run.timeline)).events[event - 1];
       await go(lang + '/evidence/' + id + '/');
       const launch = page.locator('[data-inline-run="' + id + '"]');

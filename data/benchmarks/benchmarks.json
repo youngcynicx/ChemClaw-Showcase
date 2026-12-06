@@ -126,6 +126,13 @@
       "events_count": 956,
       "timeline": "data/runs/artifacts/ZIF8-41E9D10F43994798/workbench-en-r1/timeline.public.json",
       "recording_report": "data/runs/artifacts/ZIF8-41E9D10F43994798/workbench-en-r1/recording-report.json"
+    },
+    {
+      "run_id": "ZIF8-A4FC2B49D6794B18",
+      "render_id": "c01-reference-r1",
+      "events_count": 1042,
+      "timeline": "data/runs/artifacts/ZIF8-A4FC2B49D6794B18/c01-reference-r1/timeline.public.json",
+      "recording_report": "data/runs/artifacts/ZIF8-A4FC2B49D6794B18/c01-reference-r1/recording-report.json"
     }
   ]
 }
