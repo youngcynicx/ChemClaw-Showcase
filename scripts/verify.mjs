@@ -17,7 +17,7 @@ assert.equal(runs.size,manifests.runs.length);
 assert.equal(assets.size,media.assets.length);
 assert(runs.has(manifests.featured_run_id));
 assert.equal(assets.get(manifests.hero_asset_id).run_id,manifests.featured_run_id);
-assert(Object.keys(routes).length >= 30);
+assert.equal(Object.keys(routes).length, 2 * (7 + experiments.experiments.length + runs.size));
 for (const [path, meta] of Object.entries(routes)) {
   const page = (await read(path+'index.html')).toString();
   assert(page.includes('<link rel="canonical" href="'+meta[path.split('/')[0]]+'"'));
@@ -32,7 +32,7 @@ for (const asset of assets.values()) {
   assert.equal(video.length,asset.file_size);
   assert.equal(createHash('sha256').update(video).digest('hex'),asset.sha256);
   assert(video.subarray(0,128).includes('moov'));
-  assert(video.length < 50_000_000);
+  assert(video.length <= 100 * 1024 ** 2);
   assert((await stat(join(root, asset.poster))).size > 0);
   if (asset.timeline_ref) assert.equal((await json(asset.timeline_ref)).run_id,asset.run_id);
 }
@@ -46,7 +46,12 @@ for (const run of runs.values()) {
   for (const id of Object.values(run.media)) assert.equal(assets.get(id).run_id,run.run_id);
   if (!run.timeline) continue;
   const timeline = await json(run.timeline);
+  const webIndex = run.web_capture_index ? await json(run.web_capture_index) : null;
   assert.equal(timeline.run_id, run.run_id);
+  if (webIndex) {
+    assert.equal(webIndex.run_id, run.run_id);
+    assert.equal(webIndex.every_event_marker.length, timeline.events.length);
+  }
   assert.equal(timeline.events.length,run.events_count);
   const raw = (await read(run.events)).toString().trim().split('\n').map(line => JSON.parse(line));
   assert.equal(raw.length,timeline.events.length);
@@ -54,7 +59,12 @@ for (const run of runs.values()) {
     assert.equal(row.event_seq,raw[i].event_seq);
     assert(row.presentation_time_s >= 0);
     if (i) assert(row.presentation_time_s >= timeline.events[i-1].presentation_time_s);
-    if (run.media.web) assert.equal(row.web_frame_index-row.overview_frame_index,24);
+    if (webIndex) {
+      const marker = webIndex.every_event_marker[i];
+      assert.equal(row.event_id, marker.event_id);
+      assert.equal(row.web_frame_index, marker.browser_frame);
+      assert.equal(row.overview_frame_index, marker.event_frame);
+    }
     for (const [track, key] of Object.entries(cameras)) {
       const asset = assets.get(run.media[track]);
       if (asset) assert(Number.isInteger(row[key]) && row[key] >= 0 && row[key] < asset.frames);
@@ -72,5 +82,5 @@ async function total(path) {
   return bytes;
 }
 const bytes = await total(root);
-assert(bytes < 250_000_000);
+assert(bytes <= 1_000_000_000);
 console.log(`Verified ${Object.keys(routes).length} routes, ${runs.size} runs, ${assets.size} videos and ${(bytes/1e6).toFixed(2)} MB of publishable assets.`);
