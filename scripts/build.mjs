@@ -48,11 +48,12 @@ const sections = [
 const escape = value => String(value).replaceAll('&','&amp;').replaceAll('"','&quot;').replaceAll('<','&lt;').replaceAll('>','&gt;');
 const pathFor = (lang, slug) => slug ? `${lang}/${slug}/` : `${lang}/`;
 const canonical = (lang, slug) => new URL(pathFor(lang, slug), deployRoot).href;
-const image = new URL(data.assets.get(runData.hero_asset_id).poster, deployRoot).href;
 const publicPages = {};
 
 function render(lang, entry, depth, useDeployBase = false) {
   const { slug, title, desc } = entry;
+  const poster = data.assets.get(slug ? research.archive_poster_asset_id : runData.hero_asset_id).poster;
+  const image = new URL(poster, deployRoot).href;
   const pageTitle = slug ? `${title[lang]} | ChemClaw` : title[lang];
   const description = desc[lang];
   const prefix = useDeployBase ? deployRoot.pathname : '../'.repeat(depth) || './';

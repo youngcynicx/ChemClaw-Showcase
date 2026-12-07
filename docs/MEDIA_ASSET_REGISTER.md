@@ -10,7 +10,7 @@ All full tracks decoded end-to-end and were checked for per-frame presentation t
 | Stöber | `SIM-E6C6F0DA684F4BE4` | `c01-console-r2` | 6,637 | 6,661 | 1,742 |
 | Cross-Material | `CAM-AA4C4CCE39AC4AD3` | `c01-console-r2` | 11,735 | 11,759 | 3,019 |
 
-The main tracks use `Cam_Product_65mm` at 1088 × 782 and 24 fps. The homepage excerpt comes from the Cross-Material main track. The three experiment covers come from their respective main tracks. All three releases reuse the exact c01 camera files and synchronize the new English console capture at 1280 × 800 with 24 frames of Web lead-in.
+The main tracks use `Cam_Product_65mm` at 1088 × 782 and 24 fps. The homepage excerpt covers 02:31–02:51 of the Cross-Material main track. The three experiment covers come from their respective main tracks. All three releases reuse the exact c01 camera files and synchronize the new English console capture at 1280 × 800 with 24 frames of Web lead-in.
 
 ## Original archive exports
 

@@ -1,5 +1,6 @@
 {
   "showcase_version": "v1.1",
+  "archive_poster_asset_id": "hero-cross-material-c01-reference-r1",
   "spatial": {
     "source_archive": "ChemClaw_Harness_v0.4.1_Final_Tool_Gate.zip",
     "source_entry": "ChemClaw_Harness_v0.4.1/mjcf/shared_v041/workcell.xml",

@@ -870,10 +870,42 @@
         44
       ],
       "timeline_ref": null,
-      "asset_status": "current",
+      "asset_status": "historical",
       "replaces_asset_id": "hero-cross-material-workbench-en-r1",
       "duration": 20.0,
       "file_size": 1148357,
+      "fps": 24,
+      "resolution": [
+        1088,
+        782
+      ],
+      "frames": 480,
+      "codec": "h264",
+      "pixel_format": "yuv420p",
+      "pts_start_s": 0.0,
+      "audio": false,
+      "full_decode": true
+    },
+    {
+      "asset_id": "hero-cross-material-c01-reference-r1-151s",
+      "run_id": "CAM-AA4C4CCE39AC4AD3",
+      "version": "v0.4.1",
+      "render_id": "c01-reference-r1",
+      "media_type": "video/mp4",
+      "camera": "overview",
+      "src": "public/media/hero-cross-material-c01-reference-r1-151s.mp4",
+      "poster": "public/posters/hero-cross-material-c01-reference-r1-151s.webp",
+      "sha256": "36be5b53e4343723fe2f186e97ef0b582441b7dce671fc444b72377c792803be",
+      "source_asset_id": "CAM-AA4C4CCE39AC4AD3-c01-console-r2-overview",
+      "source_interval_s": [
+        151,
+        171
+      ],
+      "timeline_ref": null,
+      "asset_status": "current",
+      "replaces_asset_id": "hero-cross-material-c01-reference-r1",
+      "duration": 20.0,
+      "file_size": 1340399,
       "fps": 24,
       "resolution": [
         1088,

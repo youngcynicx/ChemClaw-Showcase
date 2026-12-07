@@ -76,7 +76,7 @@ export function physicalFoundations(data, lang) {
   const zh = lang === 'zh';
   const t = (en, cn) => zh ? cn : en;
   const copy = data.copy.platform[lang].physical;
-  const asset = data.assets.get(data.runs.hero_asset_id);
+  const asset = data.assets.get(data.research.archive_poster_asset_id);
   return `<section id="physical-foundations" class="physical-section">
     <span class="eyebrow eyebrow-blue">${copy.eyebrow}</span>
     <h2 class="h-section">${copy.title}</h2>

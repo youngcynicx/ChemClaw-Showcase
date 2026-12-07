@@ -11,7 +11,7 @@
           "Watch run replay"
         ],
         "filmTitle": "Two arms. One reconfigurable bench.",
-        "filmDesc": "Two Franka arms reposition over modular racks and work zones during the opening ZIF-8 stage of the simulated cross-material run.",
+        "filmDesc": "The dual-arm workcell repositions modules and prepares reagents during the Stöber SiO₂ stage of the simulated cross-material run.",
         "filmBadge": "MuJoCo · 20 s",
         "scopeLabel": "Platform scope in simulation",
         "outcomes": [
@@ -203,7 +203,7 @@
           "观看运行回放"
         ],
         "filmTitle": "双臂协同，共用可重构工作台",
-        "filmDesc": "仿真跨材料运行的开篇 ZIF-8 阶段，两台 Franka 机械臂在模块架与操作区之间重新定位。",
+        "filmDesc": "跨材料仿真的 Stöber SiO₂ 阶段，双臂重排台面模块并进行移液配制。",
         "filmBadge": "MuJoCo · 20 s",
         "scopeLabel": "仿真验证覆盖范围",
         "outcomes": [
