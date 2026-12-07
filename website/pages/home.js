@@ -1,6 +1,7 @@
 import { assetUrl } from '../js/paths.js';
 import { architecture, homeSections } from '../components/research.js';
 import { renderVisionFixedSVG, renderVisionReconfigSVG } from '../components/diagrams.js';
+import { renderInquiry } from '../components/inquiry.js';
 import { renderExperimentPoster } from './experiments.js';
 
 export function renderHomePage({ lang, data }) {
@@ -95,5 +96,6 @@ export function renderHomePage({ lang, data }) {
         <a class="link-editorial" href="/${lang}/platform#physical-foundations" data-link>${t('Physical prototype and digital twin', '实机原型与数字孪生')} →</a>
         <a class="link-editorial" href="${data.project.links.github}">GitHub ↗</a></div>
     </div></section>
+    ${renderInquiry(lang)}
   ` };
 }

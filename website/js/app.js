@@ -1,7 +1,10 @@
 import { readJson } from './paths.js';
+import { mountInquiry } from '../components/inquiry.js';
 
 const zh = document.documentElement.lang === 'zh';
 const text = (en, cn) => zh ? cn : en;
+const inquiryForm = document.querySelector('[data-inquiry-form]');
+if (inquiryForm) mountInquiry(inquiryForm, zh ? 'zh' : 'en');
 const dialog = document.getElementById('run-modal');
 const dialogBody = document.getElementById('run-modal-body');
 let cleanupModal;
