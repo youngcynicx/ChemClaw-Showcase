@@ -7,6 +7,9 @@ const inquiryForm = document.querySelector('[data-inquiry-form]');
 if (inquiryForm) mountInquiry(inquiryForm, zh ? 'zh' : 'en');
 const dialog = document.getElementById('run-modal');
 const dialogBody = document.getElementById('run-modal-body');
+const appUrl = new URL(import.meta.url);
+const replayModuleUrl = new URL('../components/runViewer.js', appUrl);
+replayModuleUrl.search = appUrl.search;
 let cleanupModal;
 let dialogTrigger;
 let modalGeneration = 0;
@@ -14,7 +17,7 @@ let replayData;
 
 function loadReplay() {
   replayData ??= Promise.all([
-    import('../components/runViewer.js'),
+    import(replayModuleUrl.href),
     readJson('data/runs/run-manifest.json'), readJson('data/media/media-manifest.json')
   ]).then(([module, runs, media]) => ({
     mount: module.mountRunViewer,

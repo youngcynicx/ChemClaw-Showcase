@@ -53,6 +53,16 @@ try {
     await page.locator('.hero-video').evaluate(video => video.play());
     await page.waitForFunction(() => document.querySelector('.hero-video').currentTime > 0.2);
     assert.deepEqual(await page.locator('.hero-video').evaluate(video => [video.videoWidth, video.videoHeight]), hero.resolution);
+    const appUrl = new URL(await page.locator('script[type="module"]').evaluate(script => script.src));
+    const appVersion = appUrl.searchParams.get('v');
+    assert.match(appVersion ?? '', /^[a-f0-9]{12}$/);
+    const [replayResponse] = await Promise.all([
+      page.waitForResponse(response => new URL(response.url()).pathname.endsWith('/components/runViewer.js')),
+      page.locator(`[data-open-run="${runs.featured_run_id}"]`).first().click()
+    ]);
+    assert.equal(new URL(replayResponse.url()).searchParams.get('v'), appVersion);
+    await page.locator('#run-modal [data-mode=multi][aria-pressed=true]').waitFor();
+    await page.locator('#run-modal-close').click();
     await page.locator('[data-switch-lang="' + (lang === 'zh' ? 'en' : 'zh') + '"]').click();
     await page.waitForURL('**/' + (lang === 'zh' ? 'en' : 'zh') + '/');
     await go(lang + '/experiments/');

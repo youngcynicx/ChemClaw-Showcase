@@ -1,3 +1,4 @@
+import { createHash } from 'node:crypto';
 import { cp, mkdir, readFile, rm, writeFile } from 'node:fs/promises';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -16,11 +17,13 @@ const deployRoot = new URL(process.env.SITE_URL || 'https://youngcynicx.github.i
 deployRoot.pathname = deployRoot.pathname.replace(/\/+$/, '') + '/';
 const read = name => readFile(join(root, name), 'utf8');
 const json = async name => JSON.parse(await read(name));
-const [shell, project, experimentData, runData, media, research, benchmarks, versions, copy] = await Promise.all([
+const [shell, project, experimentData, runData, media, research, benchmarks, versions, copy, app, replay] = await Promise.all([
   read('index.html'), json('data/project.json'), json('data/experiments/experiments.json'),
   json('data/runs/run-manifest.json'), json('data/media/media-manifest.json'), json('data/showcase/research.json'),
-  json('data/benchmarks/benchmarks.json'), json('data/versions/versions.json'), json('data/showcase/copy.json')
+  json('data/benchmarks/benchmarks.json'), json('data/versions/versions.json'), json('data/showcase/copy.json'),
+  read('website/js/app.js'), read('website/components/runViewer.js')
 ]);
+const replayVersion = createHash('sha256').update(app).update(replay).digest('hex').slice(0, 12);
 const data = { project, experiments:experimentData, runs:runData, research, benchmarks, versions, copy,
   assets:new Map(media.assets.map(asset => [asset.asset_id,asset])) };
 const renderPages = {
@@ -87,6 +90,7 @@ function render(lang, entry, depth, useDeployBase = false) {
     .replace('<!--CONTENT-->', () => content)
     .replace('<!--FOOTER-->', () => layout.footer)
     .replace('<!--MODAL-->', () => layout.modal)
+    .replace('src="./website/js/app.js"', `src="./website/js/app.js?v=${replayVersion}"`)
     .replace(/(href|src|poster)="(?:\.\/|\/)(?!\/)([^"]+)"/g, (_, attribute, path) => {
       const [pathname, hash] = path.split('#', 2);
       const normalized = /^(en|zh)(\/|$)/.test(path) && !pathname.endsWith('/')
