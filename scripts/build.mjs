@@ -63,7 +63,7 @@ const sections = [
 const escape = value => String(value).replaceAll('&','&amp;').replaceAll('"','&quot;').replaceAll('<','&lt;').replaceAll('>','&gt;');
 const pathFor = (lang, slug) => slug ? `${lang}/${slug}/` : `${lang}/`;
 const canonical = (lang, slug) => new URL(pathFor(lang, slug), deployRoot).href;
-const image = new URL('public/posters/hero-cross-material.webp', deployRoot).href;
+const image = new URL(data.assets.get(runData.hero_asset_id).poster, deployRoot).href;
 const publicPages = {};
 
 function render(lang, entry, depth, useDeployBase = false) {

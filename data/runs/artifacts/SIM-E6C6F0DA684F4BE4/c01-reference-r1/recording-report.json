@@ -1,0 +1,105 @@
+{
+  "camera_provenance": {
+    "camera": "Cam_Product_65mm",
+    "forward": [
+      0.7990298867,
+      0.5312094688,
+      -0.2817228138
+    ],
+    "lens_mm": 65,
+    "method": "c01_reference_overview_and_archived_overhead",
+    "position_m": [
+      -2.3723413944,
+      -1.165389061,
+      0.9693065882
+    ],
+    "rasterizer": "MuJoCo OpenGL",
+    "recording_clock": "v0.4.1/long-tip-final-stober",
+    "sensor_width_mm": 36,
+    "shift": [
+      0.0308968406,
+      -0.0283104405
+    ],
+    "source_motion_count": 523,
+    "template": "ChemClaw-Product-Lighting.blend",
+    "up": [
+      0.2346075028,
+      0.1559713632,
+      0.9594958425
+    ],
+    "web_scope": "committed_workbench_replay"
+  },
+  "execution_complete": true,
+  "fps": 24,
+  "last_event_seq": 1742,
+  "render_id": "c01-reference-r1",
+  "run_id": "SIM-E6C6F0DA684F4BE4",
+  "schema": "chemclaw.web-integration.recording.v1",
+  "source_event_count": 1742,
+  "sync_end": {
+    "browser_frame": 6660,
+    "event_id": "SIM-E6C6F0DA684F4BE4/001742",
+    "presentation_frame": 6636
+  },
+  "sync_start": {
+    "browser_frame": 24,
+    "event_id": "SIM-E6C6F0DA684F4BE4/000001",
+    "presentation_frame": 0
+  },
+  "timeline_status": "verified",
+  "tracks": {
+    "overhead": {
+      "camera": "overhead",
+      "duration": 276.5416666666667,
+      "fps": 24,
+      "frame_count": 6637,
+      "full_decode": true,
+      "path": "overhead_clean.mp4",
+      "render_id": "c01-reference-r1",
+      "resolution": [
+        960,
+        600
+      ],
+      "run_id": "SIM-E6C6F0DA684F4BE4",
+      "sha256": "4bec2433c1c7d7a5131a741168a55d031f5bb50d1971ed40ea6a5a1b640e4cc5",
+      "source_event_count": 1742,
+      "timeline_status": "verified"
+    },
+    "overview": {
+      "camera": "overview",
+      "duration": 276.5416666666667,
+      "fps": 24,
+      "frame_count": 6637,
+      "full_decode": true,
+      "path": "overview_clean.mp4",
+      "render_id": "c01-reference-r1",
+      "resolution": [
+        1088,
+        782
+      ],
+      "run_id": "SIM-E6C6F0DA684F4BE4",
+      "sha256": "521d0adf1d41a28f734eac325f8a08a7d643e71166e54a9055051d87cb864e30",
+      "source_event_count": 1742,
+      "timeline_status": "verified"
+    },
+    "web": {
+      "camera": "web",
+      "duration": 277.5416666666667,
+      "fps": 24,
+      "frame_count": 6661,
+      "full_decode": true,
+      "path": "web_feedback.mp4",
+      "render_id": "c01-reference-r1",
+      "resolution": [
+        1280,
+        800
+      ],
+      "run_id": "SIM-E6C6F0DA684F4BE4",
+      "sha256": "3a8e132aa1ce4aee9759ac134fac1f518dc17f1dfda94a66eee65a5897db4e03",
+      "source_event_count": 1742,
+      "timeline_status": "verified"
+    }
+  },
+  "web_language": "en",
+  "web_offset_frames": 24
+}

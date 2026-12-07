@@ -6,13 +6,11 @@ export function renderExperimentPoster(data, experiment, lang) {
   const run = data.runs.runs.find(entry => entry.run_id === experiment.primaryRunId);
   const asset = data.assets.get(run.media.overview ?? run.media.overhead);
   if (!asset) return '';
-  const cleaned = experiment.slug === 'zif8' ? data.research.zif8_card : null;
   const label = lang === 'zh' ? 'MuJoCo 仿真画面' : 'MuJoCo simulation frame';
-  const caption = cleaned ? (lang === 'zh' ? '跨材料运行的 ZIF-8 阶段' : 'ZIF-8 stage of the cross-material campaign') : run.version;
   return `<figure class="exp-card-visual">
-    <img src="${assetUrl(cleaned?.src ?? asset.poster)}" width="960" height="600"
+    <img src="${assetUrl(asset.poster)}" width="${asset.resolution[0]}" height="${asset.resolution[1]}"
          alt="${label} · ${pick(experiment.category, lang)}" loading="lazy">
-    <figcaption>${label} · ${caption}${cleaned ? ` · <a href="/${lang}/evidence/${cleaned.run_id}" data-link>${cleaned.member_run_id}</a>` : ''}</figcaption>
+    <figcaption>${label} · ${run.version}</figcaption>
   </figure>`;
 }
 

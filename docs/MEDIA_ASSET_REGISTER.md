@@ -2,6 +2,18 @@
 
 All full tracks decoded end-to-end and were checked for per-frame presentation timestamps. Original files from the top-level asset drop are identical to the matching final archive entries. The source and web checksums, archive paths, posters and timeline references are machine-readable in the [media manifest](../data/media/media-manifest.json).
 
+## Current experiment recordings
+
+| Experiment | Run | Render | Camera frames | Web frames | Synchronized events |
+| --- | --- | --- | ---: | ---: | ---: |
+| ZIF-8 | `ZIF8-A4FC2B49D6794B18` | `c01-reference-r1` | 3,799 | 3,823 | 1,042 |
+| Stöber | `SIM-E6C6F0DA684F4BE4` | `c01-reference-r1` | 6,637 | 6,661 | 1,742 |
+| Cross-Material | `CAM-AA4C4CCE39AC4AD3` | `c01-reference-r1` | 11,735 | 11,759 | 3,019 |
+
+The main tracks use `Cam_Product_65mm` at 1088 × 782 and 24 fps. The homepage excerpt comes from the current Cross-Material main track. The three experiment covers come from their respective main tracks. The current Stöber and Cross-Material releases share the overhead and Web media files with their previous render sets.
+
+## Original archive exports
+
 | Run | Camera | Size (bytes) | Frame size | FPS | Frames | Duration (s) | Audio | Source SHA-256 |
 | --- | --- | ---: | --- | ---: | ---: | ---: | --- | --- |
 | CAM-AA4C4CCE39AC4AD3 | overview | 18,175,804 | 960×600 | 24 | 11,735 | 488.958 | none | `b2c154833a871acc990e2da30b1cf009cd9de161bccb82d10cc9d1684805ff08` |
@@ -22,7 +34,7 @@ Selected media total 121.06 MB. The staged site is approximately 135 MB. Video l
 
 | UI asset | Provenance | Scope |
 | --- | --- | --- |
-| `public/posters/showcase-v1.1/zif8-clean.webp` | CLEAN Overview of `CAM-AA4C4CCE39AC4AD3`, at 32.0 s, first member `ZIF8-41E9D10F43994798` | The figure names the CLEAN source. The layout-generalization replay continues to link to the historical Grid run, whose original video includes its HUD. |
+| `public/posters/showcase-v1.1/zif8-clean.webp` | CLEAN Overview of `CAM-AA4C4CCE39AC4AD3`, at 32.0 s, first member `ZIF8-41E9D10F43994798` | Historical ZIF-8 cover used before the standalone recording. |
 | `public/posters/showcase-v1.1/physical-prototype.webp` | Robot camera panel of `ChemClaw_Demo_v7_2x.mp4` at 5.5 s, cropped to remove the surrounding presentation frame | v0.1 physical prototype. [Public demonstration](https://youngcynicx.github.io/en/#chemclaw-demo). |
 
 The two v0.4.1 Web indexes bind the recorded Chinese presentation to the archived execution and corresponding camera frames. The source bundle contains no alternative same-run English capture. Its workbench presentation uses hard-coded Chinese interface labels and a capture command without a locale argument. The Showcase preserves the original videos and exposes an English field guide alongside those tracks.

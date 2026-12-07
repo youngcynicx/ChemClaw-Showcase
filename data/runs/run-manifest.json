@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "featured_run_id": "CAM-AA4C4CCE39AC4AD3",
-  "hero_asset_id": "hero-cross-material-workbench-en-r1",
+  "hero_asset_id": "hero-cross-material-c01-reference-r1",
   "runs": [
     {
       "run_id": "CAM-AA4C4CCE39AC4AD3",
@@ -46,17 +46,17 @@
         "data/runs/artifacts/ZIF8-11264C90DE7A46CD/inventory.csv"
       ],
       "media": {
-        "overview": "CAM-AA4C4CCE39AC4AD3-workbench-en-r1-overview",
-        "overhead": "CAM-AA4C4CCE39AC4AD3-workbench-en-r1-overhead",
-        "web": "CAM-AA4C4CCE39AC4AD3-workbench-en-r1-web"
+        "overview": "CAM-AA4C4CCE39AC4AD3-c01-reference-r1-overview",
+        "overhead": "CAM-AA4C4CCE39AC4AD3-c01-reference-r1-overhead",
+        "web": "CAM-AA4C4CCE39AC4AD3-c01-reference-r1-web"
       },
       "events": "data/runs/artifacts/CAM-AA4C4CCE39AC4AD3/events.public.jsonl",
-      "timeline": "data/runs/artifacts/CAM-AA4C4CCE39AC4AD3/workbench-en-r1/timeline.public.json",
+      "timeline": "data/runs/artifacts/CAM-AA4C4CCE39AC4AD3/c01-reference-r1/timeline.public.json",
       "timeline_verified": true,
-      "video_index": "data/runs/artifacts/CAM-AA4C4CCE39AC4AD3/workbench-en-r1/video-index.public.json",
-      "web_capture_index": "data/runs/artifacts/CAM-AA4C4CCE39AC4AD3/workbench-en-r1/web-index.public.json",
-      "timeline_csv": "data/runs/artifacts/CAM-AA4C4CCE39AC4AD3/workbench-en-r1/timeline.public.csv",
-      "timeline_original": "data/runs/artifacts/CAM-AA4C4CCE39AC4AD3/workbench-en-r1/timeline-sync.public.json",
+      "video_index": "data/runs/artifacts/CAM-AA4C4CCE39AC4AD3/c01-reference-r1/video-index.public.json",
+      "web_capture_index": "data/runs/artifacts/CAM-AA4C4CCE39AC4AD3/c01-reference-r1/web-index.public.json",
+      "timeline_csv": "data/runs/artifacts/CAM-AA4C4CCE39AC4AD3/c01-reference-r1/timeline.public.csv",
+      "timeline_original": "data/runs/artifacts/CAM-AA4C4CCE39AC4AD3/c01-reference-r1/timeline-sync.public.json",
       "acceptance": "data/runs/artifacts/v041-acceptance.json",
       "source": {
         "archive": "ChemClaw_Harness_v0.4.1_Final_Tool_Gate.zip",
@@ -71,10 +71,19 @@
             "web": "CAM-AA4C4CCE39AC4AD3-web"
           },
           "timeline": "data/runs/artifacts/CAM-AA4C4CCE39AC4AD3/timeline.public.json"
+        },
+        {
+          "render_id": "workbench-en-r1",
+          "media": {
+            "overview": "CAM-AA4C4CCE39AC4AD3-workbench-en-r1-overview",
+            "overhead": "CAM-AA4C4CCE39AC4AD3-workbench-en-r1-overhead",
+            "web": "CAM-AA4C4CCE39AC4AD3-workbench-en-r1-web"
+          },
+          "timeline": "data/runs/artifacts/CAM-AA4C4CCE39AC4AD3/workbench-en-r1/timeline.public.json"
         }
       ],
-      "render_id": "workbench-en-r1",
-      "recording_report": "data/runs/artifacts/CAM-AA4C4CCE39AC4AD3/workbench-en-r1/recording-report.json"
+      "render_id": "c01-reference-r1",
+      "recording_report": "data/runs/artifacts/CAM-AA4C4CCE39AC4AD3/c01-reference-r1/recording-report.json"
     },
     {
       "run_id": "SIM-E6C6F0DA684F4BE4",
@@ -110,17 +119,17 @@
       "samples": "data/runs/artifacts/SIM-E6C6F0DA684F4BE4/samples.csv",
       "inventory": "data/runs/artifacts/SIM-E6C6F0DA684F4BE4/inventory.csv",
       "media": {
-        "overview": "SIM-E6C6F0DA684F4BE4-workbench-en-r1-overview",
-        "overhead": "SIM-E6C6F0DA684F4BE4-workbench-en-r1-overhead",
-        "web": "SIM-E6C6F0DA684F4BE4-workbench-en-r1-web"
+        "overview": "SIM-E6C6F0DA684F4BE4-c01-reference-r1-overview",
+        "overhead": "SIM-E6C6F0DA684F4BE4-c01-reference-r1-overhead",
+        "web": "SIM-E6C6F0DA684F4BE4-c01-reference-r1-web"
       },
       "events": "data/runs/artifacts/SIM-E6C6F0DA684F4BE4/events.public.jsonl",
-      "timeline": "data/runs/artifacts/SIM-E6C6F0DA684F4BE4/workbench-en-r1/timeline.public.json",
+      "timeline": "data/runs/artifacts/SIM-E6C6F0DA684F4BE4/c01-reference-r1/timeline.public.json",
       "timeline_verified": true,
-      "video_index": "data/runs/artifacts/SIM-E6C6F0DA684F4BE4/workbench-en-r1/video-index.public.json",
-      "web_capture_index": "data/runs/artifacts/SIM-E6C6F0DA684F4BE4/workbench-en-r1/web-index.public.json",
-      "timeline_csv": "data/runs/artifacts/SIM-E6C6F0DA684F4BE4/workbench-en-r1/timeline.public.csv",
-      "timeline_original": "data/runs/artifacts/SIM-E6C6F0DA684F4BE4/workbench-en-r1/timeline-sync.public.json",
+      "video_index": "data/runs/artifacts/SIM-E6C6F0DA684F4BE4/c01-reference-r1/video-index.public.json",
+      "web_capture_index": "data/runs/artifacts/SIM-E6C6F0DA684F4BE4/c01-reference-r1/web-index.public.json",
+      "timeline_csv": "data/runs/artifacts/SIM-E6C6F0DA684F4BE4/c01-reference-r1/timeline.public.csv",
+      "timeline_original": "data/runs/artifacts/SIM-E6C6F0DA684F4BE4/c01-reference-r1/timeline-sync.public.json",
       "acceptance": "data/runs/artifacts/v041-acceptance.json",
       "source": {
         "archive": "ChemClaw_Harness_v0.4.1_Final_Tool_Gate.zip",
@@ -135,10 +144,19 @@
             "web": "SIM-E6C6F0DA684F4BE4-web"
           },
           "timeline": "data/runs/artifacts/SIM-E6C6F0DA684F4BE4/timeline.public.json"
+        },
+        {
+          "render_id": "workbench-en-r1",
+          "media": {
+            "overview": "SIM-E6C6F0DA684F4BE4-workbench-en-r1-overview",
+            "overhead": "SIM-E6C6F0DA684F4BE4-workbench-en-r1-overhead",
+            "web": "SIM-E6C6F0DA684F4BE4-workbench-en-r1-web"
+          },
+          "timeline": "data/runs/artifacts/SIM-E6C6F0DA684F4BE4/workbench-en-r1/timeline.public.json"
         }
       ],
-      "render_id": "workbench-en-r1",
-      "recording_report": "data/runs/artifacts/SIM-E6C6F0DA684F4BE4/workbench-en-r1/recording-report.json"
+      "render_id": "c01-reference-r1",
+      "recording_report": "data/runs/artifacts/SIM-E6C6F0DA684F4BE4/c01-reference-r1/recording-report.json"
     },
     {
       "run_id": "ZIF8-41E9D10F43994798",

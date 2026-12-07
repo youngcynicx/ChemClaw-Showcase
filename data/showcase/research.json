@@ -48,14 +48,6 @@
     ],
     "target_local_yaw_deg": 0.0
   },
-  "zif8_card": {
-    "src": "public/posters/showcase-v1.1/zif8-clean.webp",
-    "source": "public/media/CAM-AA4C4CCE39AC4AD3/overview_clean.mp4",
-    "time_s": 32,
-    "run_id": "CAM-AA4C4CCE39AC4AD3",
-    "member_run_id": "ZIF8-41E9D10F43994798",
-    "event_id": "CAM-AA4C4CCE39AC4AD3/000214"
-  },
   "physical": {
     "src": "public/posters/showcase-v1.1/physical-prototype.webp",
     "source": "ChemClaw_Demo_v7_2x.mp4",

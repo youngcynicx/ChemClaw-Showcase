@@ -89,9 +89,7 @@ html[lang="zh"] .research-hero h1 { letter-spacing: -.04em; line-height: 1.16; f
 .research-cases { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: clamp(12px,2vw,23px); }
 .research-case { min-width: 0; border: 1px solid var(--rule); display: flex; flex-direction: column; background: #fcfdfa; }
 .exp-card-visual { display: block; min-height: auto; padding: 0; max-width: 100%; }
-.exp-card-visual img { width: 100%; aspect-ratio: 8/5; object-fit: cover; }
 .exp-card-visual figcaption { min-width: 0; line-height: 1.45; color: #e0e9f0; }
-.exp-card-visual figcaption a { color: #eef2ff; text-decoration: underline; overflow-wrap: anywhere; }
 .research-case-copy { padding: clamp(13px,2vw,20px); flex: 1; display: flex; flex-direction: column; }
 .research-case-copy .eyebrow { margin: 0 0 6px; }
 .research-case-copy h3 { margin: 0; font: 600 clamp(1.35rem,2.5vw,2rem)/1.12 var(--font-display); }

@@ -47,7 +47,7 @@ export function renderHomePage({ lang, data }) {
         </div>
         <figure class="research-film">
           <video class="hero-video" src="${assetUrl(hero.src)}" poster="${assetUrl(hero.poster)}" controls muted playsinline preload="none"
-            width="960" height="600" aria-label="${t('MuJoCo cross-material run excerpt','MuJoCo 跨材料运行片段')}" aria-describedby="hero-video-description"></video>
+            width="${hero.resolution[0]}" height="${hero.resolution[1]}" aria-label="${t('MuJoCo cross-material run excerpt','MuJoCo 跨材料运行片段')}" aria-describedby="hero-video-description"></video>
           <figcaption id="hero-video-description"><div><strong>${t('Two arms. One reconfigurable workcell.','双臂协同，共用可重构工作台')}</strong>
             <span>${t('Both arms reposition above racks and work zones during the first ZIF-8 stage.','ZIF-8 首阶段中，两台机械臂在模块架与操作区上方重新定位。')}</span></div>
             <span class="mono film-tag">MuJoCo / 20 s</span></figcaption>

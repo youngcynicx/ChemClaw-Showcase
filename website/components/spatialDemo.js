@@ -87,7 +87,7 @@ export function physicalFoundations(data, lang) {
           <p>${t('Dual-arm bench with vial racks and liquid-handling tooling. Frame from the published hardware demo.','双臂工作台配有瓶架与移液工具。画面取自已公开实机演示。')}</p>
           <a class="link-editorial" href="${data.project.links.demo[lang]}">${t('Watch the hardware demo','观看实机演示')} ↗</a></figcaption>
       </figure>
-      <figure><img src="${assetUrl(asset.poster)}" alt="${t('The v0.4.1 shared MuJoCo workcell with two FR3 arms and modular racks','v0.4.1 MuJoCo 共享工作台，配有双 FR3 与模块架')}" width="960" height="600" loading="lazy">
+      <figure><img src="${assetUrl(asset.poster)}" alt="${t('The v0.4.1 shared MuJoCo workcell with two FR3 arms and modular racks','v0.4.1 MuJoCo 共享工作台，配有双 FR3 与模块架')}" width="${asset.resolution[0]}" height="${asset.resolution[1]}" loading="lazy">
         <figcaption><strong>${t('Simulation-validated infrastructure · v0.4.1','仿真验证的基础设施 · v0.4.1')}</strong>
           <p>${t('The digital twin supports recorded reconfiguration, resource scheduling, dual-arm motion, and audited campaign execution.','数字孪生支持有记录的空间重构、资源调度、双臂运动与运行审计。')}</p>
           <a class="link-editorial" href="/${lang}/evidence/${data.runs.featured_run_id}" data-link>${t('Inspect simulation evidence','查看仿真证据')} →</a></figcaption>

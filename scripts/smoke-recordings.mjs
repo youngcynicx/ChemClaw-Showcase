@@ -17,12 +17,16 @@ const [runs, media, routes, experimentData] = await Promise.all([
   json('data/experiments/experiments.json'),
 ]);
 const index = new Map(runs.runs.map(run => [run.run_id, run]));
+const assets = new Map(media.assets.map(asset => [asset.asset_id, asset]));
 const entries = ['cross-material', 'stober', 'zif8'].map(slug => {
   const experiment = experimentData.experiments.find(entry => entry.slug === slug);
   assert(experiment, slug);
   return [slug, experiment.primaryRunId];
 });
-assert(media.assets.some(asset => asset.asset_id === runs.hero_asset_id && asset.asset_status === 'current'));
+const hero = assets.get(runs.hero_asset_id);
+assert.equal(hero.asset_status, 'current');
+assert.equal(hero.source_asset_id, index.get(runs.featured_run_id).media.overview);
+assert.equal(hero.render_id, 'c01-reference-r1');
 for (const asset of new Map(media.assets.map(asset => [asset.src, asset])).values()) {
   const response = await fetch(new URL(asset.src, base), { headers: { Range: 'bytes=0-1023' } });
   assert.equal(response.status, 206, asset.src);
@@ -48,11 +52,18 @@ try {
     await go(lang + '/');
     await page.locator('.hero-video').evaluate(video => video.play());
     await page.waitForFunction(() => document.querySelector('.hero-video').currentTime > 0.2);
+    assert.deepEqual(await page.locator('.hero-video').evaluate(video => [video.videoWidth, video.videoHeight]), hero.resolution);
     await page.locator('[data-switch-lang="' + (lang === 'zh' ? 'en' : 'zh') + '"]').click();
     await page.waitForURL('**/' + (lang === 'zh' ? 'en' : 'zh') + '/');
+    await go(lang + '/experiments/');
+    const posters = await page.locator('.exp-card-visual img').evaluateAll(images => images.map(image => image.src));
     for (const [experiment, id] of entries) {
       const run = index.get(id);
       assert(run.recording_report && run.timeline_verified);
+      assert.equal(run.render_id, 'c01-reference-r1');
+      const overview = assets.get(run.media.overview);
+      assert.deepEqual(overview.resolution, [1088, 782]);
+      assert(posters.some(poster => poster.endsWith('/' + overview.poster)), experiment);
       await go(lang + '/experiments/' + experiment + '/');
       const event = Math.floor(run.events_count / 2);
       const mapping = (await json(run.timeline)).events[event - 1];
@@ -75,7 +86,9 @@ try {
       assert(await page.locator('[data-pane=web] video').isVisible());
       const download = await page.request.get(new URL(run.recording_report, base).href);
       assert.equal(download.status(), 200);
-      assert.equal((await download.json()).run_id, id);
+      const report = await download.json();
+      assert.equal(report.run_id, id);
+      assert.equal(report.camera_provenance.camera, 'Cam_Product_65mm');
       assert.equal((await page.request.get(new URL(run.timeline_csv, base).href)).status(), 200);
     }
     assert.deepEqual(errors, []);
