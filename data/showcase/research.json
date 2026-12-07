@@ -51,6 +51,7 @@
   },
   "physical": {
     "src": "public/posters/showcase-v1.1/physical-prototype.webp",
+    "video_url": "https://youngcynicx.github.io/assets/chemclaw-demo.mp4",
     "source": "ChemClaw_Demo_v7_2x.mp4",
     "time_s": 5.5,
     "release": "v0.1"

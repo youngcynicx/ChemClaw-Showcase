@@ -83,7 +83,7 @@ export function physicalFoundations(data, lang) {
     <div class="foundation-pair">
       <figure><img src="${assetUrl(data.research.physical.src)}" alt="${t('Two robot arms over a modular bench in the v0.1 hardware demonstration','v0.1 实机演示的双臂机器人与模块化工作台')}" width="900" height="504" loading="lazy">
         <figcaption><strong>${copy.cards[0][0]}</strong><p>${copy.cards[0][1]}</p>
-          <a class="link-editorial" href="${data.project.links.demo[lang]}">${copy.cards[0][2]}</a></figcaption>
+          <a class="link-editorial" href="${data.research.physical.video_url}">${copy.cards[0][2]}</a></figcaption>
       </figure>
       <figure><img src="${assetUrl(asset.poster)}" alt="${t('The v0.4.1 shared MuJoCo workcell with two FR3 arms and modular racks','v0.4.1 MuJoCo 共享工作台，配有双 FR3 与模块架')}" width="${asset.resolution[0]}" height="${asset.resolution[1]}" loading="lazy">
         <figcaption><strong>${copy.cards[1][0]}</strong><p>${copy.cards[1][1]}</p>
