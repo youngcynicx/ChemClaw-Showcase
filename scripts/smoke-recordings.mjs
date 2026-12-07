@@ -70,8 +70,12 @@ try {
       await go(lang + '/evidence/' + id + '/');
       const launch = page.locator('[data-inline-run="' + id + '"]');
       if (await launch.count()) await launch.first().click();
-      await page.locator('[data-experience=research]').click();
-      await page.locator('[data-mode=multi]').click();
+      const research = page.locator('[data-experience=research]');
+      await research.waitFor();
+      assert.equal(await research.getAttribute('aria-pressed'), 'true');
+      assert.equal(await page.locator('[data-mode=multi]').getAttribute('aria-pressed'), 'true');
+      assert.deepEqual(await page.locator('[data-pane]:visible').evaluateAll(panes =>
+        panes.map(pane => pane.dataset.pane)), ['overview', 'overhead', 'web']);
       await page.locator('[data-event-query]').fill(mapping.event_id);
       await page.locator('[data-event-results] [data-row="' + (event - 1) + '"]').click();
       const wanted = [mapping.overview_frame_index, mapping.overhead_frame_index, mapping.web_frame_index].map(frame => frame / 24);

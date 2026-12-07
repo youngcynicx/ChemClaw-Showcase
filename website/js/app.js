@@ -56,7 +56,7 @@ async function openReplay(link, inline) {
     if (inline) target.replaceChildren();
     const cleanup = mount(target, run, zh ? 'zh' : 'en', assets);
     if (!inline) cleanupModal = cleanup;
-    else target.querySelector('[data-experience]')?.focus();
+    else target.querySelector('[data-experience][aria-pressed="true"]')?.focus();
   } catch {
     status.textContent = text('Run replay is temporarily unavailable. Use the archive link to access the files.',
       '运行回放暂不可用，可通过档案链接访问文件。');

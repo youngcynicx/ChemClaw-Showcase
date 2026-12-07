@@ -70,14 +70,14 @@ export function mountRunViewer(root, run, lang, assets) {
           <span class="mono">${run.version}</span><span data-copy-status role="status"></span>
         </div>
         <div class="archive-controls" role="group" aria-label="${tr('Viewer mode','回放模式')}">
-          <button class="btn" type="button" data-experience="presentation" aria-pressed="true">${tr('Presentation','演示模式')}</button>
-          <button class="btn" type="button" data-experience="research" aria-pressed="false">${tr('Research','研究模式')}</button>
+          <button class="btn" type="button" data-experience="presentation" aria-pressed="false">${tr('Presentation','演示模式')}</button>
+          <button class="btn" type="button" data-experience="research" aria-pressed="true">${tr('Research','研究模式')}</button>
         </div>
       </div>
-      <div class="archive-view-settings" data-view-settings hidden>
+      <div class="archive-view-settings" data-view-settings>
         ${available.length > 1 ? `<div class="archive-controls" role="group" aria-label="${tr('Playback layout','播放布局')}">
-          <button class="btn btn-outline" type="button" data-mode="single" aria-pressed="true">${tr('Single view','单视角')}</button>
-          <button class="btn btn-outline" type="button" data-mode="multi" aria-pressed="false">${tr('Multi-view','多视角')}</button>
+          <button class="btn btn-outline" type="button" data-mode="single" aria-pressed="false">${tr('Single view','单视角')}</button>
+          <button class="btn btn-outline" type="button" data-mode="multi" aria-pressed="true">${tr('Multi-view','多视角')}</button>
         </div>` : ''}
         <div class="archive-controls archive-tabs" role="group" aria-label="${tr('Camera or feedback','相机或反馈')}">
           ${tracks.map(track => `<button class="btn btn-outline" type="button" data-track="${track}" aria-pressed="false">${label[track]}</button>`).join('')}
@@ -116,7 +116,7 @@ export function mountRunViewer(root, run, lang, assets) {
   const status = find('[data-status]');
   const eventPanel = find('[data-event]');
   let active = available[0] || (run.events ? 'web' : 'overview');
-  let mode = 'single';
+  let mode = available.length > 1 ? 'multi' : 'single';
   let leader = active;
   let presentation = 0;
   let rows = [];
@@ -342,6 +342,7 @@ export function mountRunViewer(root, run, lang, assets) {
       find('[data-copy-status]').textContent = tr('ID selected. Press Ctrl+C to copy.','已选中编号。按 Ctrl+C 复制。');
     }
   });
+  navigator.setResearch(true);
   setLayout();
   raf = requestAnimationFrame(tick);
 
