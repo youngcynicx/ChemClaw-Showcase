@@ -84,6 +84,21 @@ for (const run of runs.values()) {
     assert.equal(webIndex.run_id, run.run_id);
     assert.equal(webIndex.every_event_marker.length, timeline.events.length);
   }
+  if (run.render_id === 'c01-console-r2') {
+    const report = await json(run.recording_report);
+    const prior = run.media_history.find(entry => entry.render_id === report.camera_provenance.source_render_id);
+    assert.equal(report.web_interface, 'console-r2');
+    assert.equal(webIndex.interface, report.web_interface);
+    assert.equal(prior.render_id, 'c01-reference-r1');
+    for (const track of ['overview', 'overhead']) {
+      const current = assets.get(run.media[track]);
+      const previous = assets.get(prior.media[track]);
+      assert.equal(current.sha256, previous.sha256);
+      assert.equal(current.src, previous.src);
+    }
+    assert.notEqual(assets.get(run.media.web).src, assets.get(prior.media.web).src);
+    assert.deepEqual(timeline.events, (await json(prior.timeline)).events);
+  }
   assert.equal(timeline.events.length,run.events_count);
   const raw = (await read(run.events)).toString().trim().split('\n').map(line => JSON.parse(line));
   assert.equal(raw.length,timeline.events.length);

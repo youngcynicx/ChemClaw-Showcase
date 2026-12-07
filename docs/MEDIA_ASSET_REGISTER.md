@@ -6,11 +6,11 @@ All full tracks decoded end-to-end and were checked for per-frame presentation t
 
 | Experiment | Run | Render | Camera frames | Web frames | Synchronized events |
 | --- | --- | --- | ---: | ---: | ---: |
-| ZIF-8 | `ZIF8-A4FC2B49D6794B18` | `c01-reference-r1` | 3,799 | 3,823 | 1,042 |
-| Stöber | `SIM-E6C6F0DA684F4BE4` | `c01-reference-r1` | 6,637 | 6,661 | 1,742 |
-| Cross-Material | `CAM-AA4C4CCE39AC4AD3` | `c01-reference-r1` | 11,735 | 11,759 | 3,019 |
+| ZIF-8 | `ZIF8-A4FC2B49D6794B18` | `c01-console-r2` | 3,799 | 3,823 | 1,042 |
+| Stöber | `SIM-E6C6F0DA684F4BE4` | `c01-console-r2` | 6,637 | 6,661 | 1,742 |
+| Cross-Material | `CAM-AA4C4CCE39AC4AD3` | `c01-console-r2` | 11,735 | 11,759 | 3,019 |
 
-The main tracks use `Cam_Product_65mm` at 1088 × 782 and 24 fps. The homepage excerpt comes from the current Cross-Material main track. The three experiment covers come from their respective main tracks. The current Stöber and Cross-Material releases share the overhead and Web media files with their previous render sets.
+The main tracks use `Cam_Product_65mm` at 1088 × 782 and 24 fps. The homepage excerpt comes from the Cross-Material main track. The three experiment covers come from their respective main tracks. All three releases reuse the exact c01 camera files and synchronize the new English console capture at 1280 × 800 with 24 frames of Web lead-in.
 
 ## Original archive exports
 

@@ -46,17 +46,17 @@
         "data/runs/artifacts/ZIF8-11264C90DE7A46CD/inventory.csv"
       ],
       "media": {
-        "overview": "CAM-AA4C4CCE39AC4AD3-c01-reference-r1-overview",
-        "overhead": "CAM-AA4C4CCE39AC4AD3-c01-reference-r1-overhead",
-        "web": "CAM-AA4C4CCE39AC4AD3-c01-reference-r1-web"
+        "overview": "CAM-AA4C4CCE39AC4AD3-c01-console-r2-overview",
+        "overhead": "CAM-AA4C4CCE39AC4AD3-c01-console-r2-overhead",
+        "web": "CAM-AA4C4CCE39AC4AD3-c01-console-r2-web"
       },
       "events": "data/runs/artifacts/CAM-AA4C4CCE39AC4AD3/events.public.jsonl",
-      "timeline": "data/runs/artifacts/CAM-AA4C4CCE39AC4AD3/c01-reference-r1/timeline.public.json",
+      "timeline": "data/runs/artifacts/CAM-AA4C4CCE39AC4AD3/c01-console-r2/timeline.public.json",
       "timeline_verified": true,
-      "video_index": "data/runs/artifacts/CAM-AA4C4CCE39AC4AD3/c01-reference-r1/video-index.public.json",
-      "web_capture_index": "data/runs/artifacts/CAM-AA4C4CCE39AC4AD3/c01-reference-r1/web-index.public.json",
-      "timeline_csv": "data/runs/artifacts/CAM-AA4C4CCE39AC4AD3/c01-reference-r1/timeline.public.csv",
-      "timeline_original": "data/runs/artifacts/CAM-AA4C4CCE39AC4AD3/c01-reference-r1/timeline-sync.public.json",
+      "video_index": "data/runs/artifacts/CAM-AA4C4CCE39AC4AD3/c01-console-r2/video-index.public.json",
+      "web_capture_index": "data/runs/artifacts/CAM-AA4C4CCE39AC4AD3/c01-console-r2/web-index.public.json",
+      "timeline_csv": "data/runs/artifacts/CAM-AA4C4CCE39AC4AD3/c01-console-r2/timeline.public.csv",
+      "timeline_original": "data/runs/artifacts/CAM-AA4C4CCE39AC4AD3/c01-console-r2/timeline-sync.public.json",
       "acceptance": "data/runs/artifacts/v041-acceptance.json",
       "source": {
         "archive": "ChemClaw_Harness_v0.4.1_Final_Tool_Gate.zip",
@@ -80,10 +80,19 @@
             "web": "CAM-AA4C4CCE39AC4AD3-workbench-en-r1-web"
           },
           "timeline": "data/runs/artifacts/CAM-AA4C4CCE39AC4AD3/workbench-en-r1/timeline.public.json"
+        },
+        {
+          "render_id": "c01-reference-r1",
+          "media": {
+            "overview": "CAM-AA4C4CCE39AC4AD3-c01-reference-r1-overview",
+            "overhead": "CAM-AA4C4CCE39AC4AD3-c01-reference-r1-overhead",
+            "web": "CAM-AA4C4CCE39AC4AD3-c01-reference-r1-web"
+          },
+          "timeline": "data/runs/artifacts/CAM-AA4C4CCE39AC4AD3/c01-reference-r1/timeline.public.json"
         }
       ],
-      "render_id": "c01-reference-r1",
-      "recording_report": "data/runs/artifacts/CAM-AA4C4CCE39AC4AD3/c01-reference-r1/recording-report.json"
+      "render_id": "c01-console-r2",
+      "recording_report": "data/runs/artifacts/CAM-AA4C4CCE39AC4AD3/c01-console-r2/recording-report.json"
     },
     {
       "run_id": "SIM-E6C6F0DA684F4BE4",
@@ -119,17 +128,17 @@
       "samples": "data/runs/artifacts/SIM-E6C6F0DA684F4BE4/samples.csv",
       "inventory": "data/runs/artifacts/SIM-E6C6F0DA684F4BE4/inventory.csv",
       "media": {
-        "overview": "SIM-E6C6F0DA684F4BE4-c01-reference-r1-overview",
-        "overhead": "SIM-E6C6F0DA684F4BE4-c01-reference-r1-overhead",
-        "web": "SIM-E6C6F0DA684F4BE4-c01-reference-r1-web"
+        "overview": "SIM-E6C6F0DA684F4BE4-c01-console-r2-overview",
+        "overhead": "SIM-E6C6F0DA684F4BE4-c01-console-r2-overhead",
+        "web": "SIM-E6C6F0DA684F4BE4-c01-console-r2-web"
       },
       "events": "data/runs/artifacts/SIM-E6C6F0DA684F4BE4/events.public.jsonl",
-      "timeline": "data/runs/artifacts/SIM-E6C6F0DA684F4BE4/c01-reference-r1/timeline.public.json",
+      "timeline": "data/runs/artifacts/SIM-E6C6F0DA684F4BE4/c01-console-r2/timeline.public.json",
       "timeline_verified": true,
-      "video_index": "data/runs/artifacts/SIM-E6C6F0DA684F4BE4/c01-reference-r1/video-index.public.json",
-      "web_capture_index": "data/runs/artifacts/SIM-E6C6F0DA684F4BE4/c01-reference-r1/web-index.public.json",
-      "timeline_csv": "data/runs/artifacts/SIM-E6C6F0DA684F4BE4/c01-reference-r1/timeline.public.csv",
-      "timeline_original": "data/runs/artifacts/SIM-E6C6F0DA684F4BE4/c01-reference-r1/timeline-sync.public.json",
+      "video_index": "data/runs/artifacts/SIM-E6C6F0DA684F4BE4/c01-console-r2/video-index.public.json",
+      "web_capture_index": "data/runs/artifacts/SIM-E6C6F0DA684F4BE4/c01-console-r2/web-index.public.json",
+      "timeline_csv": "data/runs/artifacts/SIM-E6C6F0DA684F4BE4/c01-console-r2/timeline.public.csv",
+      "timeline_original": "data/runs/artifacts/SIM-E6C6F0DA684F4BE4/c01-console-r2/timeline-sync.public.json",
       "acceptance": "data/runs/artifacts/v041-acceptance.json",
       "source": {
         "archive": "ChemClaw_Harness_v0.4.1_Final_Tool_Gate.zip",
@@ -153,10 +162,19 @@
             "web": "SIM-E6C6F0DA684F4BE4-workbench-en-r1-web"
           },
           "timeline": "data/runs/artifacts/SIM-E6C6F0DA684F4BE4/workbench-en-r1/timeline.public.json"
+        },
+        {
+          "render_id": "c01-reference-r1",
+          "media": {
+            "overview": "SIM-E6C6F0DA684F4BE4-c01-reference-r1-overview",
+            "overhead": "SIM-E6C6F0DA684F4BE4-c01-reference-r1-overhead",
+            "web": "SIM-E6C6F0DA684F4BE4-c01-reference-r1-web"
+          },
+          "timeline": "data/runs/artifacts/SIM-E6C6F0DA684F4BE4/c01-reference-r1/timeline.public.json"
         }
       ],
-      "render_id": "c01-reference-r1",
-      "recording_report": "data/runs/artifacts/SIM-E6C6F0DA684F4BE4/c01-reference-r1/recording-report.json"
+      "render_id": "c01-console-r2",
+      "recording_report": "data/runs/artifacts/SIM-E6C6F0DA684F4BE4/c01-console-r2/recording-report.json"
     },
     {
       "run_id": "ZIF8-41E9D10F43994798",
@@ -292,11 +310,11 @@
       "events": "data/runs/artifacts/ZIF8-A4FC2B49D6794B18/events.public.jsonl",
       "audit": "data/runs/artifacts/ZIF8-A4FC2B49D6794B18/audit-summary.json",
       "media": {
-        "overview": "ZIF8-A4FC2B49D6794B18-c01-reference-r1-overview",
-        "overhead": "ZIF8-A4FC2B49D6794B18-c01-reference-r1-overhead",
-        "web": "ZIF8-A4FC2B49D6794B18-c01-reference-r1-web"
+        "overview": "ZIF8-A4FC2B49D6794B18-c01-console-r2-overview",
+        "overhead": "ZIF8-A4FC2B49D6794B18-c01-console-r2-overhead",
+        "web": "ZIF8-A4FC2B49D6794B18-c01-console-r2-web"
       },
-      "timeline": "data/runs/artifacts/ZIF8-A4FC2B49D6794B18/c01-reference-r1/timeline.public.json",
+      "timeline": "data/runs/artifacts/ZIF8-A4FC2B49D6794B18/c01-console-r2/timeline.public.json",
       "timeline_verified": true,
       "acceptance": "data/runs/artifacts/v041-acceptance.json",
       "source": {
@@ -305,13 +323,23 @@
       },
       "samples": "data/runs/artifacts/ZIF8-A4FC2B49D6794B18/samples.csv",
       "inventory": "data/runs/artifacts/ZIF8-A4FC2B49D6794B18/inventory.csv",
-      "media_history": [],
-      "render_id": "c01-reference-r1",
-      "timeline_csv": "data/runs/artifacts/ZIF8-A4FC2B49D6794B18/c01-reference-r1/timeline.public.csv",
-      "timeline_original": "data/runs/artifacts/ZIF8-A4FC2B49D6794B18/c01-reference-r1/timeline-sync.public.json",
-      "video_index": "data/runs/artifacts/ZIF8-A4FC2B49D6794B18/c01-reference-r1/video-index.public.json",
-      "web_capture_index": "data/runs/artifacts/ZIF8-A4FC2B49D6794B18/c01-reference-r1/web-index.public.json",
-      "recording_report": "data/runs/artifacts/ZIF8-A4FC2B49D6794B18/c01-reference-r1/recording-report.json"
+      "media_history": [
+        {
+          "render_id": "c01-reference-r1",
+          "media": {
+            "overview": "ZIF8-A4FC2B49D6794B18-c01-reference-r1-overview",
+            "overhead": "ZIF8-A4FC2B49D6794B18-c01-reference-r1-overhead",
+            "web": "ZIF8-A4FC2B49D6794B18-c01-reference-r1-web"
+          },
+          "timeline": "data/runs/artifacts/ZIF8-A4FC2B49D6794B18/c01-reference-r1/timeline.public.json"
+        }
+      ],
+      "render_id": "c01-console-r2",
+      "timeline_csv": "data/runs/artifacts/ZIF8-A4FC2B49D6794B18/c01-console-r2/timeline.public.csv",
+      "timeline_original": "data/runs/artifacts/ZIF8-A4FC2B49D6794B18/c01-console-r2/timeline-sync.public.json",
+      "video_index": "data/runs/artifacts/ZIF8-A4FC2B49D6794B18/c01-console-r2/video-index.public.json",
+      "web_capture_index": "data/runs/artifacts/ZIF8-A4FC2B49D6794B18/c01-console-r2/web-index.public.json",
+      "recording_report": "data/runs/artifacts/ZIF8-A4FC2B49D6794B18/c01-console-r2/recording-report.json"
     },
     {
       "run_id": "CAM-3C1FF458080742C1",

@@ -1,0 +1,109 @@
+{
+  "camera_provenance": {
+    "camera": "Cam_Product_65mm",
+    "forward": [
+      0.7990298867,
+      0.5312094688,
+      -0.2817228138
+    ],
+    "lens_mm": 65,
+    "method": "c01_reference_overview_and_archived_overhead",
+    "position_m": [
+      -2.3723413944,
+      -1.165389061,
+      0.9693065882
+    ],
+    "rasterizer": "MuJoCo OpenGL",
+    "recording_clock": "committed_event_clock",
+    "sensor_width_mm": 36,
+    "shift": [
+      0.0308968406,
+      -0.0283104405
+    ],
+    "source_motion_count": 308,
+    "source_render_id": "c01-reference-r1",
+    "template": "ChemClaw-Product-Lighting.blend",
+    "up": [
+      0.2346075028,
+      0.1559713632,
+      0.9594958425
+    ],
+    "web_scope": "committed_workbench_replay"
+  },
+  "execution_complete": true,
+  "fps": 24,
+  "last_event_seq": 1042,
+  "render_id": "c01-console-r2",
+  "run_id": "ZIF8-A4FC2B49D6794B18",
+  "schema": "chemclaw.web-integration.recording.v1",
+  "source_event_count": 1042,
+  "sync_end": {
+    "browser_frame": 3822,
+    "event_id": "ZIF8-A4FC2B49D6794B18/001042",
+    "presentation_frame": 3798
+  },
+  "sync_start": {
+    "browser_frame": 24,
+    "event_id": "ZIF8-A4FC2B49D6794B18/000001",
+    "presentation_frame": 0
+  },
+  "timeline_status": "verified",
+  "tracks": {
+    "overhead": {
+      "camera": "overhead",
+      "duration": 158.29166666666666,
+      "fps": 24,
+      "frame_count": 3799,
+      "full_decode": true,
+      "path": "overhead_clean.mp4",
+      "render_id": "c01-console-r2",
+      "resolution": [
+        960,
+        600
+      ],
+      "run_id": "ZIF8-A4FC2B49D6794B18",
+      "sha256": "8a96203f345d6e22d27647930c6447185e166ecebad2000e8a314f95d1c782e1",
+      "source_event_count": 1042,
+      "source_sha256": "8a96203f345d6e22d27647930c6447185e166ecebad2000e8a314f95d1c782e1",
+      "timeline_status": "verified"
+    },
+    "overview": {
+      "camera": "overview",
+      "duration": 158.29166666666666,
+      "fps": 24,
+      "frame_count": 3799,
+      "full_decode": true,
+      "path": "overview_clean.mp4",
+      "render_id": "c01-console-r2",
+      "resolution": [
+        1088,
+        782
+      ],
+      "run_id": "ZIF8-A4FC2B49D6794B18",
+      "sha256": "2f8f01adfb46d1edaa4192b4a38c8f110dd3843ee0e13be44859a6fb5152c48b",
+      "source_event_count": 1042,
+      "source_sha256": "2f8f01adfb46d1edaa4192b4a38c8f110dd3843ee0e13be44859a6fb5152c48b",
+      "timeline_status": "verified"
+    },
+    "web": {
+      "camera": "web",
+      "duration": 159.29166666666666,
+      "fps": 24,
+      "frame_count": 3823,
+      "full_decode": true,
+      "path": "web_feedback.mp4",
+      "render_id": "c01-console-r2",
+      "resolution": [
+        1280,
+        800
+      ],
+      "run_id": "ZIF8-A4FC2B49D6794B18",
+      "sha256": "e00393cdeb6a54df77ea3ffb74d843f8b6acdc4e5c522b46cc376124b185e3c9",
+      "source_event_count": 1042,
+      "timeline_status": "verified"
+    }
+  },
+  "web_interface": "console-r2",
+  "web_language": "en",
+  "web_offset_frames": 24
+}

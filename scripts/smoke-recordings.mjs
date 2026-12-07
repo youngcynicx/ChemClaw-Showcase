@@ -60,7 +60,7 @@ try {
     for (const [experiment, id] of entries) {
       const run = index.get(id);
       assert(run.recording_report && run.timeline_verified);
-      assert.equal(run.render_id, 'c01-reference-r1');
+      assert.equal(run.render_id, 'c01-console-r2');
       const overview = assets.get(run.media.overview);
       assert.deepEqual(overview.resolution, [1088, 782]);
       assert(posters.some(poster => poster.endsWith('/' + overview.poster)), experiment);
@@ -89,6 +89,7 @@ try {
       const report = await download.json();
       assert.equal(report.run_id, id);
       assert.equal(report.camera_provenance.camera, 'Cam_Product_65mm');
+      assert.equal(report.web_interface, 'console-r2');
       assert.equal((await page.request.get(new URL(run.timeline_csv, base).href)).status(), 200);
     }
     assert.deepEqual(errors, []);

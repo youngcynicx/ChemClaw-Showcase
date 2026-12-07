@@ -21,7 +21,7 @@ Open http://127.0.0.1:4173/ChemClaw-Showcase/. The preview server serves MP4 byt
 
 ## Use the Run Viewer
 
-**Presentation** shows a single recording, verified run totals, and chapter jumps. **Research** adds camera selection, synchronized playback, search, event categories, sample filters, and per-run evidence links. Chapter buttons resolve to recorded event indices. English Web Feedback includes a field guide for the archived Chinese recording.
+**Presentation** shows a single recording, verified run totals, and chapter jumps. **Research** adds camera selection, synchronized playback, search, event categories, sample filters, and per-run evidence links. Chapter buttons resolve to recorded event indices. The featured runs use the English workbench console recording. Archived Chinese Web Feedback recordings include an English field guide.
 
 ## Update the archive
 
