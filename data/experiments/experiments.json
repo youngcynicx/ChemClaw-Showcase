@@ -9,16 +9,16 @@
         "zh": "仿真已核验"
       },
       "category": {
+        "en": "Layout generalization",
+        "zh": "跨布局泛化"
+      },
+      "title": {
         "en": "ZIF-8 Synthesis",
         "zh": "ZIF-8 合成"
       },
-      "title": {
-        "en": "Autonomous ZIF-8 Synthesis",
-        "zh": "自主 ZIF-8 金属有机框架合成"
-      },
       "summary": {
-        "en": "A full metal–organic framework workflow covering reagent preparation, timed aging, sampling and sample lineage across workcell layouts.",
-        "zh": "涵盖试剂配制、定时老化、取样和样品谱系的完整金属有机框架流程，已在多种工作台布局下验证。"
+        "en": "A complete liquid-handling workflow covering working-stock preparation, vial uncapping and capping, multi-ratio dispensing, individual timed waiting windows, and post-run dilution—executed from one unmodified protocol across Grid, Services, and Split layouts.",
+        "zh": "一套完整的液相实验操作流程：涵盖梯度母液配制、样品瓶开合盖、多配比分装、单瓶独立静置计时与分析前稀释；同一份未修改的协议在 Grid、Services 与 Split 三种工作台布局上均稳定执行。"
       },
       "primaryRunId": "ZIF8-A4FC2B49D6794B18",
       "metrics": [
@@ -46,36 +46,36 @@
       ],
       "chapters": {
         "context": {
-          "en": "This recording follows an independent v0.4.1 experiment on the Grid layout using the final 68 mm tool.",
-          "zh": "本录像展示最终 68 mm 工具在 Grid 布局中的 v0.4.1 独立完整实验。"
+          "en": "In conventional automation, changing how racks sit on a table forces a rewrite of robot routines. This study tests whether one semantic ZIF-8 workflow can execute across three distinct bench layouts (Grid, Services, and Split), anchored here by a standalone v0.4.1 run on the Grid topology.",
+          "zh": "在传统自动化实验室里，只要模块架的摆放方式改变，机器人程序就得推倒重来。本案例检验同一套语义化 ZIF-8 操作协议能否跨 Grid、Services 与 Split 三种不同台面布局运行，并以 v0.4.1 的 Grid 独立运行作为核心演示。"
         },
         "protocol": {
-          "en": "The full protocol includes three working-stock preparations, nine reactions and nine characterization preparations. The scheduler tracks aging constraints for individual samples.",
-          "zh": "完整协议包含三组工作液、九组反应及九组表征制备。调度器跟踪各样品的老化约束。"
+          "en": "ZIF-8 is a porous crystalline material formed by linking zinc ions with organic molecules. Rather than a single-step dispense, the protocol chains three operational phases: preparing a set of starting working solutions across a concentration gradient, dispensing them into reaction vials with automated uncapping and recapping, and tracking an individual waiting window for each vial before preparing diluted aliquots for downstream analysis.",
+          "zh": "ZIF-8 是一种由锌离子和有机分子连接形成的多孔晶体。该协议并非单一移液演示，而是由三个前后衔接的操作阶段组成：先按浓度梯度配制起始工作液；再依次完成反应瓶开盖、多配比分装与封盖；随后为每支样品瓶独立追踪静置计时窗口，待计时结束时定量稀释出待测样品。"
         },
         "reconstruction": {
-          "en": "The Grid run committed five layout changes. Earlier runs documented the Services and Split layouts.",
-          "zh": "本次 Grid 运行提交了五次布局变更。Services 和 Split 布局见历史运行资料。"
+          "en": "During the standalone Grid run, the workcell executes planned mid-run rack relocations between docks, while companion runs validate the exact same protocol on Services and Split arrangements. After every confirmed module move, the Spatial API recomputes all downstream vial poses automatically.",
+          "zh": "在 Grid 独立运行中，系统按规划在实验进行中途完成了多次模块架 Dock 迁移；同时，配套运行也在 Services 与 Split 布局上验证了同一份协议。每次模块搬运确认后，Spatial API 会自动重算所有后续瓶位坐标。"
         },
         "execution": {
-          "en": "The standalone run committed all 321 protocol steps with B2 scheduling.",
-          "zh": "独立运行使用 B2 调度，提交了全部 321 个协议步骤。"
+          "en": "Unified B2 scheduling coordinates dual-arm transfers, pipette tip management, and vial handling so the workcell prepares upcoming steps while earlier vials are in their timed waiting phase—keeping execution smooth from first dispense to final dilution.",
+          "zh": "统一 B2 调度统筹双臂转运、移液吸头管理与瓶盖操作，在先期样品静置计时期间穿插推进后续准备步骤，使从首次移液到最后一次稀释的全过程紧凑连贯。"
         },
         "motion": {
-          "en": "All 308 applied trajectories passed audit. Both camera tracks follow the same recorded readbacks.",
-          "zh": "308 段应用轨迹全部通过审计。全景与俯视两路均回放同一运行的实际读回。"
+          "en": "Both synchronized MuJoCo camera views reflect the same recorded state readbacks, and every applied dual-arm trajectory passed pre-execution collision checks and independent post-run motion auditing. (Granular trajectory counts appear in Technical details.)",
+          "zh": "两路同步 MuJoCo 视角均由同一份状态读回驱动，所有实际应用的双臂轨迹均通过了执行前碰撞检查与独立的运行后运动审计。（具体轨迹计数见“技术细节”面板。）"
         },
         "workbench": {
-          "en": "Open Web Feedback for the running state, sample records and event clock synchronized to both cameras.",
-          "zh": "打开工作台反馈，可查看与两路相机同步的程序状态、样品记录和事件时钟。"
+          "en": "Opening the Web Feedback view pairs both camera streams with the recorded event clock, reagent consumption ledger, and parent–child sample records—showing exactly which starting stock fed every reaction and diluted vial.",
+          "zh": "打开“程序反馈”视图即可将两路录像与记录的事件时钟、试剂余量账本及父子样品记录联动对照，清晰回溯每一支反应瓶与稀释瓶的液源去向。"
         },
         "results": {
-          "en": "The run ended at event 1,042 with 18 archived samples and a reconciled liquid ledger.",
-          "zh": "运行结束于第 1,042 条事件，归档 18 支样品，液体账目通过复核。"
+          "en": "Across Grid, Services, and Split, the same ZIF-8 workflow compiled cleanly without manual coordinate re-teaching—completing with a fully reconciled liquid ledger, traceable sample lineage, and audited motion records.",
+          "zh": "无论是 Grid、Services 还是 Split，同一套 ZIF-8 流程都在零人工重示教的前提下顺利编译执行，输出了完整平账的液体记录、清晰的样品谱系与全量审计日志。"
         },
         "limitations": {
-          "en": "The archive validates simulated protocol state, sample accounting and motion. Physical yields, composition, particle size and unattended hardware execution remain unmeasured in this archive.",
-          "zh": "档案验证的是仿真协议状态、样品账目和运动。此档案未测量实物产率、组成、粒径或无人值守实机执行。"
+          "en": "This archive verifies simulated protocol compilation, workspace reconfiguration, sample accounting, and motion safety. Real-world material yields, characterization measurements, and unattended hardware execution remain outside the simulation archive and belong to the next physical phase.",
+          "zh": "本档案验证的是仿真环境下的协议编译、工作台重构、样品记账与运动安全；实物产率、真实材料表征测量以及无人值守的实机运行尚未纳入当前仿真档案，属于下一阶段实机落地工作。"
         }
       },
       "techSpecs": [
@@ -148,16 +148,16 @@
         "zh": "仿真已核验"
       },
       "category": {
+        "en": "Reaction-aware scheduling",
+        "zh": "反应感知调度"
+      },
+      "title": {
         "en": "Stöber SiO₂ Synthesis",
         "zh": "Stöber SiO₂ 合成"
       },
-      "title": {
-        "en": "Stöber Silica Synthesis",
-        "zh": "Stöber 二氧化硅纳米球自主合成"
-      },
       "summary": {
-        "en": "A standalone silica campaign that coordinates independently timed reactions, shared stirring devices and tracked ethanol supply.",
-        "zh": "独立运行的二氧化硅仿真实验，协调独立反应时钟、共享搅拌设备和可追踪乙醇供液。"
+        "en": "A timed, device-constrained workflow combining working-blend preparation, multi-bottle solvent drawing, magnetic stir-bar handling, and a shared three-slot stirrer—coordinating overlapping runs so every vial is pulled and diluted on time.",
+        "zh": "一套受设备工位与反应时钟强约束的湿实验流程：串联起始液配制、多瓶溶剂接力取液、磁力搅拌子入瓶与共享三工位搅拌器分时调度，确保重叠进行的每支样品都能准点取出并完成稀释。"
       },
       "primaryRunId": "SIM-E6C6F0DA684F4BE4",
       "metrics": [
@@ -185,36 +185,36 @@
       ],
       "chapters": {
         "context": {
-          "en": "The full v0.4.1 B2 Stöber campaign exercises device occupancy, reagent accounting and the final 68 mm tool.",
-          "zh": "v0.4.1 完整 Stöber B2 运行验证设备占用、试剂账目及最终 68 mm 工具。"
+          "en": "Unlike passive waiting on a static rack, this workflow introduces an active shared resource—a three-slot magnetic stirrer—alongside high-volume solvent consumption across multiple bottles. The study evaluates how well ChemClaw schedules overlapping timed runs under real bench contention.",
+          "zh": "与在静置架上被动等待不同，本流程引入了强竞争的共享工艺设备（三工位磁力搅拌器）以及需要跨多瓶取用的大用量溶剂，重点检验系统在资源紧绷与时钟重叠条件下的统筹调度能力。"
         },
         "protocol": {
-          "en": "Nine independent reaction clocks coordinate with a three-position stirrer. The workcell uses separate 50 mL ethanol containers.",
-          "zh": "九个独立反应时钟与三位搅拌站协同。工作台使用独立的 50 mL 乙醇瓶。"
+          "en": "The Stöber process is used to prepare silica particles in solution. The workflow prepares starting blends, draws ethanol seamlessly across three separate 50 mL supply bottles as volumes deplete, pairs reaction vials with individual magnetic stir bars, rotates overlapping vials through the three-slot stirrer on independent clocks, and pulls each vial on schedule for post-reaction dilution.",
+          "zh": "Stöber 法用于在溶液中制备二氧化硅颗粒。流程先完成起始混合液配制，并随消耗跨三个 50 mL 溶剂瓶连续取液记账；随后将内置独立磁力搅拌子的反应瓶分批送入三工位搅拌器，按各自独立时钟并行运转，到点后准时取出完成稀释前处理。"
         },
         "reconstruction": {
-          "en": "In the stober_v041 layout the planner places the reaction, reagent and tool modules around shared process hardware.",
-          "zh": "在 stober_v041 布局中，规划器围绕共享工艺设备布置反应、试剂与工具模块。"
+          "en": "On the stober_v041 topology, the workspace compiler arranges reaction racks, multi-bottle solvent modules, dilution trays, and tool stations around the central magnetic stirrer so both FR3 arms can service active slots cleanly without obstructing adjacent transfers.",
+          "zh": "在 stober_v041 拓扑下，工作空间编译器围绕中央磁力搅拌器合理排布反应架、多瓶溶剂模块、稀释架与工具位，使双 FR3 机械臂能够在互不干涉的前提下高效服务各个活跃搅拌工位。"
         },
         "execution": {
-          "en": "Unified B2 scheduling interleaves preparation and stirring while observing device availability and tracking resources.",
-          "zh": "统一 B2 调度在遵守设备可用性与物料约束的前提下，在搅拌期间安排准备操作。"
+          "en": "Rather than stalling while the stirrer is occupied, unified B2 scheduling interleaves upcoming solution preparation and finished-sample dilution around active stirring slots—respecting both device occupancy locks and live reagent balances.",
+          "zh": "面对已被占满的搅拌工位，统一 B2 调度不会让机械臂空等，而是主动在搅拌运行间隙穿插完成下一批配液与已完工样品的稀释操作，全程严守设备占用锁与实时液量约束。"
         },
         "motion": {
-          "en": "All 523 applied paths passed independent audit. Tool clearance was evaluated within the simulated workspace envelope.",
-          "zh": "523 条应用轨迹全部通过独立审计。工具净空在仿真工作空间包络内核验。"
+          "en": "Adding stir-bar vials, tall solvent bottles, and a multi-slot stirrer makes the workspace significantly denser. Every applied dual-arm trajectory passed workspace clearance checks and independent motion auditing before and after execution.",
+          "zh": "引入带搅拌子的反应瓶、多瓶大溶剂瓶与多工位搅拌器后，操作空间显著紧凑。所有实际应用的双臂路径均在仿真工作空间包络内通过了净空检查与独立运动审计。"
         },
         "workbench": {
-          "en": "The captured workbench includes inventory and device feedback. Each of its 1,742 event markers links to the corresponding MuJoCo replay frames.",
-          "zh": "实际工作台录屏包含库存和设备反馈，1,742 个事件标记分别对应 MuJoCo 回放帧。"
+          "en": "The captured Web Workbench surfaces recorded stirrer slot occupancy, per-bottle ethanol balances, and independent reaction timers—each synchronized directly to the corresponding MuJoCo replay frame.",
+          "zh": "程序反馈录屏呈现三个搅拌工位的占用状态、每个溶剂瓶的剩余液量以及各样品独立倒计时，并与 MuJoCo 双视角回放逐帧对齐。"
         },
         "results": {
-          "en": "The final-tool standalone run archived 18 samples, recorded 1,742 events and passed the final ledger checks.",
-          "zh": "最终工具的独立运行归档 18 支样品，记录 1,742 条事件，终态账目通过核验。"
+          "en": "Coordinating independent clocks with a shared stirrer lets the platform finish the full standalone workflow with a reconciled solvent ledger. In the controlled B1 vs. B2 scheduling benchmark, B2 cut total simulated campaign time by 16.0% and lifted stirrer utilization by 10.2 percentage points (53.1% → 63.3%) for the exact same sample output, trading only a small number of extra pipette tips for faster throughput.",
+          "zh": "通过独立时钟与三工位搅拌器的协同编排，系统在完整平账的前提下跑通全部流程。在 B1 与 B2 调度对照基准中，B2 策略在产出完全相同样品的情况下，将总仿真耗时缩短 16.0%，搅拌器利用率提升 10.2 个百分点（53.1% → 63.3%），仅以极少量额外吸头换取显著的通量提升。"
         },
         "limitations": {
-          "en": "The archive validates simulated protocol state, sample accounting and motion. Physical yields, composition, particle size and unattended hardware execution remain unmeasured in this archive.",
-          "zh": "档案验证的是仿真协议状态、样品账目和运动。此档案未测量实物产率、组成、粒径或无人值守实机执行。"
+          "en": "This archive validates simulated scheduling, shared-device multiplexing, multi-bottle inventory accounting, and motion auditing. Physical particle-size characterization, reaction yields, and unattended hardware execution belong to the upcoming physical integration phase.",
+          "zh": "本档案验证的是仿真中的动态调度、共享设备分时复用、多瓶库存记账与运动审计；真实样品的粒径表征、实物产率及无人值守实机运行将在后续硬件集成阶段开展。"
         }
       },
       "techSpecs": [
@@ -273,16 +273,16 @@
         "zh": "仿真已核验"
       },
       "category": {
+        "en": "Continuous multi-material execution",
+        "zh": "跨材料连续执行"
+      },
+      "title": {
         "en": "Cross-Material Campaign",
         "zh": "跨材料连续实验"
       },
-      "title": {
-        "en": "Cross-Material Execution",
-        "zh": "跨材料连续执行与自主切换"
-      },
       "summary": {
-        "en": "A continuous ZIF-8 → Stöber SiO₂ → short ZIF-8 follow-up sequence on one simulated workcell with shared resources and two verified handoffs.",
-        "zh": "在同一仿真工作台上连续执行 ZIF-8 → Stöber SiO₂ → ZIF-8 后续小批次，共享物料并核验两次交接。"
+        "en": "A three-stage continuous sequence (ZIF-8 → Stöber SiO₂ → ZIF-8 follow-up) executed on a single shared bench. Two verified state handoffs carry rack geometry, remaining reagent balances, and sample lineage across distinct operational setups without resetting the workcell.",
+        "zh": "在同一张共享工作台上连续执行三阶段序列（ZIF-8 → Stöber SiO₂ → ZIF-8 后续批次）。两次经核验的状态交接将台面布局、剩余试剂账本与样品谱系无缝贯穿全程，无需中途清台或重启系统。"
       },
       "primaryRunId": "CAM-AA4C4CCE39AC4AD3",
       "metrics": [
@@ -310,36 +310,36 @@
       ],
       "chapters": {
         "context": {
-          "en": "The campaign tests whether one layout and one execution environment can carry different material workflows through successive handoffs.",
-          "zh": "该连续运行检验同一布局与执行环境能否通过逐次交接承载不同材料流程。"
+          "en": "Real research labs rarely repeat one workflow forever—they switch between protocols with different reagents, vessels, and devices. This campaign stress-tests whether one workcell and one continuous runtime can bridge heterogeneous workflows through verified state handoffs.",
+          "zh": "真实科研实验室极少永远重复同一种配方，而是频繁在不同试剂、器皿与设备组合之间切换。本案例检验单个工作台与同一套运行时能否通过经核验的状态交接，无缝桥接截然不同的湿实验流程。"
         },
         "protocol": {
-          "en": "The sequence starts with full ZIF-8, continues through full Stöber SiO₂ and returns to a short ZIF-8 follow-up.",
-          "zh": "序列从完整 ZIF-8 开始，执行完整 Stöber SiO₂ 后回切到 ZIF-8 后续小批次。"
+          "en": "The campaign opens with a complete ZIF-8 workflow (stock preparation, multi-ratio dispensing, timed waiting, and dilution), transitions directly into a full Stöber SiO₂ workflow (multi-bottle solvent handling and shared three-slot magnetic stirring), and concludes by returning to a short follow-up ZIF-8 batch on the very same bench.",
+          "zh": "运行先完整执行第一阶段 ZIF-8 流程（梯度配液、分装、静置计时与稀释）；紧接着切入第二阶段 Stöber SiO₂ 流程（多瓶溶剂接力与共享三工位磁力搅拌）；最后再次切回第三阶段 ZIF-8 后续小批次，验证工作台具备双向往返切换能力。"
         },
         "reconstruction": {
-          "en": "The shared_v041 layout allows rack relocation and reuse of process devices. Each handoff checks scene, applied pose, inventory and prior sample histories.",
-          "zh": "shared_v041 布局支持试剂架重定位及工艺设备复用。每次交接复核场景、应用位姿、库存和既有样品历史。"
+          "en": "On the shared_v041 topology, the workcell relocates racks and reuses shared process space between stages. At each transition boundary, a formal state handoff verifies confirmed scene geometry, applied rack poses, remaining reagent inventories, and all prior sample histories before the next stage begins.",
+          "zh": "在 shared_v041 共享拓扑上，系统在不同阶段间灵活重排模块架并复用台面空间。每次进入新阶段前，状态交接机制都会先核对确认的场景几何、实际模块位姿、剩余试剂库存与既有样品历史，确认无误后再启动下一流程。"
         },
         "execution": {
-          "en": "The three members share the simulation clock and workcell. Together they archive 18, 18 and 4 samples.",
-          "zh": "三个成员流程共享仿真时钟与工作台，分别归档 18、18 和 4 支样品。"
+          "en": "All three stages share the same dual-FR3 workcell, unified B2 scheduler, and unbroken simulation clock—carrying forward untouched reagents, occupied sample slots, and active hardware records rather than starting each workflow in isolation.",
+          "zh": "三个阶段共用同一对 FR3 机械臂、统一的 B2 调度器与连续不间断的仿真时钟，真实承接上一阶段留下的剩余试剂、已占用样品位与设备记录，而非彼此割裂的独立脚本。"
         },
         "motion": {
-          "en": "The final-tool run audited all 926 applied paths across the three members.",
-          "zh": "最终工具版本在三个成员流程中应用 926 条轨迹，全部通过独立审计。"
+          "en": "Across all three stages and both reconfiguration handoffs, every applied dual-arm trajectory passed pre-execution clearance checks and independent motion auditing under one unified audit record.",
+          "zh": "跨越全部三个阶段以及两次跨流程台面重构，所有实际执行的双臂轨迹均在同一份审计体系下通过了执行前碰撞检查与独立运动核验。"
         },
         "workbench": {
-          "en": "Both CLEAN viewpoints and the captured workbench track reference the same 3,019 events. The Workbench recording includes a 24-frame lead-in.",
-          "zh": "两路 CLEAN 视角和工作台录屏对应同一批 3,019 条事件。工作台录像保留 24 帧前导。"
+          "en": "Both clean simulation viewpoints and the captured Web Workbench track the entire continuous sequence on one timeline, letting reviewers jump straight across stage boundaries and inspect recorded inventory and sample lineage at any moment.",
+          "zh": "两路高清仿真视角与程序反馈工作台完整对齐在同一条连续时间轴上，审阅者可以随时跨阶段跳转，查看所选事件的试剂余量、设备占用与样品谱系。"
         },
         "results": {
-          "en": "CAM-AA4C4CCE39AC4AD3 completed with 40 distinct archived samples and two verified handoffs.",
-          "zh": "CAM-AA4C4CCE39AC4AD3 完成，归档 40 支不同样品，两次交接均已核验。"
+          "en": "Running ZIF-8, Stöber SiO₂, and a return ZIF-8 batch under two FR3 arms, one modular bench, and one Spatial API proves that rapid workflow switching does not require sacrificing structured state tracking or motion accountability.",
+          "zh": "两台 FR3 机械臂、同一张模块化台面与同一套 Spatial API 顺利跑通“ZIF-8 → Stöber SiO₂ → ZIF-8 返场”三阶段接力，证明快速切换实验流程与严格的全链路状态审计可以同时成立。"
         },
         "limitations": {
-          "en": "The archive validates simulated protocol state, sample accounting and motion. Physical yields, composition, particle size and unattended hardware execution remain unmeasured in this archive.",
-          "zh": "档案验证的是仿真协议状态、样品账目和运动。此档案未测量实物产率、组成、粒径或无人值守实机执行。"
+          "en": "This archive validates simulated multi-stage state handoffs, shared inventory accounting, workspace reconfiguration, and dual-arm motion auditing. Physical synthesis yields, analytical material characterization, and unattended hardware execution remain future physical milestones.",
+          "zh": "本档案验证的是仿真环境中的跨阶段状态交接、共享库存记账、工作台重构与双臂运动审计；真实化学产率、材料表征测量及无人值守实机执行属于后续实体平台验证目标。"
         }
       },
       "techSpecs": [

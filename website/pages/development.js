@@ -4,6 +4,7 @@ export function renderDevelopmentPage(ctx) {
   const { lang, data } = ctx;
   const zh = lang === 'zh';
   const milestones = data.versions.milestones;
+  const copy = data.copy.development[lang];
 
   const html = `
     <section class="page-hero">
@@ -12,15 +13,9 @@ export function renderDevelopmentPage(ctx) {
           <a href="/${lang}/" data-link>CHEMCLAW</a> <span>/</span>
           <span>05 · ${zh ? '版本演进' : 'DEVELOPMENT'}</span>
         </div>
-        <span class="eyebrow eyebrow-blue">${zh ? '长期研究里程碑与版本演化' : 'RESEARCH MILESTONES · VERSION HISTORY & ROADMAP'}</span>
-        <h1 class="h-section" style="margin-top:10px;">
-          ${zh ? '从空间基础架构走向闭环材料科学发现' : 'From Spatial Foundations to Closed-Loop Scientific Discovery'}
-        </h1>
-        <p class="lead" style="margin-top:14px;max-width:72ch;">
-          ${zh
-            ? '我们以科研能力逐步建构的方式维护 ChemClaw 版本线，严格区分已完成仿真里程碑（v0.1–v0.4）与已定方案但尚未完成的后续版本（v0.4.1 及以后）。'
-            : 'ChemClaw versions document cumulative research capabilities rather than generic software changelogs—strictly separating validated simulation milestones (v0.1–v0.4) from planned engineering releases (v0.4.1+) and future physical stages.'}
-        </p>
+        <span class="eyebrow eyebrow-blue">${copy.eyebrow}</span>
+        <h1 class="h-section">${copy.title}</h1>
+        <p class="lead">${copy.lead}</p>
       </div>
     </section>
 

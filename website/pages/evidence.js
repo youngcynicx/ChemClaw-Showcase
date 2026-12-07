@@ -9,6 +9,7 @@ export function renderEvidencePortal({ lang, data }) {
   const t = (en, cn) => zh ? cn : en;
   const { runs } = data.runs;
   const { layouts, scheduling } = data.benchmarks;
+  const copy = data.copy.evidence[lang];
   const fields = [
     ['version', 'Version', '版本'], ['experiment', 'Experiment', '实验'],
     ['layout', 'Layout', '布局'], ['strategy', 'Scheduling', '调度'],
@@ -26,7 +27,7 @@ export function renderEvidencePortal({ lang, data }) {
             ${run.timeline_verified ? `<span class="tag">${t('Frame mapping verified','帧映射已核验')}</span>` : ''}
           </div>
           <h3 class="h-sub">${pick(run.title, lang)}</h3><span class="mono archive-run-id">${run.run_id}</span>
-          <p>${pick(run.notes, lang).replace('ZIF-8 mini', 'short ZIF-8 follow-up').replace('ZIF-8 缩小版', 'ZIF-8 后续小批次')}</p>
+          <p>${pick(run.notes, lang)}</p>
           <div class="run-stats-row">
             <div class="run-stat"><span>${t('Samples','样品')}</span><strong>${run.samples_archived}</strong></div>
             <div class="run-stat"><span>${t('Recorded events','事件')}</span><strong>${run.events_count.toLocaleString()}</strong></div>
@@ -37,10 +38,9 @@ export function renderEvidencePortal({ lang, data }) {
 
   const html = `
     <section class="page-hero"><div class="container">
-      <span class="eyebrow eyebrow-blue">${t('SIMULATION ARCHIVE','仿真档案')}</span>
-      <h1 class="h-section">${t('Evidence & benchmarks','运行证据与基准对照')}</h1>
-      <p class="lead">${t('Explore run records, video frame mappings and versioned comparisons from the MuJoCo archive.',
-      '查看 MuJoCo 档案中的运行记录、录像帧映射与分版本对照。')}</p>
+      <span class="eyebrow eyebrow-blue">${copy.eyebrow}</span>
+      <h1 class="h-section">${copy.title}</h1>
+      <p class="lead">${copy.lead}</p>
     </div></section>
     <div class="container section" id="run-archives">
       <h2 class="h-sub">${t('Run archive','运行档案')}</h2>
@@ -55,17 +55,18 @@ export function renderEvidencePortal({ lang, data }) {
       <div class="grid-12" id="run-archive-grid">${cards}</div>
     </div>
     <section class="section" id="benchmarks"><div class="container">
-      <h2 class="h-sub">${t('ZIF-8 layout comparison','ZIF-8 布局对照')} · v0.3</h2>
-      <p>${pick(layouts.scope, lang)} <a class="link-editorial" href="${assetUrl(layouts.source)}">${t('Source extract','来源摘录')} ↗</a></p>
+      <h2 class="h-sub">${copy.layoutTitle}</h2>
+      <p>${copy.layoutLead} <a class="link-editorial" href="${assetUrl(layouts.source)}">${t('Source extract','原始数据摘要')} ↗</a></p>
       <div class="table-wrap"><table class="data-table">
         <thead><tr><th>${t('Layout','布局')}</th><th>Run ID</th><th>${t('Reconfigurations','重构次数')}</th>
         <th>${t('Applied trajectories','应用轨迹')}</th><th>${t('Rejected candidates','拒绝候选')}</th><th>${t('Final event sequence','最终事件序号')}</th></tr></thead>
         <tbody>${layouts.rows.map(row => `<tr><th>${row.layout}</th><td class="mono">${row.run_id}</td>
           <td>${row.moves}</td><td>${row.applied}</td><td>${row.rejections}</td><td>${row.events}</td></tr>`).join('')}</tbody>
       </table></div>
-      <h2 class="h-sub benchmark-heading">${t('Stöber scheduling benchmark','Stöber 调度基准')} · v0.4–v0.4.1</h2>
+      <h2 id="scheduling-benchmark" class="h-sub benchmark-heading">${copy.schedulingTitle}</h2>
+      <p>${copy.schedulingLead}</p>
       ${scheduleComparison(scheduling,lang)}
-      <p>${pick(scheduling.scope, lang)} <a class="link-editorial" href="${assetUrl(scheduling.source)}">${t('Source extract','来源摘录')} ↗</a></p>
+      <p>${copy.schedulingNote} <a class="link-editorial" href="${assetUrl(scheduling.source)}">${t('Source extract','原始数据摘要')} ↗</a></p>
       <div class="table-wrap"><table class="data-table">
         <thead><tr><th>${t('Strategy','策略')}</th><th>Run ID</th><th>${t('Status','状态')}</th><th>${t('Samples','样品')}</th>
         <th>${t('Campaign time','仿真时长')}</th><th>${t('Used tips','已用枪头')}</th><th>${t('Stirrer utilization','搅拌站利用率')}</th></tr></thead>
@@ -99,9 +100,9 @@ export function renderRunDetailPage({ lang, data }, runId) {
   const html = `
     <section class="page-hero"><div class="container">
       <div class="breadcrumb"><a href="/${lang}/evidence" data-link>${t('Evidence','运行证据')}</a> / <span>${run.run_id}</span></div>
-      <span class="eyebrow eyebrow-blue">${run.version} · ${t('MUJOCO SIMULATION','MUJOCO 仿真')}</span>
+      <span class="eyebrow eyebrow-blue">${run.version} · ${t('MUJOCO SIMULATION ARCHIVE','MUJOCO 仿真档案')}</span>
       <h1 class="h-section">${pick(run.title, lang)}</h1>
-      <p class="lead">${pick(run.notes, lang).replace('ZIF-8 mini', 'short ZIF-8 follow-up').replace('ZIF-8 缩小版', 'ZIF-8 后续小批次')}</p>
+      <p class="lead">${pick(run.notes, lang)}</p>
       <div class="metrics-strip">
         ${[[run.samples_archived,'Samples archived','归档样品'],[run.events_count.toLocaleString(),'Recorded events','记录事件'],
           [`${run.audited_trajectories}/${run.applied_trajectories}`,'Applied trajectories audited','已审计的应用轨迹'],
@@ -110,8 +111,14 @@ export function renderRunDetailPage({ lang, data }, runId) {
       </div>
     </div></section>
     <div class="container section">
+      <h2 class="h-sub">${t('Interactive run replay', '交互回放')}</h2>
+      <p>${run.timeline_verified && run.media.web
+        ? t('Inspect both camera views, recorded workbench feedback, and event markers on one timeline.', '在同一条时间轴上联动查看双机位仿真画面、程序反馈录像与已提交事件。')
+        : t('Explore the recordings and event records available for this run.', '查阅本次运行公开的录像与事件档案。')}</p>
       ${runSlot(run,data,lang,'run-detail-viewer')}
-      <h2 class="h-sub benchmark-heading">${t('Evidence files','证据文件')}</h2>
+      <h2 id="evidence-files" class="h-sub benchmark-heading">${t('Structured run artifacts','结构化运行文件')}</h2>
+      <p>${t('Available files include machine-readable reports, sample lineage, reagent ledgers, motion audits, and frame mappings.',
+        '按可用范围提供机读报告、样品谱系表、试剂台账、运动审计摘要与视频帧映射清单。')}</p>
       <div class="table-wrap"><table class="data-table"><thead><tr><th>${t('Artifact','证据项')}</th><th>${t('Access','公开状态')}</th></tr></thead>
         <tbody>${rows.map(([en,cn,value]) => `<tr><th>${t(en,cn)}</th><td>${[].concat(value || []).filter(Boolean).map((path,i) =>
           `<a class="link-editorial artifact-link" href="${assetUrl(path)}">${t('Open file','打开文件')}${Array.isArray(value) ? ` ${i+1}` : ''} ↗</a>`).join('') ||

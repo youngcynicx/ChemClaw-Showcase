@@ -1,0 +1,1168 @@
+{
+  "home": {
+    "en": {
+      "hero": {
+        "eyebrow": "ChemClaw · Autonomous Wet-Lab Robotics",
+        "title": "The laboratory itself becomes programmable",
+        "subtitle": "A reconfigurable dual-arm platform for autonomous wet-lab experimentation",
+        "body": "ChemClaw compiles experimental protocols into modular bench layouts, reaction-aware schedules, and audited dual-arm motion, turning experimental intent into reproducible simulation runs.",
+        "buttons": [
+          "Explore the platform",
+          "Watch run replay"
+        ],
+        "filmTitle": "Two arms. One reconfigurable bench.",
+        "filmDesc": "Two Franka arms reposition over modular racks and work zones during the opening ZIF-8 stage of the simulated cross-material run.",
+        "filmBadge": "MuJoCo · 20 s",
+        "scopeLabel": "Platform scope in simulation",
+        "outcomes": [
+          [
+            "3",
+            "Workcell layouts",
+            "One unmodified protocol adapts across Grid, Services, and Split bench arrangements."
+          ],
+          [
+            "2",
+            "Material workflows",
+            "Distinct liquid-handling syntheses run back-to-back on the same modular bench."
+          ],
+          [
+            "3 stages",
+            "Continuous execution",
+            "Bench state, reagent levels, and sample lineage carry across two verified handoffs without reset."
+          ]
+        ]
+      },
+      "vision": {
+        "title": "The bottleneck is the workspace",
+        "body": [
+          "Conventional lab automation treats the bench as static hardware: racks are bolted in place, devices are dedicated to one workflow, and robot motions are tied to fixed coordinates. Whenever an experiment changes its steps, timings, or hardware needs, automation falls back into manual re-engineering.",
+          "ChemClaw asks whether the experiment itself can determine the workcell layout."
+        ],
+        "comparison": [
+          [
+            "Fixed workcell",
+            [
+              "Hard-coded coordinates",
+              "Single-purpose fixtures",
+              "Manual re-teaching on every change"
+            ]
+          ],
+          [
+            "Reconfigurable workcell",
+            [
+              "Standardized kinematic docks",
+              "Semantic-to-spatial compilation",
+              "Layout adapts to the protocol"
+            ]
+          ]
+        ]
+      },
+      "pipeline": {
+        "title": "Decoupling experimental intent from physical coordinates",
+        "intro": "Wet-lab automation becomes brittle when experimental steps, bench geometry, and robot trajectories are tangled into one script. ChemClaw separates them into explicit compilation layers so each layer can adapt independently.",
+        "stages": [
+          [
+            "Experimental intent",
+            "Define solution recipes, timing windows, and sampling steps in protocol terms rather than coordinates."
+          ],
+          [
+            "Protocol compiler",
+            "Convert dependencies, timing rules, and tip constraints into a hardware-agnostic task graph."
+          ],
+          [
+            "Workspace compiler & scheduler",
+            "Assign modular docks and interleave active tasks across shared devices and reagent pools."
+          ],
+          [
+            "Spatial API & motion planning",
+            "Resolve semantic targets into live world poses and preflight collision-free dual-arm paths."
+          ],
+          [
+            "Robotic execution",
+            "Carry out coordinated pipetting, capping, module moves, and instrument transfers."
+          ],
+          [
+            "World state & lineage ledger",
+            "Record confirmed poses, reagent balances, and sample histories after every action."
+          ]
+        ],
+        "reasons": [
+          [
+            "Why a Spatial API?",
+            "Every bench module declares its own local geometry and locks into standardized kinematic docks. Because world poses are resolved dynamically (p_world = T_dock · T_mod · p_local), relocating a rack never requires rewriting a protocol or re-teaching a robot."
+          ],
+          [
+            "Why reaction-aware scheduling?",
+            "Unlike static assembly, wet-lab steps run on live timers that cannot simply pause while robots are busy. Compiling bench layout and schedule together lets the system share scarce devices—such as a multi-slot stirrer—while interleaving preparation around active clocks."
+          ],
+          [
+            "Why persistent world state?",
+            "Every completed step updates a verified ledger of where modules sit, how much liquid remains, and how each sample was prepared. That continuous state enables safe simulation-first auditing today and closed-loop physical perception tomorrow."
+          ]
+        ],
+        "feedback": "Confirmed world state continuously feeds back into replanning and motion safety checks. Overhead RGB-D perception is planned to ground this same loop on physical hardware.",
+        "cta": "Read the full system architecture →",
+        "feedbackTitle": "Closed-loop readback"
+      },
+      "experiments": {
+        "title": "Three wet-lab workflows, each testing a distinct system boundary",
+        "intro": "ChemClaw is evaluated on complete liquid-handling workflows covering stock preparation, vial handling, timed processing, and sample dilution for analysis.",
+        "cases": [
+          {
+            "title": "ZIF-8 Synthesis",
+            "category": "Layout generalization",
+            "workflow": "The workflow: Robots prepare a series of starting solutions at different mixing ratios, uncap and recap reaction vials, dispense liquids across a reaction rack, track an individual waiting window for each vial, and prepare diluted aliquots for downstream analysis.",
+            "question": "What it tests: Can one unmodified protocol compile and run reliably across different bench layouts—and keep running even when racks are relocated mid-experiment?"
+          },
+          {
+            "title": "Stöber SiO₂ Synthesis",
+            "category": "Reaction-aware scheduling",
+            "workflow": "The workflow: Robots mix working blends, draw solvent across multiple supply bottles, place vials with individual magnetic stir bars onto a shared three-slot stirrer, monitor overlapping run timers, and pull each vial on time for post-reaction dilution.",
+            "question": "What it tests: How can overlapping timed runs share a limited magnetic stirrer and distributed solvent bottles without delaying individual sample schedules?"
+          },
+          {
+            "title": "Cross-Material Campaign",
+            "category": "Continuous multi-material execution",
+            "workflow": "The workflow: On one shared bench, the platform runs a full ZIF-8 workflow, reconfigures modules and reagent pools to run a stirred Stöber SiO₂ workflow, and then transitions back into a follow-up ZIF-8 batch—all without manually clearing or resetting the table.",
+            "question": "What it tests: Can one programmable workcell switch between distinct operational setups while carrying rack locations, remaining reagent volumes, and sample records forward seamlessly?"
+          }
+        ]
+      },
+      "capabilities": {
+        "title": "Where the platform adapts",
+        "cards": [
+          [
+            "Workspace reconstruction",
+            "Compiles the bench arrangement directly from the racks, reagents, and devices a protocol needs. Modules can be placed or moved across standardized docks without manual recalibration."
+          ],
+          [
+            "Reaction-aware scheduling",
+            "Coordinates independent sample timers alongside constrained shared equipment and multi-bottle reagent supplies. Interleaving preparation and dilution around active runs keeps the bench productive instead of idling."
+          ],
+          [
+            "Preflighted dual-arm motion",
+            "Resolves semantic vial and tool targets into live 3D poses, verifying dual-arm kinematics and collision clearance before movement. Safe-transfer fallbacks prevent brittle failures in crowded layouts."
+          ],
+          [
+            "End-to-end execution traceability",
+            "Connects every robotic step to a structured ledger of sample lineage, liquid consumption, and verified bench state. Every run remains inspectable, replayable, and auditable rather than a black-box demo."
+          ]
+        ]
+      },
+      "evidence": {
+        "title": "Auditable execution across workflow transitions",
+        "body": "Across the three-stage cross-material campaign (ZIF-8 → Stöber SiO₂ → ZIF-8 follow-up), the workcell never resets between workflows. Two verified state handoffs carry bench geometry, remaining reagent balances, and parent–child sample records across every transition—showing that layout reconfiguration and strict scientific traceability can coexist in one continuous run.",
+        "pillars": [
+          [
+            "Continuous state handoff",
+            "Module locations, reagent pools, and sample lineage persist unbroken across heterogeneous workflow switches."
+          ],
+          [
+            "Motion preflight and independent audit",
+            "Collision checks precede motion. The independent audit checks applied trajectories against recorded scene readbacks."
+          ],
+          [
+            "Replayable run archive",
+            "The featured runs pair synchronized multi-view video with captured workbench feedback and structured event logs."
+          ]
+        ],
+        "scope": "Current archives validate spatial compilation, scheduling, sample accounting, and motion auditing in MuJoCo simulation; physical synthesis yields and analytical measurements belong to the upcoming hardware integration phase.",
+        "cta": "Inspect the full evidence archive and quantitative benchmarks →"
+      },
+      "roadmap": {
+        "title": "From reconfigurable simulation to perceptually grounded labs",
+        "cards": [
+          [
+            "Layout-independent execution",
+            "Demonstrated that a single ZIF-8 workflow compiles and executes reliably across Grid, Services, and Split workcell topologies."
+          ],
+          [
+            "Shared-workcell campaigns",
+            "Established continuous state handoffs across heterogeneous workflows, uniting reagent accounting, rack relocation, and sample lineage on one bench."
+          ],
+          [
+            "Unified scheduling & audited runtime",
+            "Unified multi-batch scheduling around shared stirred devices and standardized dual-arm tooling, completing end-to-end simulation verification."
+          ],
+          [
+            "Physical transfer & measurement",
+            "Pairing overhead perception for live module registration with physical dual-arm execution and real-world material measurement."
+          ]
+        ],
+        "cta": "Read the development record →"
+      }
+    },
+    "zh": {
+      "hero": {
+        "eyebrow": "ChemClaw · 自主湿实验机器人",
+        "title": "让实验室本身成为可编程系统",
+        "subtitle": "面向自主湿实验的可重构双臂机器人平台",
+        "body": "ChemClaw 将实验协议编译为模块化台面布局、反应感知调度与经过审计的双臂运动，让实验意图转化为可复现的仿真执行。",
+        "buttons": [
+          "探索平台架构",
+          "观看运行回放"
+        ],
+        "filmTitle": "双臂协同，共用可重构工作台",
+        "filmDesc": "仿真跨材料运行的开篇 ZIF-8 阶段，两台 Franka 机械臂在模块架与操作区之间重新定位。",
+        "filmBadge": "MuJoCo · 20 s",
+        "scopeLabel": "仿真验证覆盖范围",
+        "outcomes": [
+          [
+            "3",
+            "工作台布局",
+            "同一份未修改的实验协议，可自适应编译并运行于 Grid、Services 与 Split 三种台面拓扑。"
+          ],
+          [
+            "2",
+            "材料实验流程",
+            "两类操作逻辑截然不同的液相湿实验，在同一模块化工作台上连续衔接运行。"
+          ],
+          [
+            "3 阶段",
+            "连续状态接力",
+            "跨两次已核验交接，工作台布局、试剂余量与样品谱系全程无缝继承，无需手动重置。"
+          ]
+        ]
+      },
+      "vision": {
+        "title": "瓶颈在工作空间",
+        "body": [
+          "传统实验室自动化把实验台当作静态硬件：模块架固定在工位上，仪器专用于单一流程，机械臂轨迹与绝对坐标紧紧绑死。只要实验的步骤、节奏或硬件需求一变，自动化就会退回到繁琐的人工重搭与重新示教。",
+          "ChemClaw 因此提出一个问题：能否由实验协议本身编译出台面布局？"
+        ],
+        "comparison": [
+          [
+            "固定工作台",
+            [
+              "硬编码绝对坐标",
+              "单一流程专用工装",
+              "流程变更即需人工重设"
+            ]
+          ],
+          [
+            "可重构工作台",
+            [
+              "标准化定位接口",
+              "语义到空间动态编译",
+              "台面布局随协议自适应"
+            ]
+          ]
+        ]
+      },
+      "pipeline": {
+        "title": "将实验意图与物理坐标解耦",
+        "intro": "当实验步骤、台面几何与机器人轨迹揉杂在同一套脚本里，湿实验自动化就极易脆弱失效。ChemClaw 将它们拆分为清晰的编译层次，让每一层都能独立演进与自适应。",
+        "stages": [
+          [
+            "实验意图",
+            "用配方比例、时间窗口与取样步骤描述实验需求，而非写死空间坐标。"
+          ],
+          [
+            "协议编译器",
+            "将前置依赖、计时约束与移液吸头规则转化为与硬件解耦的任务图。"
+          ],
+          [
+            "工作空间编译与调度",
+            "为模块架分配台面接口，并在共享设备与试剂池间穿插编排并行任务。"
+          ],
+          [
+            "Spatial API 与运动规划",
+            "将语义目标实时解算为世界坐标，并在执行前完成双臂避障预检。"
+          ],
+          [
+            "机器人执行",
+            "协同完成移液、开关瓶盖、模块搬运与工艺设备转运。"
+          ],
+          [
+            "世界状态与谱系账本",
+            "在每一步动作后持续记录确认位姿、试剂余量与样品演变历史。"
+          ]
+        ],
+        "reasons": [
+          [
+            "为什么引入 Spatial API？",
+            "每个模块架都自带局部几何描述，并接入标准化的台面定位接口（Dock）。目标点位在运行时动态解算（p_world = T_dock · T_mod · p_local），因此即使中途挪动模块架，也无需重写实验协议或重新示教机械臂。"
+          ],
+          [
+            "为什么需要反应感知调度？",
+            "湿实验不同于静态装配——正在进行的反应带有独立时钟，无法在机械臂忙碌时随意暂停。将台面编译与调度协同设计，能让系统高效共享稀缺设备（如多工位搅拌器），并利用反应间隙穿插完成配液与前处理。"
+          ],
+          [
+            "为什么坚持持久化世界状态？",
+            "每一次已执行动作都会更新经过核验的全局账本，记录模块位置、液体余量及每个样品的来源。这种连续状态既是当前“仿真优先审计”的基础，也是后续接入实体视觉闭环的关键桥梁。"
+          ]
+        ],
+        "feedback": "经确认的世界状态持续回传至重规划与运动安全预检模块；后续将通过顶视视觉感知，把同一套状态闭环落地到实机工作台。",
+        "cta": "查看完整系统架构 →",
+        "feedbackTitle": "闭环状态读回"
+      },
+      "experiments": {
+        "title": "三项湿实验流程，分别检验一项系统边界",
+        "intro": "ChemClaw 在完整的液相湿实验流程中接受检验，涵盖母液配制、样品瓶操作、多任务控时处理以及分析前稀释。",
+        "cases": [
+          {
+            "title": "ZIF-8 合成",
+            "category": "跨布局泛化",
+            "workflow": "操作流程： 机器人按多组配比梯度配制起始工作液，依次完成反应瓶开盖与封盖、跨模块架精准移液分装，为每个反应瓶独立追踪静置计时窗口，并在计时结束后完成定量稀释，制备后续分析样品。",
+            "question": "检验目标： 同一份未修改的实验协议，能否在不同台面布局下可靠编译并执行，甚至在实验进行中途适应模块架的位置变更？"
+          },
+          {
+            "title": "Stöber SiO₂ 合成",
+            "category": "反应感知调度",
+            "workflow": "操作流程： 机器人配制多组混合工作液，跨多个供应瓶连续取用溶剂并追踪余量，将内置磁力搅拌子的反应瓶依次放入共享的三工位磁力搅拌器中并行处理，同时追踪各自独立的运行计时，在到点后准时取出完成稀释。",
+            "question": "检验目标： 当多组带独立时钟的实验重叠运行时，系统如何共享有限的搅拌工位与分散的溶剂供应，且不延误任何单个样品的时间窗口？"
+          },
+          {
+            "title": "跨材料连续实验",
+            "category": "跨材料连续执行",
+            "workflow": "操作流程： 在同一张共享工作台上，系统先完整执行一轮 ZIF-8 流程，随后自主重排模块架并切换试剂池与磁力搅拌工位，连续衔接执行 Stöber SiO₂ 流程，最后再次切回一轮 ZIF-8 后续批次——全程无需人工清台或重置系统。",
+            "question": "检验目标： 单个可编程工作台在两类截然不同的操作流程之间来回切换时，能否无损承接模块位置、剩余试剂量与完整样品谱系？"
+          }
+        ]
+      },
+      "capabilities": {
+        "title": "系统在哪些维度实现自适应",
+        "cards": [
+          [
+            "工作空间重构",
+            "直接根据实验协议所需的样品架、试剂与工艺设备编译台面布置。模块可在标准化定位接口间灵活摆放或迁移，无需人工重新标定。"
+          ],
+          [
+            "反应感知调度",
+            "统筹管理相互独立的样品时钟、受限共享设备与多瓶试剂库存。通过在反应运行间隙穿插配液与稀释步骤，让工作台持续高效运转而非空等。"
+          ],
+          [
+            "双臂运动预检规划",
+            "将语义化的样品瓶与工具目标实时解算为三维位姿，在机械臂执行前完成运动学求解与碰撞预检，并通过安全转运回退机制避免紧凑台面中的脆弱失败。"
+          ],
+          [
+            "全链路执行追溯",
+            "将每一步机械臂动作与样品谱系、液体消耗和台面确认状态结构化关联，让每一次运行都可检索、可回放、可审计，而非难以复查的黑盒视频。"
+          ]
+        ]
+      },
+      "evidence": {
+        "title": "跨越流程切换的可审计执行闭环",
+        "body": "在三阶段跨材料连续运行（ZIF-8 → Stöber SiO₂ → ZIF-8 后续批次）中，工作台在流程切换时从未清零重启。两次经核验的状态交接将台面几何、剩余试剂账本与父子样品谱系完整贯穿全程，证明了“动态重构”与“严谨实验追溯”可以在同一次连续运行中兼得。",
+        "pillars": [
+          [
+            "连续状态交接",
+            "跨不同湿实验流程切换时，模块位置、试剂余量与样品谱系全程保持连续。"
+          ],
+          [
+            "运动预检与独立审计",
+            "应用前核查双臂运动的碰撞风险，独立审计再依据归档的场景读回核验实际轨迹。"
+          ],
+          [
+            "可回放运行档案",
+            "三个正式运行提供同步多视角录像、程序反馈录屏与结构化事件日志。"
+          ]
+        ],
+        "scope": "当前归档重点在 MuJoCo 仿真中验证空间编译、调度编排、样品记账与运动审计；实物合成产率与材料表征测量属于下一阶段实机集成工作。",
+        "cta": "查阅完整验证档案与量化基准 →"
+      },
+      "roadmap": {
+        "title": "从可重构仿真走向感知驱动的实体实验室",
+        "cards": [
+          [
+            "跨布局自主执行",
+            "验证了单一 ZIF-8 流程能够在 Grid、Services 与 Split 三种工作台拓扑上稳定编译并端到端执行。"
+          ],
+          [
+            "共享工作台跨材料运行",
+            "打通跨流程连续状态交接，在同一工作台上统一管理试剂记账、模块架迁移与样品谱系。"
+          ],
+          [
+            "统一调度与全链路审计",
+            "围绕共享搅拌设备与标准化双臂工具统一多批次调度框架，完成端到端仿真验证。"
+          ],
+          [
+            "实机迁移与材料测量",
+            "将顶视感知引导的实时模块注册与双臂实机执行、真实样品表征测量结合，完成虚实闭环。"
+          ]
+        ],
+        "cta": "查看完整版本演进记录 →"
+      }
+    }
+  },
+  "platform": {
+    "en": {
+      "hero": {
+        "eyebrow": "SYSTEM ARCHITECTURE · MODULAR INFRASTRUCTURE",
+        "title": "A modular dual-arm workcell with programmable space",
+        "lead": "ChemClaw separates chemical workflow design from physical bench geometry. This reference explains how modular docks, a dynamic Spatial API, a protocol compiler, and a reaction-aware runtime work together—and draws a clear line between today’s verified simulation stack and tomorrow’s physical vision closed loop."
+      },
+      "overview": {
+        "title": "Dual-arm manipulation built around a shared modular bench",
+        "body": "ChemClaw places two symmetric 7-DoF Franka Research 3 arms across a standardized modular table. Both arms share a central processing zone while keeping dedicated staging space—allowing them to cooperate on module relocation, vial capping, and liquid transfers without locking the bench to a single workflow.",
+        "rows": [
+          [
+            "Dual FR3 arms",
+            "Two coordinated manipulators sharing a central workspace for cooperative handling and liquid transfers"
+          ],
+          [
+            "Modular docks",
+            "Standardized kinematic mounting points that let racks and devices relocate cleanly across the bench"
+          ],
+          [
+            "Spatial API",
+            "Dynamic frame solver that translates semantic targets (rack + vial) into live world coordinates"
+          ],
+          [
+            "Audited runtime",
+            "Preflighted motion execution paired with a live workbench ledger and replayable event logs"
+          ]
+        ]
+      },
+      "architecture": {
+        "title": "Why ChemClaw compiles experiments in layers",
+        "body": "In conventional lab automation, recipes, bench coordinates, and robot paths live in one monolithic script—so changing a single rack breaks everything downstream. ChemClaw splits execution into explicit compilation layers connected by continuous state feedback: infeasible trajectories are caught and rerouted before motion begins, and confirmed world state carries cleanly across multi-stage campaigns.",
+        "stages": [
+          [
+            "Experimental intent",
+            "Specify starting blends, timing windows, and sampling operations without hard-coding bench coordinates."
+          ],
+          [
+            "Protocol compiler",
+            "Lower recipe dependencies, reaction clocks, and tip compatibility into an executable task graph."
+          ],
+          [
+            "Workspace compiler & scheduler",
+            "Assign modular docks and coordinate shared devices, reagent pools, and overlapping sample timers."
+          ],
+          [
+            "Spatial API & motion planning",
+            "Resolve semantic targets into live world poses and preflight collision-free dual-arm trajectories."
+          ],
+          [
+            "Robotic execution",
+            "Coordinate both FR3 arms, liquid-handling tooling, and shared process hardware on one bench."
+          ],
+          [
+            "World state & evidence",
+            "Commit confirmed poses, remaining reagent volumes, sample lineage, and motion audits to a persistent ledger."
+          ]
+        ],
+        "feedbackTitle": "Closed-loop execution feedback",
+        "feedback": "Confirmed world state feeds directly back into replanning and safety checks (world state → readback → replanning → execution). Overhead RGB-D perception is planned to ground this same loop on physical hardware."
+      },
+      "workcell": {
+        "title": "Hardware designed to move without re-teaching",
+        "intro": "Reconfigurability only works if hardware obeys clean geometric contracts. ChemClaw standardizes how every rack, consumable block, and process device attaches to the table and describes itself to software.",
+        "cards": [
+          [
+            "DOCK INTERFACE",
+            "Unified kinematic docks",
+            "Every bench module shares a common mounting footprint and geometric manifest. Modules can relocate across open docks autonomously, with occupancy and placement updated immediately in the world model."
+          ],
+          [
+            "RACKS & CONSUMABLES",
+            "Self-describing reagent, vial, and tip modules",
+            "Every well, vial slot, and pipette tip is defined in its own module-local coordinate frame. Moving a rack never invalidates the protocol or requires manually re-teaching individual vial coordinates."
+          ],
+          [
+            "PROCESS HARDWARE",
+            "Modular process devices",
+            "Passive aging racks and active equipment—such as a shared three-position magnetic stirrer—plug into the same bench architecture and are managed uniformly by the campaign scheduler."
+          ]
+        ]
+      },
+      "spatial": {
+        "title": "Separating what to touch from where it sits",
+        "intro": "Protocols refer to hardware semantically—such as \"working stock rack M03, vial V-W32\"—never by fixed millimeter coordinates. At runtime, the Spatial API composes the dock frame, module transform, and local slot offset (p_world = T_dock · T_mod · p_local) to compute the exact grasp or pipetting pose on demand.",
+        "eyebrow": "Interactive frame composition",
+        "widgetTitle": "Move the rack. Keep the protocol.",
+        "lead": "Switch the dock holding the working-solution rack below. The semantic target stays identical while its world pose updates automatically.",
+        "caption": [
+          "This widget previews target-pose calculations using the archived shared_v041 bench geometry.",
+          "View geometry inputs"
+        ]
+      },
+      "compiler": {
+        "title": "Turning multi-step wet-lab recipes into timed task graphs",
+        "body": "A wet-lab workflow is never a flat list of robot commands—it is a web of precursor dependencies, independent sample timers, shared devices, and contamination-safe tip reuse rules. The Protocol Compiler translates these operational constraints into a timed execution graph, allowing the scheduler to compare batching strategies (B0, B1, B2) and interleave preparation around active process clocks without rewriting the experiment."
+      },
+      "execution": {
+        "title": "Scheduling, safe motion, and live state accounting",
+        "intro": "The scheduler decides when each step runs, the motion runtime checks how the arms can move, and the ledger records what happened.",
+        "rows": [
+          [
+            "Campaign Scheduler",
+            "Manages cross-stage resource locks, batched liquid handling, and shared-device multiplexing around live clocks",
+            "schedule_dag.json"
+          ],
+          [
+            "Motion & Control Runtime",
+            "Solves dual-FR3 inverse kinematics, checks collisions pre-execution, and applies Safe Transfer fallbacks",
+            "audit.json"
+          ],
+          [
+            "Web Workbench & Ledger",
+            "Tracks live reagent volumes, parent–child sample lineage, and checkpoint state for recovery and replay",
+            "events.jsonl, report.json"
+          ]
+        ]
+      },
+      "physical": {
+        "eyebrow": "Physical foundations",
+        "title": "From an early hardware bench to a verified digital twin",
+        "cards": [
+          [
+            "Physical prototype · v0.1",
+            "Early dual-arm workbench equipped with vial racks and liquid-handling tooling, establishing the physical envelope behind the platform.",
+            "Watch the hardware demo ↗"
+          ],
+          [
+            "Simulation-validated core · v0.4.1",
+            "A full MuJoCo digital twin verifying dynamic reconfiguration, reaction-aware scheduling, dual-arm motion auditing, and continuous multi-material runs.",
+            "Inspect simulation evidence →"
+          ]
+        ],
+        "note": "Planned physical integration: Overhead perception, live bench registration, physical trajectory transfer, and real-world sample measurements remain upcoming hardware milestones."
+      },
+      "boundary": {
+        "title": "A transparent boundary between verified simulation and planned physical closure",
+        "cards": [
+          [
+            "Verified today · Harness v0.4.1 simulation",
+            "Spatial compilation, scheduling, and audited execution",
+            [
+              "Standardized kinematic docks paired with dynamic Spatial API resolution",
+              "Unbroken three-stage cross-material simulation carrying bench, inventory, and sample state",
+              "Safe Transfer planning with independent pre- and post-execution motion auditing"
+            ]
+          ],
+          [
+            "Planned next · Physical vision closed loop",
+            "Perception-grounded bench registration & real transfer",
+            [
+              "Overhead RGB-D module pose estimation synchronized live into the digital twin",
+              "Sim-first trajectory verification before physical dual-FR3 execution to minimize manual teaching",
+              "Visual closed-loop exception handling, liquid-level sensing, and physical material characterization"
+            ]
+          ]
+        ]
+      }
+    },
+    "zh": {
+      "hero": {
+        "eyebrow": "系统架构 · 模块化基础设施",
+        "title": "空间可编程的模块化双臂工作台",
+        "lead": "ChemClaw 将实验操作流程与物理台面几何彻底解耦。本页系统说明标准化定位接口（Dock）、动态 Spatial API、协议编译器与反应感知执行栈如何协同工作，并清晰界定当前已验证的仿真核心与下一阶段实机视觉闭环之间的边界。"
+      },
+      "overview": {
+        "title": "围绕共享模块化台面构建的双臂协同系统",
+        "body": "ChemClaw 在标准化模块化实验台两侧对称布置两台 7 自由度 Franka Research 3 机械臂。双臂共用中央操作区，同时各自拥有独立的暂存空间，可协同完成模块架搬运、样品瓶开关盖与多步骤移液，而无需把台面固化给单一实验。",
+        "rows": [
+          [
+            "双 FR3 机械臂",
+            "共享中央操作区的双臂协同执行单元，兼顾灵巧操作与液相转运"
+          ],
+          [
+            "模块化 Dock 接口",
+            "标准化定位底座，支持模块架与工艺设备在台面自由换装与迁移"
+          ],
+          [
+            "Spatial API",
+            "动态坐标解算引擎，将“模块 + 样品瓶”语义目标实时映射为世界位姿"
+          ],
+          [
+            "可审计运行栈",
+            "结合执行前避障预检、实时程序反馈工作台与可回放日志的运行核心"
+          ]
+        ]
+      },
+      "architecture": {
+        "title": "为什么 ChemClaw 采用分层编译与状态反馈闭环",
+        "body": "传统自动化脚本往往把实验步骤、台面点位和机械臂轨迹写死在一起，移动一个架子就会牵一发而动全身。ChemClaw 将执行过程拆分为职责清晰的编译层次，并通过持续的状态反馈串联闭环：不可达或存在碰撞风险的路径会在运动前被拦截并回退重算，而经确认的世界状态能够无缝延续至跨阶段运行。",
+        "stages": [
+          [
+            "实验意图",
+            "以配比关系、计时约束和取样动作描述流程，不绑定具体台面坐标。"
+          ],
+          [
+            "协议编译器",
+            "将前后置依赖、反应时钟与吸头规则编译为可执行的任务依赖图。"
+          ],
+          [
+            "工作空间编译与调度",
+            "分配模块化 Dock 位置，统筹协调共享设备、试剂池与并行样品计时。"
+          ],
+          [
+            "Spatial API 与运动规划",
+            "把语义目标动态解算为世界坐标，并对双臂轨迹完成避障预检。"
+          ],
+          [
+            "机器人执行",
+            "在同一工作台上协同调度双 FR3 机械臂、移液工具与工艺设备。"
+          ],
+          [
+            "世界状态与运行证据",
+            "将确认位姿、试剂余量、样品谱系与轨迹审计结果写入持久化账本。"
+          ]
+        ],
+        "feedbackTitle": "闭环执行反馈",
+        "feedback": "经确认的世界状态持续回传至重规划与安全预检环节（世界状态 → 状态读回 → 重规划 → 再执行）。顶视视觉感知将作为后续实机集成的核心状态输入。"
+      },
+      "workcell": {
+        "title": "面向“免重示教”设计的模块化硬件契约",
+        "intro": "工作台要想真正实现动态重构，硬件必须遵守统一的几何与接口规范。ChemClaw 对每一类样品架、耗材模块与工艺设备的安装方式和几何描述进行了标准化定义。",
+        "cards": [
+          [
+            "DOCK 接口",
+            "标准化定位底座",
+            "所有台面模块采用统一底座规格与几何清单，可在空闲 Dock 间自主迁移，并实时同步占用与位置状态。"
+          ],
+          [
+            "样品与耗材模块",
+            "自描述的试剂架、瓶架与枪头盒",
+            "所有孔位、样品瓶与吸头坐标均定义在模块局部坐标系内；无论台面如何重排，都无需人工逐点重新示教。"
+          ],
+          [
+            "工艺设备",
+            "可纳入统一调度的工艺模块",
+            "无论是静置架还是共享三工位磁力搅拌器，都作为标准台面公民接入系统，由统一调度器按需分配与复用。"
+          ]
+        ]
+      },
+      "spatial": {
+        "title": "分离“操作对象”与“空间位置”",
+        "intro": "实验协议只用语义标识指向目标——例如“工作液架 M03 中的 V-W32 号瓶”——而从不写死毫米级坐标。运行时，Spatial API 自动组合底座位姿、模块变换与局部孔位偏移（p_world = T_dock · T_mod · p_local），即时解算出准确的抓取或移液位姿。",
+        "eyebrow": "交互式坐标解算演示",
+        "widgetTitle": "移动模块架，协议保持不变",
+        "lead": "点击下方不同 Dock 切换工作液架的安装位置，观察同一语义目标如何自动解算为全新的世界坐标。",
+        "caption": [
+          "基于归档的 shared_v041 几何参数，演示不同 Dock 上的目标位姿解算。",
+          "查看几何参数"
+        ]
+      },
+      "compiler": {
+        "title": "将多步骤湿实验流程编译为带时间约束的任务图",
+        "body": "湿实验绝不是一条扁平的机械指令列表，而是由配液依赖、独立样品时钟、共享设备冲突与防交叉污染吸头规则交织而成的约束网络。协议编译器将这些操作规则转化为带时序约束的任务图，使调度器无需改动实验本身，即可灵活切换批次策略（B0 / B1 / B2），在设备运转间隙穿插完成后续准备。"
+      },
+      "execution": {
+        "title": "调度编排、安全运动与实时状态记账",
+        "intro": "调度器决定每步何时执行，运动运行时核查双臂如何移动，账本记录实际发生的操作与状态。",
+        "rows": [
+          [
+            "任务调度器（Campaign Scheduler）",
+            "统筹跨阶段资源锁、批量移液策略与共享设备的分时复用",
+            "schedule_dag.json"
+          ],
+          [
+            "运动与控制运行时（Motion Runtime）",
+            "负责双 FR3 逆运动学求解、执行前碰撞预检与安全转移回退",
+            "audit.json"
+          ],
+          [
+            "程序反馈工作台与账本（Web Workbench）",
+            "实时追踪液体余量、父子样品谱系与断点恢复状态",
+            "events.jsonl, report.json"
+          ]
+        ]
+      },
+      "physical": {
+        "eyebrow": "实机基础",
+        "title": "从早期实体实验台走向全链路数字孪生",
+        "cards": [
+          [
+            "实机原型 · v0.1",
+            "配备样品架与移液工具的早期双臂实机平台，确立了系统的物理空间包络与硬件原型基础。",
+            "观看实机演示 ↗"
+          ],
+          [
+            "仿真验证核心 · v0.4.1",
+            "基于 MuJoCo 的全栈数字孪生，端到端验证了动态重构、反应感知调度、双臂运动审计与跨材料连续运行。",
+            "查阅仿真验证档案 →"
+          ]
+        ],
+        "note": "规划中的实机闭环：顶视视觉感知、台面实时注册、实机轨迹迁移与真实样品表征测量属于下一阶段硬件落地工作。"
+      },
+      "boundary": {
+        "title": "清晰区分已验证的仿真核心与规划中的实机感知闭环",
+        "cards": [
+          [
+            "当前已验证 · Harness v0.4.1 仿真",
+            "全栈空间编译、动态调度与轨迹审计",
+            [
+              "标准化 Dock 底座与动态 Spatial API 坐标解算树",
+              "贯穿三阶段跨材料仿真的工作台、库存与样品状态延续",
+              "Safe Transfer 安全路径规划及面向每条应用轨迹的独立审计"
+            ]
+          ],
+          [
+            "下一阶段规划 · 实体视觉闭环",
+            "顶部视觉定位与实机低示教迁移",
+            [
+              "通过顶视 RGB-D 实时估计模块位姿并同步刷新数字孪生",
+              "实机双 FR3 执行前先经仿真预检审计，大幅降低人工示教成本",
+              "引入视觉异常闭环处理、真实液位传感与实体样品表征测量"
+            ]
+          ]
+        ]
+      }
+    }
+  },
+  "capabilities": {
+    "en": {
+      "eyebrow": "CORE CAPABILITIES",
+      "title": "Four ways ChemClaw adapts to the experiment",
+      "lead": "How the platform turns a reconfigurable bench into reliable execution—from compiling layouts and interleaving clocks to verifying motion and auditing every sample.",
+      "panels": [
+        [
+          "Workspace reconstruction",
+          "Rather than assuming a fixed bench, the workspace compiler searches valid dock assignments from each protocol’s racks and process hardware. Candidate placements are checked for reachability and clearance before any arm moves, and every downstream semantic target recalculates automatically after a confirmed module relocation.",
+          "See reconfiguration in the cross-material campaign →"
+        ],
+        [
+          "Reaction-aware scheduling",
+          "Wet-lab workflows combine strict timing windows with shared bottlenecks like magnetic stirrers and multi-bottle solvent supplies. ChemClaw’s unified scheduler reads protocol dependencies, independent sample clocks, and live device availability to interleave preparation and dilution around active runs—reducing idle time without violating reaction durations.",
+          "Compare B1 vs. B2 scheduling trade-offs →"
+        ],
+        [
+          "Kinematics & Safe Transfer",
+          "Moving glass vials and pipettes with two 7-DoF arms in a compact workcell leaves no room for fragile trajectories. Before applying any motion, the planner validates dual-arm kinematics and collision clearance against the live scene geometry, falling back to safe transfer waypoints when direct paths are blocked. An independent audit verifies every applied trajectory against recorded state readbacks.",
+          "Inspect motion audit records →"
+        ],
+        [
+          "Experimental traceability",
+          "Automation is only scientifically useful when every sample can be traced back to exact operations. Under a single run ID, ChemClaw binds structured reports, parent–child sample lineage, reagent consumption tables, event timelines, and synchronized multi-view video frames—turning every automated run into an inspectable scientific record.",
+          "Explore the public run archive →"
+        ]
+      ],
+      "caption": "Dynamic dock reassignment resolved automatically through the Spatial API"
+    },
+    "zh": {
+      "eyebrow": "核心能力",
+      "title": "ChemClaw 面向实验自适应的四个核心维度",
+      "lead": "从按需编译台面布局、穿插调度反应时钟，到执行前安全预检与全链路样品追溯，拆解可重构工作台背后的四项工程能力。",
+      "panels": [
+        [
+          "工作空间自主重构",
+          "工作空间编译器不依赖固定台面假设，而是根据协议所需的模块架与工艺设备自动搜索可行 Dock 布局。候选摆放方案在动臂前即完成可达性与净空检查；每次模块搬运确认后，所有后续语义目标都会自动重算更新。",
+          "查看跨材料运行中的工作台重构证据 →"
+        ],
+        [
+          "反应感知的自适应调度",
+          "湿实验常常同时面临严格的时间窗口与稀缺设备瓶颈（如共享磁力搅拌器与多瓶溶剂供应）。统一调度器综合任务依赖、独立样品时钟与设备空闲状态，在反应进行期间穿插安排配液与稀释步骤，在严格守时的前提下显著减少台面空等。",
+          "查看 B1 与 B2 调度策略对比基准 →"
+        ],
+        [
+          "运动学与安全连续转移",
+          "在紧凑台面内用双 7 自由度机械臂操作玻璃瓶与移液器，几乎没有试错空间。规划器在执行前会基于实时场景几何完成双臂逆解与碰撞预检，直达路径受阻时自动切换至安全转移航点；独立审计模块则依据状态读回逐条核验最终应用的轨迹。",
+          "查阅运动轨迹审计档案 →"
+        ],
+        [
+          "全链路实验可追溯性",
+          "只有当每一个样品都能回溯到确切的操作过程时，自动化才真正具备科研价值。ChemClaw 将运行报告、父子样品谱系、试剂消耗台账、事件时间轴与同步多视角录像统一绑定在同一个运行编号之下，让每次执行都成为可复查、可审计的科研记录。",
+          "浏览公开运行档案 →"
+        ]
+      ],
+      "caption": "通过 Spatial API 自动解算的动态 Dock 重排示意"
+    }
+  },
+  "experiments": {
+    "en": {
+      "title": "Three wet-lab workflows, three system questions",
+      "lead": "Each study tests ChemClaw on a complete multi-step liquid-handling workflow—from starting-solution preparation and timed processing to analytical dilution—isolating one core requirement of a programmable laboratory: layout generalization, reaction-aware scheduling, and continuous cross-workflow transitions.",
+      "cases": {
+        "zif8": {
+          "lead": "Can one unmodified wet-lab protocol run reliably across differently arranged benches—and adapt when racks move mid-experiment?",
+          "highlights": [
+            "3 bench layouts",
+            "Mid-run rack relocation",
+            "Full motion & ledger audit"
+          ],
+          "scope": [
+            [
+              "3 layouts tested",
+              "Grid · Services · Split"
+            ],
+            [
+              "Mid-run reconfiguration",
+              "Dynamic rack moves"
+            ],
+            [
+              "Full motion audit",
+              "Verified in MuJoCo"
+            ]
+          ],
+          "titles": [
+            "Decoupling the workflow from the bench",
+            "From starting stocks to diluted analytical vials",
+            "Moving racks without breaking the protocol",
+            "Batched liquid handling around individual timers",
+            "Every applied dual-arm path checked before execution",
+            "Inspectable live state synchronized to video",
+            "One protocol, multiple bench geometries",
+            "Simulation scope vs. physical measurement"
+          ]
+        },
+        "stober": {
+          "lead": "How can overlapping timed runs share a limited magnetic stirrer and multi-bottle solvent pools without missing individual sample clocks?",
+          "highlights": [
+            "3-slot shared stirrer",
+            "Multi-bottle solvent tracking",
+            "B1 vs. B2 scheduling benchmark"
+          ],
+          "scope": [
+            [
+              "3-slot shared stirrer",
+              "Multiplexed active processing"
+            ],
+            [
+              "Multi-bottle solvent pools",
+              "Live volume accounting"
+            ],
+            [
+              "16% shorter under B2",
+              "Simulated duration vs. B1"
+            ]
+          ],
+          "titles": [
+            "Scheduling around active hardware bottlenecks",
+            "Shared stirring, tracked solvents, and timed pull-offs",
+            "Placing modules around shared process hardware",
+            "Interleaving preparation with active stirring",
+            "Clearance verification in a busier workspace",
+            "Live equipment occupancy paired with replay",
+            "Higher equipment utilization through reaction-aware batching",
+            "Simulation scope vs. physical measurement"
+          ]
+        },
+        "cross-material": {
+          "lead": "Can one programmable workcell switch between two distinct wet-lab workflows—and switch back—while carrying its entire execution state forward?",
+          "highlights": [
+            "3 continuous stages",
+            "2 verified state handoffs",
+            "Zero bench reset"
+          ],
+          "scope": [
+            [
+              "3 continuous stages",
+              "ZIF-8 → Stöber SiO₂ → ZIF-8"
+            ],
+            [
+              "2 verified handoffs",
+              "Zero bench reset"
+            ],
+            [
+              "1 shared Spatial API",
+              "Continuous lineage"
+            ]
+          ],
+          "titles": [
+            "Switching workflows without resetting the laboratory",
+            "An unbroken three-stage operational sequence",
+            "Reallocating modules and reconciling state at every boundary",
+            "One simulation clock, three continuous stages",
+            "Continuous motion verification across workflow changes",
+            "One synchronized timeline from first vial to final handoff",
+            "Reconfigurability and traceability working together",
+            "Simulation scope vs. physical measurement"
+          ]
+        }
+      }
+    },
+    "zh": {
+      "title": "三项完整湿实验流程，检验三个核心系统问题",
+      "lead": "每一项案例都将 ChemClaw 置于完整的多步骤液相操作流程中——涵盖母液配制、控时处理与分析前稀释——分别针对“跨布局泛化”“反应感知调度”与“跨流程连续接力”三项关键能力展开验证。",
+      "cases": {
+        "zif8": {
+          "lead": "同一份未修改的湿实验协议，能否在不同台面布局下可靠运行，并在实验进行中途适应模块架的位置变更？",
+          "highlights": [
+            "3 种台面布局",
+            "运行中途模块架重排",
+            "全流程运动与账本审计"
+          ],
+          "scope": [
+            [
+              "验证 3 种布局",
+              "Grid · Services · Split"
+            ],
+            [
+              "中途动态重构",
+              "支持运行期挪动模块架"
+            ],
+            [
+              "全链路运动审计",
+              "MuJoCo 端到端核验"
+            ]
+          ],
+          "titles": [
+            "让实验流程不再绑死在特定台面上",
+            "从梯度母液到分析前稀释的完整液相链路",
+            "中途挪动模块架，不打断协议执行",
+            "围绕独立计时窗口的批量协同执行",
+            "每条双臂轨迹均经执行前预检与独立审计",
+            "与视频逐帧同步的实时账本与谱系",
+            "一份协议，适配多种台面拓扑",
+            "仿真验证范围与实机边界"
+          ]
+        },
+        "stober": {
+          "lead": "当多组带独立时钟的实验重叠进行时，系统如何共享有限的磁力搅拌工位与多瓶溶剂供应，同时严守每支样品的时间节点？",
+          "highlights": [
+            "共享三工位磁力搅拌",
+            "多瓶溶剂余量追踪",
+            "B1 / B2 调度策略基准"
+          ],
+          "scope": [
+            [
+              "共享三工位搅拌器",
+              "多样品分时复用"
+            ],
+            [
+              "多瓶溶剂余量记账",
+              "跨瓶自动衔接取液"
+            ],
+            [
+              "B2 仿真时长缩短 16%",
+              "相对 B1 的调度基准"
+            ]
+          ],
+          "titles": [
+            "围绕稀缺工艺设备的动态时序编排",
+            "搅拌分时复用、多瓶溶剂接力与准点稀释",
+            "围绕共享工艺设备规划台面布局",
+            "利用搅拌间隙穿插推进上下游操作",
+            "高密度台面中的净空与轨迹审计",
+            "设备占用与多瓶余量的同步可视化",
+            "反应感知批处理显著提升设备利用率",
+            "仿真验证范围与实机边界"
+          ]
+        },
+        "cross-material": {
+          "lead": "单个可编程工作台能否在两套截然不同的湿实验流程之间来回切换，并在不清空重启的前提下完整延续全部运行状态？",
+          "highlights": [
+            "3 阶段连续执行",
+            "2 次状态交接核验",
+            "全程零清台重置"
+          ],
+          "scope": [
+            [
+              "3 阶段连续运行",
+              "ZIF-8 → Stöber SiO₂ → ZIF-8"
+            ],
+            [
+              "2 次已核验交接",
+              "全程零清台重置"
+            ],
+            [
+              "统一 Spatial API",
+              "连续样品谱系"
+            ]
+          ],
+          "titles": [
+            "不清空实验室，直接切换下一套流程",
+            "首尾呼应的三阶段连续操作编排",
+            "跨阶段模块重排与边界状态对账",
+            "同一时钟、同一台面串联三阶段",
+            "贯穿流程切换的全程运动审计",
+            "从第一支样品到最终交接的统一时间轴",
+            "动态重构与严谨追溯兼得",
+            "仿真验证范围与实机边界"
+          ]
+        }
+      }
+    }
+  },
+  "evidence": {
+    "en": {
+      "eyebrow": "SIMULATION ARCHIVE",
+      "title": "Evidence, run replays, and benchmarks",
+      "lead": "Inspect the full MuJoCo simulation archive behind ChemClaw—including synchronized multi-view run replays, machine-readable sample and inventory ledgers, layout generalization studies, and scheduling benchmarks.",
+      "layoutTitle": "Layout generalization benchmark · ZIF-8 (v0.3)",
+      "layoutLead": "Six full ZIF-8 runs executed from the exact same protocol across Grid, Services, and Split bench layouts—showing how the workspace compiler adapts module moves and filters infeasible candidates without altering the experiment.",
+      "schedulingTitle": "Scheduling strategy benchmark · Stöber SiO₂ (v0.4–v0.4.1)",
+      "schedulingNote": "Controlled applied-motion comparison under identical execution rules (B0 terminated early upon reaching its resource budget; the v0.4 baseline began with a larger initial ethanol pool). Duration reflects the simulation clock.",
+      "schedulingLead": "This benchmark compares batching policies on the same 18-sample workflow, tracking simulated duration, stirrer utilization, and tip consumption."
+    },
+    "zh": {
+      "eyebrow": "仿真档案",
+      "title": "运行证据、同步回放与量化基准",
+      "lead": "集中查阅 ChemClaw 背后的完整 MuJoCo 仿真档案——涵盖多视角同步回放、机读样品与试剂账本、跨布局对照实验以及调度策略基准测试。",
+      "layoutTitle": "跨布局泛化对照 · ZIF-8（v0.3）",
+      "layoutLead": "在 Grid、Services 与 Split 三种台面布局下运行同一份 ZIF-8 协议的六次完整记录，展示工作空间编译器如何在不改写实验的前提下自主完成模块迁移并过滤不可行候选方案。",
+      "schedulingTitle": "调度策略对照基准 · Stöber SiO₂（v0.4–v0.4.1）",
+      "schedulingNote": "基于统一运动执行规则的受控对照实验（B0 因触及资源预算提前终止；v0.4 基线的初始乙醇储备量略高于后续组别），耗时按仿真时钟统计。",
+      "schedulingLead": "以下基准以相同的 18 样品流程检验批处理策略的取舍，比较仿真时长、搅拌器利用率与吸头消耗。"
+    }
+  },
+  "development": {
+    "en": {
+      "eyebrow": "RESEARCH TRAJECTORY · MILESTONES & ROADMAP",
+      "title": "From reconfigurable simulation to physically grounded labs",
+      "lead": "ChemClaw’s milestones trace the progression from layout-independent synthesis (v0.3) and shared-workcell continuity (v0.4–v0.4.1) toward perception-guided physical execution."
+    },
+    "zh": {
+      "eyebrow": "研究演进 · 里程碑与路线图",
+      "title": "从可重构仿真走向感知驱动的实体实验室",
+      "lead": "ChemClaw 的版本节点记录研究能力的演进，从跨布局泛化（v0.3）、共享工作台连续调度与审计（v0.4–v0.4.1），走向融合视觉感知的实机执行。"
+    }
+  },
+  "resources": {
+    "en": {
+      "eyebrow": "RESEARCH RESOURCES",
+      "title": "Resources, manifests, and terminology",
+      "lead": "Explore the public repository, machine-readable archive indices, hardware demonstrations, and the shared bilingual vocabulary used across ChemClaw.",
+      "projectIntro": "Formal citation details will be added here upon publication. In the meantime, explore the live showcase repository, researcher profile, and early physical prototype demonstration.",
+      "projectLinks": [
+        "Showcase repository ↗",
+        "Researcher profile ↗",
+        "v0.1 hardware prototype demo ↗"
+      ],
+      "documents": [
+        [
+          "Run Manifest",
+          "Master index of all verified runs, layouts, scheduling policies, and linked artifact paths."
+        ],
+        [
+          "Media Manifest",
+          "Synchronized video streams, camera viewpoints, and event-to-frame alignment metadata."
+        ],
+        [
+          "v0.4.1 Simulation Acceptance",
+          "Machine-readable verification record for the unified v0.4.1 simulation gate."
+        ],
+        [
+          "Primary Cross-Material Archive",
+          "Complete replay and file bundle for the three-stage continuous campaign."
+        ]
+      ],
+      "glossary": [
+        [
+          "Modular Workcell",
+          "模块化工作台",
+          "A robot bench built from standardized mounting docks and swappable racks rather than fixed bolted fixtures."
+        ],
+        [
+          "Workspace Reconstruction",
+          "工作空间自主重构",
+          "Automatically compiling and updating module dock assignments to fit a protocol’s operational requirements."
+        ],
+        [
+          "Protocol Compiler",
+          "实验协议编译器",
+          "Translates high-level experimental steps, dependencies, and timing rules into a hardware-agnostic task graph."
+        ],
+        [
+          "Spatial API",
+          "空间接口（Spatial API）",
+          "Computes live 3D world poses from semantic targets (`module + slot`) using dock and module transforms."
+        ],
+        [
+          "Reaction-Aware Scheduling",
+          "反应感知调度",
+          "Coordinates independent sample clocks, shared devices, and reagent pools to interleave tasks around active runs."
+        ],
+        [
+          "Safe Transfer",
+          "安全连续转移",
+          "Preflighted dual-arm motion planning with collision checks and waypoint fallbacks in crowded workspaces."
+        ],
+        [
+          "Experimental Traceability",
+          "实验过程可追溯性",
+          "Linking every executed action to sample lineage, liquid accounting, motion audits, and replayable logs under one run ID."
+        ],
+        [
+          "Cross-Material Continuity",
+          "跨材料连续执行",
+          "Transitioning a single bench across different wet-lab workflows while preserving live geometry, inventory, and sample state."
+        ],
+        [
+          "Homologous Tip Reuse",
+          "同源吸头复用",
+          "Tip reuse governed by modeled liquid-source and task compatibility rules to manage carryover risk."
+        ],
+        [
+          "Run Manifest",
+          "运行证据清单",
+          "Structured index tying a campaign’s reports, tables, audits, and video tracks into one verifiable bundle."
+        ]
+      ]
+    },
+    "zh": {
+      "eyebrow": "科研资源",
+      "title": "项目资源、数据清单与双语术语",
+      "lead": "集中获取公开代码仓库、机读档案索引、早期实机演示以及全站通用的中英文核心术语对照。",
+      "projectIntro": "正式论文与引用信息将在公开发表后补充于此。目前可通过以下入口查看公开展示仓库、研究者主页与早期实机原型演示。",
+      "projectLinks": [
+        "展示仓库 ↗",
+        "研究者主页 ↗",
+        "v0.1 实机原型演示 ↗"
+      ],
+      "documents": [
+        [
+          "运行证据清单",
+          "汇总全部已核验运行编号、布局、调度策略与关联数据路径的总索引。"
+        ],
+        [
+          "多视角媒体索引",
+          "记录同步多视角视频流、机位配置与事件-帧号对齐关系的索引文件。"
+        ],
+        [
+          "v0.4.1 仿真验收记录",
+          "记录 v0.4.1 统一仿真运行框架端到端验收结果的机读文件。"
+        ],
+        [
+          "跨材料主运行档案",
+          "三阶段跨材料连续运行的完整同步回放与结构化文件集合。"
+        ]
+      ],
+      "glossary": [
+        [
+          "Modular Workcell",
+          "模块化工作台",
+          "由标准化定位接口与可换装模块架组成的实验台，取代传统螺栓固定工位。"
+        ],
+        [
+          "Workspace Reconstruction",
+          "工作空间自主重构",
+          "根据实验流程需求自动规划并动态调整台面模块布置。"
+        ],
+        [
+          "Protocol Compiler",
+          "实验协议编译器",
+          "将配方依赖、计时规则与操作约束编译为与硬件坐标解耦的任务图。"
+        ],
+        [
+          "Spatial API",
+          "空间接口（Spatial API）",
+          "通过底座与模块变换矩阵，将“模块 + 孔位”语义目标动态解算为实时三维位姿。"
+        ],
+        [
+          "Reaction-Aware Scheduling",
+          "反应感知调度",
+          "统筹独立样品时钟、共享工艺设备与试剂库存，在运行间隙穿插排程。"
+        ],
+        [
+          "Safe Transfer",
+          "安全连续转移",
+          "在紧凑台面中执行前完成碰撞预检，并在直达路径受阻时自动切换安全航点。"
+        ],
+        [
+          "Experimental Traceability",
+          "实验过程可追溯性",
+          "在同一运行编号下关联样品谱系、液量台账、运动审计与回放记录。"
+        ],
+        [
+          "Cross-Material Continuity",
+          "跨材料连续执行",
+          "在单一工作台上跨不同湿实验流程连续切换，同时无损延续台面与账本状态。"
+        ],
+        [
+          "Homologous Tip Reuse",
+          "同源吸头复用",
+          "按液源和任务兼容规则限定吸头复用，以管理模拟中的残留与交叉污染风险。"
+        ],
+        [
+          "Run Manifest",
+          "运行证据清单",
+          "将一次运行的报告、数据表、审计日志与多视角视频统一封装的可核验索引。"
+        ]
+      ]
+    }
+  }
+}

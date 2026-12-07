@@ -33,6 +33,13 @@ for (const [path, meta] of Object.entries(routes)) {
 const home = (await read('en/index.html')).toString();
 assert(home.includes('The laboratory itself becomes programmable'));
 assert.equal((home.match(/<section[^>]+id="sec-/g) || []).length,6);
+for (const lang of ['en', 'zh']) {
+  for (const route of ['', 'platform/']) {
+    const page = (await read(`${lang}/${route}index.html`)).toString();
+    const stages = page.match(/<ol class="system-stages">([\s\S]+?)<\/ol>/)?.[1] ?? '';
+    assert.equal((stages.match(/<li>/g) || []).length, 6, `${lang}/${route} architecture stages`);
+  }
+}
 for (const exp of experiments.experiments) assert(runs.has(exp.primaryRunId));
 
 for (const asset of assets.values()) {

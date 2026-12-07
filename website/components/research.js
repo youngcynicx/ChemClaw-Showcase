@@ -2,31 +2,12 @@ import { assetUrl } from '../js/paths.js';
 
 export const homeSections = [
   ['sec-vision', 'Research vision', '研究愿景'],
-  ['sec-pipeline', 'Architecture', '系统架构'],
-  ['sec-experiments', 'Experiments', '代表实验'],
+  ['sec-pipeline', 'Core architecture', '核心架构'],
+  ['sec-experiments', 'Featured experiments', '代表实验'],
   ['sec-capabilities', 'Capabilities', '技术能力'],
-  ['sec-evidence', 'Evidence', '验证证据'],
-  ['sec-roadmap', 'Roadmap', '研究路线']
+  ['sec-evidence', 'Validation & traceability', '验证与追溯'],
+  ['sec-roadmap', 'Research trajectory', '研究路线']
 ];
-
-export const stories = {
-  zif8: {
-    name: ['Layout generalization', '跨布局泛化'],
-    question: ['Can one experimental protocol carry across differently arranged workcells?', '同一套实验协议能否在不同布局的工作台上执行？'],
-    finding: ['Grid, Services, and Split ran the same protocol. The archived runs record module moves, rejected candidates, applied trajectories, and sample ledgers.', 'Grid、Services 和 Split 使用同一套协议。归档记录包含模块移动、被拒候选、已应用轨迹与样品账目。']
-  },
-  stober: {
-    name: ['Reaction-aware resource scheduling', '反应感知的资源调度'],
-    question: ['How can overlapping reactions share a stirrer and reagent pools without losing track of individual sample clocks?', '多个反应重叠时，如何共享搅拌设备与试剂池，同时保持各自的样品时钟？'],
-    finding: ['Independent reaction clocks and three stirring positions let the scheduler prepare later samples during active reactions and account for ethanol across separate containers.', '独立反应时钟与三个搅拌工位使调度器能在反应期间准备后续样品，并追踪不同容器中的乙醇账目。']
-  },
-  'cross-material': {
-    name: ['Continuous multi-material execution', '跨材料连续执行'],
-    question: ['Can one workcell change material systems while carrying its execution state forward?', '同一工作台切换材料体系时，能否完整继承运行状态？'],
-    finding: ['Full ZIF-8, full Stöber SiO₂, and a short ZIF-8 follow-up share two FR3 arms, one workcell, and one Spatial API. State readback reconciles each handoff.', '完整 ZIF-8、完整 Stöber SiO₂ 与后续 ZIF-8 小批次共享双 FR3、同一工作台与同一 Spatial API。两次交接均经过状态读回复核。']
-  }
-};
-export const localized = (text, lang) => text[lang === 'zh' ? 1 : 0];
 
 export function runSlot(run, data, lang, id) {
   const zh = lang === 'zh';
@@ -41,25 +22,14 @@ export function runSlot(run, data, lang, id) {
     </div></div>`;
 }
 
-const stages = [
-  ['Experimental intent','实验意图','Define samples, dependencies, and allowable operations.','定义样品、依赖与允许的操作。'],
-  ['Protocol compiler','协议编译器','Compile the protocol into an executable dependency graph.','将协议编译为可执行的依赖图。'],
-  ['Workspace compiler + scheduler','工作空间编译与调度','Assign modular Docks and schedule shared devices, reagents, and reaction clocks.','分配模块化 Dock，调度共享设备、试剂与反应时钟。'],
-  ['Spatial API + motion planning','Spatial API 与运动规划','Resolve semantic targets in the world frame and check dual-arm trajectories.','将语义目标解算到世界坐标系，并核验双臂轨迹。'],
-  ['Robotic execution','机器人执行','Coordinate FR3 arms, tooling, and process devices on one workcell.','在同一工作台上协调 FR3 双臂、操作工具与工艺设备。'],
-  ['Evidence + world state','证据与世界状态','Record applied trajectories, sample lineage, inventory, and state readback.','记录已应用轨迹、样品谱系、库存与状态读回。']
-];
-
-export function architecture(lang, compact = false) {
+export function architecture(lang, copy, compact = false) {
   const zh = lang === 'zh';
   return `<figure class="system-diagram ${compact ? 'is-compact' : ''}" aria-label="${zh ? 'ChemClaw 系统架构及状态反馈' : 'ChemClaw system architecture and feedback'}">
     <ol class="system-stages">
-      ${stages.map(([en, cn, explain, explainZh]) => `<li><strong>${zh ? cn : en}</strong>
-        ${compact ? '' : `<span>${zh ? explainZh : explain}</span>`}</li>`).join('')}
+      ${copy.stages.map(([name, detail]) => `<li><strong>${name}</strong><span>${detail}</span></li>`).join('')}
     </ol>
-    <figcaption class="system-feedback"><span aria-hidden="true">↶</span><div><strong>${zh ? '执行反馈回路' : 'Execution feedback'}</strong>
-      <p>${zh ? '世界状态 → 状态读回 → 重规划 → 再执行。顶视感知是后续实机集成方向。'
-        : 'World state → state readback → replanning → execution. Overhead perception is planned for physical integration.'}</p></div></figcaption>
+    <figcaption class="system-feedback"><span aria-hidden="true">↶</span><div><strong>${copy.feedbackTitle}</strong>
+      <p>${copy.feedback}</p></div></figcaption>
   </figure>`;
 }
 

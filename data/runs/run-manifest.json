@@ -9,12 +9,12 @@
       "version": "v0.4.1",
       "experiment": "cross_material",
       "title": {
-        "en": "Cross-material campaign · 68 mm tool",
-        "zh": "跨材料连续运行 · 68 mm 工具"
+        "en": "Cross-Material Campaign · Unified v0.4.1 Run",
+        "zh": "跨材料连续实验 · v0.4.1 主运行"
       },
       "notes": {
-        "en": "ZIF-8 → Stöber SiO₂ → ZIF-8 mini. Two state-readback handoffs share one simulated workcell and inventory.",
-        "zh": "ZIF-8 → Stöber SiO₂ → ZIF-8 缩小版。两次状态读回交接共用同一仿真工作台及库存。"
+        "en": "Primary three-stage sequence (ZIF-8 → Stöber SiO₂ → ZIF-8 follow-up) on one shared bench, linked by two verified state-readback handoffs.",
+        "zh": "在单一共享工作台上完成三阶段连续接力（ZIF-8 → Stöber SiO₂ → ZIF-8 后续批次），由两次经核验的状态读回交接串联全程。"
       },
       "layout": "shared_v041",
       "layout_label": {
@@ -100,12 +100,12 @@
       "version": "v0.4.1",
       "experiment": "stober_silica",
       "title": {
-        "en": "Stöber SiO₂ · full standalone campaign",
+        "en": "Stöber SiO₂ · Standalone Unified Run",
         "zh": "Stöber SiO₂ · 完整独立运行"
       },
       "notes": {
-        "en": "Independent reaction clocks, three stirring slots and tracked ethanol vial inventory in MuJoCo.",
-        "zh": "在 MuJoCo 中验证独立反应时钟、三位搅拌站和乙醇瓶库存跟踪。"
+        "en": "Full standalone workflow testing independent sample clocks, a shared three-slot magnetic stirrer, and multi-bottle solvent tracking.",
+        "zh": "独立验证多样品独立时钟、共享三工位磁力搅拌器与多瓶溶剂余量追踪的完整流程。"
       },
       "layout": "stober_v041",
       "layout_label": {
@@ -182,12 +182,12 @@
       "version": "v0.4.1",
       "experiment": "zif8_synthesis",
       "title": {
-        "en": "ZIF-8 · full protocol with 68 mm tool",
-        "zh": "ZIF-8 · 68 mm 工具完整实验"
+        "en": "ZIF-8 · Stage 1 of Cross-Material Campaign",
+        "zh": "ZIF-8 · 跨材料连续运行第一阶段"
       },
       "notes": {
-        "en": "Complete first member of the accepted cross-material campaign. Both camera views cover exactly this member.",
-        "zh": "已验收跨材料 Campaign 的完整首段。两路相机均覆盖该成员运行的准确起止帧。"
+        "en": "Isolated recording of the opening ZIF-8 stage extracted from the accepted three-stage cross-material campaign, with matched dual-camera framing.",
+        "zh": "截取自 v0.4.1 跨材料主运行的起始 ZIF-8 完整阶段，提供与该阶段严格对齐的双视角录像。"
       },
       "layout": "shared_v041",
       "layout_label": {
@@ -236,12 +236,12 @@
       "version": "v0.3",
       "experiment": "zif8_synthesis",
       "title": {
-        "en": "ZIF-8 · full Grid campaign",
-        "zh": "ZIF-8 · Grid 布局完整运行"
+        "en": "ZIF-8 · Layout-Study Grid Anchor (v0.3)",
+        "zh": "ZIF-8 · 跨布局研究 Grid 基线（v0.3）"
       },
       "notes": {
-        "en": "Default-layout anchor of six verified runs across Grid, Services and Split. Webcam track unavailable; the viewer shows recorded events.",
-        "zh": "Grid、Services 和 Split 六次通过核验的运行中，默认布局的录像锚点。工作台录屏缺失，播放器展示真实事件。"
+        "en": "Reference Grid run from the six-run v0.3 layout generalization study across Grid, Services, and Split topologies. (Event replay without workbench video track.)",
+        "zh": "v0.3 六次跨布局对照研究（Grid / Services / Split）的默认布局锚点记录。（含事件回放，不含独立网页录屏轨。）"
       },
       "layout": "grid",
       "layout_label": {
@@ -283,12 +283,12 @@
       "version": "v0.4.1",
       "experiment": "zif8_synthesis",
       "title": {
-        "en": "ZIF-8 · full standalone 68 mm run",
-        "zh": "ZIF-8 · 68 mm 独立完整运行"
+        "en": "ZIF-8 · Standalone Grid Run (v0.4.1)",
+        "zh": "ZIF-8 · Grid 布局独立运行（v0.4.1）"
       },
       "notes": {
-        "en": "Accepted full Grid run with the final 68 mm tool. The main camera uses the c01 reference framing.",
-        "zh": "采用最终 68 mm 工具且已验收的 Grid 完整运行。主视角沿用 c01 参考机位。"
+        "en": "Accepted standalone ZIF-8 workflow on the Grid topology using unified B2 scheduling and the standardized v0.4.1 tooling setup.",
+        "zh": "基于统一 B2 调度与 v0.4.1 标准化工具配置在 Grid 布局上完成的独立全流程运行。"
       },
       "layout": "grid",
       "layout_label": {
@@ -347,12 +347,12 @@
       "version": "v0.4",
       "experiment": "cross_material",
       "title": {
-        "en": "Cross-material campaign · v0.4 baseline",
-        "zh": "跨材料连续运行 · v0.4 基线"
+        "en": "Cross-Material Campaign · Historical v0.4 Baseline",
+        "zh": "跨材料连续实验 · v0.4 历史基线"
       },
       "notes": {
-        "en": "Historical baseline verified by the v0.4 acceptance replay. Public artifacts are limited to the report extract.",
-        "zh": "由 v0.4 验收复核确认的历史基线。公开证据为报告摘录。"
+        "en": "Earlier cross-material baseline accepted in v0.4 prior to unified v0.4.1 scheduling. Public archive provides the verified report extract.",
+        "zh": "统一 v0.4.1 调度之前的早期跨材料验收基线，公开档案提供经核验的运行报告摘要。"
       },
       "layout": null,
       "layout_label": {

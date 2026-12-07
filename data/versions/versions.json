@@ -8,21 +8,21 @@
         "zh": "仿真已核验"
       },
       "title": {
-        "en": "Autonomous ZIF-8 execution",
-        "zh": "ZIF-8 自主执行"
+        "en": "Layout-independent ZIF-8 execution",
+        "zh": "跨布局 ZIF-8 自主执行"
       },
       "summary": {
-        "en": "Full workflow runs across Grid, Services and Split layouts.",
-        "zh": "在 Grid、Services 和 Split 布局运行完整工作流。"
+        "en": "Proved that one unmodified wet-lab protocol can compile and execute across Grid, Services, and Split bench topologies.",
+        "zh": "验证同一份未修改的湿实验协议能够在 Grid、Services 与 Split 三种工作台拓扑上稳定编译与执行。"
       },
       "deliverables": {
         "en": [
-          "Six complete runs in the release report",
-          "Two indexed CLEAN views of the Grid anchor"
+          "Multi-layout validation anchored by synchronized dual-view recordings",
+          "Early Spatial API resolution for mid-run rack relocations"
         ],
         "zh": [
-          "发行报告记录六次完整运行",
-          "Grid 锚点运行的两路索引录像"
+          "完成多布局对照验证及锚点双视角录像归档",
+          "跑通运行中途模块架迁移的 Spatial API 动态解算"
         ]
       }
     },
@@ -34,19 +34,21 @@
         "zh": "仿真已核验"
       },
       "title": {
-        "en": "Shared-workcell campaigns",
-        "zh": "共享工作台跨材料运行"
+        "en": "Shared-workcell multi-material campaigns",
+        "zh": "共享工作台跨材料连续运行"
       },
       "summary": {
-        "en": "The historical cross-material run recorded 3,022 events and audited 912 applied paths.",
-        "zh": "历史跨材料运行记录 3,022 条事件，审计 912 条应用轨迹。"
+        "en": "Introduced continuous state handoffs so heterogeneous workflows can run sequentially on one bench without manual reset.",
+        "zh": "引入连续状态交接机制，使不同湿实验流程可在同一台面上无缝衔接而无需清台重启。"
       },
       "deliverables": {
         "en": [
-          "40 archived samples and two verified handoffs"
+          "First end-to-end three-stage cross-material run carrying inventory and sample lineage",
+          "Verified scene and state readback across material boundaries"
         ],
         "zh": [
-          "40 支归档样品及两次已核验交接"
+          "首次跑通贯穿试剂余量与样品谱系的三阶段跨材料运行",
+          "建立跨流程边界的场景几何与状态读回核验机制"
         ]
       }
     },
@@ -58,21 +60,21 @@
         "zh": "仿真已核验"
       },
       "title": {
-        "en": "Unified scheduling and 68 mm tooling",
-        "zh": "统一调度与 68 mm 工具"
+        "en": "Unified reaction-aware scheduling & audited runtime",
+        "zh": "统一反应感知调度与全链路审计运行栈"
       },
       "summary": {
-        "en": "The final simulation gate passed all 27 checks.",
-        "zh": "最终仿真验收 27 项全部通过。"
+        "en": "Consolidated layout compilation, multi-bottle solvent accounting, and shared stirred-device scheduling under one verified simulation runtime.",
+        "zh": "将台面编译、多瓶溶剂记账与共享磁力搅拌器调度整合进统一的仿真运行框架，完成全流程仿真核验。"
       },
       "deliverables": {
         "en": [
-          "Standard 50 mL glass vials and independent ethanol supply",
-          "Full Stöber and continuous cross-material synchronized recordings"
+          "Standardized vial handling, multi-bottle ethanol tracking, and B2 batch scheduling",
+          "Synchronized multi-view recordings paired with full motion and ledger audits"
         ],
         "zh": [
-          "50 mL 标准玻璃瓶与独立乙醇供液",
-          "完整 Stöber 与跨材料连续运行同步录像"
+          "标准化 50 mL 样品瓶操作、多瓶溶剂余量追踪与 B2 统一调度",
+          "完成 Stöber 与跨材料完整运行的多视角同步录制及运动账本全量审计"
         ]
       }
     },
@@ -84,19 +86,21 @@
         "zh": "研究方向"
       },
       "title": {
-        "en": "Physical transfer and measurement",
-        "zh": "实机迁移与材料测量"
+        "en": "Physical transfer, perception, and measurement",
+        "zh": "实机迁移、视觉感知与物理表征"
       },
       "summary": {
-        "en": "The next research direction is to pair perception-guided workcell registration with physical measurement.",
-        "zh": "下一研究方向是结合感知引导的工作台注册与实物测量。"
+        "en": "Closing the real-to-sim-to-real loop by grounding the digital twin with live physical perception and analytical feedback.",
+        "zh": "将实时视觉感知与实物测量反馈接入数字孪生，打通 Real-to-Sim-to-Real 完整闭环。"
       },
       "deliverables": {
         "en": [
-          "Overhead perception, calibration and bench validation"
+          "Overhead RGB-D module pose registration synced to the Spatial API",
+          "Sim-first trajectory verification before physical dual-FR3 execution and real-world sample measurement"
         ],
         "zh": [
-          "顶部感知、标定与实机工作台验证"
+          "引入顶视 RGB-D 模块位姿估计并实时同步至 Spatial API",
+          "落实“仿真预检先行、实机双 FR3 执行”的低示教迁移与真实样品表征测量"
         ]
       }
     }

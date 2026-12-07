@@ -16,14 +16,12 @@ const deployRoot = new URL(process.env.SITE_URL || 'https://youngcynicx.github.i
 deployRoot.pathname = deployRoot.pathname.replace(/\/+$/, '') + '/';
 const read = name => readFile(join(root, name), 'utf8');
 const json = async name => JSON.parse(await read(name));
-const [shell, project, experimentData, runData, media, research, benchmarks, versions] = await Promise.all([
+const [shell, project, experimentData, runData, media, research, benchmarks, versions, copy] = await Promise.all([
   read('index.html'), json('data/project.json'), json('data/experiments/experiments.json'),
   json('data/runs/run-manifest.json'), json('data/media/media-manifest.json'), json('data/showcase/research.json'),
-  json('data/benchmarks/benchmarks.json'), json('data/versions/versions.json')
+  json('data/benchmarks/benchmarks.json'), json('data/versions/versions.json'), json('data/showcase/copy.json')
 ]);
-const featured = runData.runs.find(run => run.run_id === runData.featured_run_id);
-const [campaignReport, acceptance] = await Promise.all([json(featured.report), json(featured.acceptance)]);
-const data = { project, experiments:experimentData, runs:runData, research, benchmarks, versions, campaignReport, acceptance,
+const data = { project, experiments:experimentData, runs:runData, research, benchmarks, versions, copy,
   assets:new Map(media.assets.map(asset => [asset.asset_id,asset])) };
 const renderPages = {
   '': renderHomePage,
@@ -35,28 +33,15 @@ const renderPages = {
   resources: renderResourcesPage
 };
 const text = (en, zh) => ({ en, zh });
+const landingCopy = slug => {
+  const page = copy[slug];
+  const en = slug === 'platform' ? page.en.hero : page.en;
+  const zh = slug === 'platform' ? page.zh.hero : page.zh;
+  return { slug, title: text(en.title, zh.title), desc: text(en.lead, zh.lead) };
+};
 const sections = [
-  { slug: '', title: project.fullTitle, desc: text(
-    'ChemClaw is a reconfigurable robotics platform for autonomous wet-lab experimentation. Explore its MuJoCo campaigns and timestamped evidence.',
-    'ChemClaw 是面向自主湿实验的可重构机器人平台，提供 MuJoCo 运行录像、事件时间轴和验证证据。') },
-  { slug: 'platform', title: text('Platform architecture','平台架构'), desc: text(
-    'Dual FR3 manipulators, modular docks, spatial interfaces and protocol execution.',
-    '双 FR3 机械臂、模块化 Dock、空间接口与协议执行。') },
-  { slug: 'experiments', title: text('Experiments','实验展示'), desc: text(
-    'ZIF-8, Stöber SiO₂ and continuous cross-material simulation campaigns.',
-    'ZIF-8、Stöber SiO₂ 与跨材料连续仿真实验。') },
-  { slug: 'capabilities', title: text('Technical capabilities','核心能力'), desc: text(
-    'Workspace reconstruction, adaptive scheduling, Safe Transfer and evidence tracking.',
-    '工作空间重构、自适应调度、安全转移及证据追踪。') },
-  { slug: 'evidence', title: text('Evidence & benchmarks','运行证据与基准'), desc: text(
-    'Versioned run reports, independently audited trajectories, recorded events and synchronized media.',
-    '分版本运行报告、独立轨迹审计、事件记录和同步录像。') },
-  { slug: 'development', title: text('Development roadmap','版本演进'), desc: text(
-    'ChemClaw simulation milestones from ZIF-8 to the final 68 mm tool and cross-material campaigns.',
-    '从 ZIF-8 到最终 68 mm 工具与跨材料连续运行的 ChemClaw 仿真里程碑。') },
-  { slug: 'resources', title: text('Resources & documentation','资源与技术文档'), desc: text(
-    'Project resources, public manifests and the bilingual technical glossary.',
-    '项目资源、公开清单与双语技术术语表。') },
+  { slug: '', title: project.fullTitle, desc: text(copy.home.en.hero.body, copy.home.zh.hero.body) },
+  ...['platform', 'experiments', 'capabilities', 'evidence', 'development', 'resources'].map(landingCopy),
   ...experimentData.experiments.map(e => ({ slug: `experiments/${e.slug}`, title:e.title, desc:e.summary })),
   ...runData.runs.map(r => ({ slug: `evidence/${r.run_id}`, title:r.title, desc:r.notes }))
 ];
